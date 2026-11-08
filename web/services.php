@@ -1,0 +1,12 @@
+<?php require_once __DIR__.'/includes/config.php';$pageTitle='Возможности сервиса';require __DIR__.'/includes/public-header.php';?>
+<main class="container py-5 pf-public-page">
+<div class="mb-4"><h1>Возможности сервиса</h1><p class="lead">Реквизиты, отчёты и история работы с контрагентами в одном месте.</p></div>
+<div class="row g-4">
+<div class="col-md-6 col-lg-4"><article class="card h-100"><div class="card-body p-4"><i class="fas fa-search text-primary fs-3 mb-3" aria-hidden="true"></i><h2 class="h4">Поиск компании</h2><p>Найдите сохранённый отчёт по названию, ИНН, ОГРН или адресу сайта. В открытом доступе представлены примеры Сбербанка и Яндекса.</p><a href="/search.php" class="btn btn-outline-primary">Найти отчёт</a></div></article></div>
+<div class="col-md-6 col-lg-4"><article class="card h-100"><div class="card-body p-4"><i class="fas fa-file-alt text-primary fs-3 mb-3" aria-hidden="true"></i><h2 class="h4">Структура отчёта</h2><p>Изучите пять разделов: реквизиты и источники, контекст запроса, вопросы для сверки, документы и дальнейшие действия.</p><a href="/search.php" class="btn btn-outline-primary">Посмотреть примеры</a></div></article></div>
+<div class="col-md-6 col-lg-4"><article class="card h-100"><div class="card-body p-4"><i class="fas fa-history text-primary fs-3 mb-3" aria-hidden="true"></i><h2 class="h4">Личная история</h2><p>Вернитесь к предыдущей проверке, найдите отчёт по статусу и посмотрите историю запросов в кабинете клиента.</p><a href="/login.php" class="btn btn-outline-primary">Открыть кабинет</a></div></article></div>
+<div class="col-md-6"><article class="card h-100"><div class="card-body p-4"><i class="fas fa-headset text-primary fs-3 mb-3" aria-hidden="true"></i><h2 class="h4">Обращения в поддержку</h2><p>В кабинете собраны примеры переписки о реквизитах, доступе к отчётам и истории оплат. В демонстрационном режиме доступен просмотр обращений.</p></div></article></div>
+<div class="col-md-6"><article class="card h-100"><div class="card-body p-4"><i class="fas fa-shield-alt text-primary fs-3 mb-3" aria-hidden="true"></i><h2 class="h4">Разные роли</h2><p>Клиент видит свои отчёты, профиль и обращения. Администратор может просмотреть общую историю, список клиентов и настройки сервиса.</p></div></article></div>
+</div><p class="text-muted mt-4 mb-0">Сведения в примерах помогают познакомиться с формой отчёта. Перед заключением договора сверяйте актуальные реквизиты и документы контрагента в официальных источниках.</p>
+</main>
+<?php require __DIR__.'/includes/public-footer.php';?>

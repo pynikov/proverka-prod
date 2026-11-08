@@ -1,0 +1,11 @@
+Options -Indexes
+DirectoryIndex index.php
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^(?:includes|vendor|logs|backups|tests|tools|\.git)(?:/|$) - [F,L,NC]
+RewriteRule (^|/)\. - [F,L]
+RewriteRule \.(?:sql|log|ini|env|bak|old|zip|tgz|gz)(?:\.|$) - [F,L,NC]
+</IfModule>
+<FilesMatch "(^\.|\.(sql|log|ini|env|bak|old)$)">
+Require all denied
+</FilesMatch>

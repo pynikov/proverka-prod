@@ -1,0 +1,19 @@
+[proverka-demo]
+user = www-data
+group = www-data
+listen = /run/php/proverka-demo.sock
+listen.owner = www-data
+listen.group = www-data
+listen.mode = 0660
+pm = ondemand
+pm.max_children = 4
+pm.process_idle_timeout = 15s
+pm.max_requests = 500
+clear_env = yes
+env[PROVERKA_DEMO_CONFIG] = /etc/proverka/portfolio-demo.php
+php_admin_value[display_errors] = Off
+php_admin_value[log_errors] = On
+php_admin_value[file_uploads] = Off
+php_admin_value[allow_url_fopen] = Off
+php_admin_value[session.use_strict_mode] = On
+php_admin_value[disable_functions] = exec,passthru,shell_exec,system,proc_open,popen,mail,curl_exec,curl_multi_exec

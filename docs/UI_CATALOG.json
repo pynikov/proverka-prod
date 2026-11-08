@@ -1,0 +1,5271 @@
+{
+  "version": "1.0.0",
+  "pages": [
+    {
+      "role": "guest",
+      "path": "/",
+      "title": "Главная страница",
+      "status": 200,
+      "h1": [
+        "Проверка контрагентов \n                    для безопасности вашего бизнеса"
+      ],
+      "forms": [
+        {
+          "method": "get",
+          "action": "http://127.0.0.1:19184/search.php",
+          "id": "search-form",
+          "fields": [
+            {
+              "name": "q",
+              "type": "text",
+              "label": "Компания или реквизиты",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "button",
+              "label": "Очистить поиск",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Найти отчёт",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "search_type",
+              "type": "radio",
+              "label": "ИНН/ОГРН",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "search_type",
+              "type": "radio",
+              "label": "Сайт компании",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/login.php",
+      "title": "Выбор кабинета",
+      "status": 200,
+      "h1": [
+        "Посмотрите проект с разных сторон"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/login.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "demo_role",
+              "type": "hidden",
+              "label": "demo_role",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Открыть демо",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/login.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "demo_role",
+              "type": "hidden",
+              "label": "demo_role",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Открыть демо",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/login.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "demo_role",
+              "type": "hidden",
+              "label": "demo_role",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Открыть демо",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/services.php",
+      "title": "Возможности сервиса",
+      "status": 200,
+      "h1": [
+        "Возможности сервиса"
+      ],
+      "forms": [],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/how-it-works.php",
+      "title": "Как это работает",
+      "status": 200,
+      "h1": [
+        "Как это работает"
+      ],
+      "forms": [],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/faq.php",
+      "title": "Вопросы и ответы",
+      "status": 200,
+      "h1": [
+        "Вопросы и ответы"
+      ],
+      "forms": [],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/page.php?slug=about",
+      "title": "О проекте",
+      "status": 200,
+      "h1": [
+        "О проекте"
+      ],
+      "forms": [],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/page.php?slug=demo-data",
+      "title": "Демонстрационные данные",
+      "status": 200,
+      "h1": [
+        "Демонстрационные данные"
+      ],
+      "forms": [],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/page.php?slug=support-info",
+      "title": "Информация о поддержке",
+      "status": 200,
+      "h1": [
+        "Поддержка в демо"
+      ],
+      "forms": [],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/search.php",
+      "title": "Публичные отчёты",
+      "status": 200,
+      "h1": [
+        "Поиск по отчётам"
+      ],
+      "forms": [
+        {
+          "method": "get",
+          "action": "/search.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "q",
+              "type": "search",
+              "label": "Компания или реквизиты",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Найти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/search.php?q=7707083893",
+      "title": "Поиск по ИНН",
+      "status": 200,
+      "h1": [
+        "Поиск по отчётам"
+      ],
+      "forms": [
+        {
+          "method": "get",
+          "action": "/search.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "q",
+              "type": "search",
+              "label": "Компания или реквизиты",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Найти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/search.php?q=нетсовпадений8274",
+      "title": "Пустая выдача поиска",
+      "status": 200,
+      "h1": [
+        "Поиск по отчётам"
+      ],
+      "forms": [
+        {
+          "method": "get",
+          "action": "/search.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "q",
+              "type": "search",
+              "label": "Компания или реквизиты",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Найти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/report.php?id=babe4a87a8d1f7425af25307ae78b81b",
+      "title": "Публичный отчёт",
+      "status": 200,
+      "h1": [
+        "Отчёт по открытым сведениям"
+      ],
+      "forms": [],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/maintenance.php",
+      "title": "Страница обслуживания",
+      "status": 200,
+      "h1": [
+        "Демонстрационный проект"
+      ],
+      "forms": [],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/report.php?id=missing",
+      "title": "Страница не найдена",
+      "status": 404,
+      "h1": [
+        "Страница не найдена"
+      ],
+      "forms": [],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "guest",
+      "path": "/register.php",
+      "title": "Экран недоступного действия",
+      "status": 403,
+      "h1": [
+        "Действие недоступно"
+      ],
+      "forms": [],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client",
+      "path": "/user-dashboard.php",
+      "title": "Кабинет клиента",
+      "status": 200,
+      "h1": [
+        "Личный кабинет"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client",
+      "path": "/user-dashboard.php?page=2",
+      "title": "Следующая страница отчётов",
+      "status": 200,
+      "h1": [
+        "Личный кабинет"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client",
+      "path": "/user-dashboard.php?tab=payments",
+      "title": "История оплат",
+      "status": 200,
+      "h1": [
+        "Личный кабинет"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client",
+      "path": "/user-dashboard.php?tab=profile",
+      "title": "Профиль клиента",
+      "status": 200,
+      "h1": [
+        "Личный кабинет"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "?tab=profile",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "label": "Электронная почта",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Сохранить изменения",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "?tab=profile",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "current_password",
+              "type": "password",
+              "label": "Текущий пароль",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "new_password",
+              "type": "password",
+              "label": "Новый пароль",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "confirm_password",
+              "type": "password",
+              "label": "Подтвердите новый пароль",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Изменить пароль",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "?tab=profile",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "confirm_delete",
+              "type": "checkbox",
+              "label": "Я понимаю последствия и хочу удалить профиль",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "delete_password",
+              "type": "password",
+              "label": "Введите пароль для подтверждения:",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "",
+              "type": "button",
+              "label": "Отмена",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Удалить профиль",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client",
+      "path": "/user-dashboard.php?tab=logs",
+      "title": "История входов",
+      "status": 200,
+      "h1": [
+        "Личный кабинет"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Дата и время",
+            "Действие",
+            "IP адрес",
+            "Браузер",
+            "ОС",
+            "Устройство"
+          ],
+          "caption": ""
+        }
+      ],
+      "tabs": []
+    },
+    {
+      "role": "client",
+      "path": "/support.php",
+      "title": "Обращения клиента",
+      "status": 200,
+      "h1": [
+        "Мои обращения"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/support.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "category",
+              "type": "select-one",
+              "label": "category",
+              "disabled": true,
+              "readonly": false,
+              "options": [
+                "Общие вопросы",
+                "Техническая проблема",
+                "Вопрос по оплате",
+                "Ошибка на сайте"
+              ]
+            },
+            {
+              "name": "subject",
+              "type": "text",
+              "label": "Кратко опишите проблему",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "message",
+              "type": "textarea",
+              "label": "Опишите вашу проблему или вопрос подробно...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "create_ticket",
+              "type": "submit",
+              "label": "create_ticket",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client",
+      "path": "/support.php?view=1",
+      "title": "Переписка по обращению",
+      "status": 200,
+      "h1": [
+        "Как сохранить отчёт по контрагенту"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client",
+      "path": "/report.php?id=43cb914504d5a8206d2fe4ab582adaff",
+      "title": "Отчёт клиента",
+      "status": 200,
+      "h1": [
+        "Отчёт по открытым сведениям"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client",
+      "path": "/logout.php",
+      "title": "Выход из кабинета",
+      "status": 200,
+      "h1": [
+        "Выйти из кабинета?"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client",
+      "path": "/report.php?id=bd2989914f8c594745ea2ce26d45e718",
+      "title": "Состояние отчёта: pending",
+      "status": 200,
+      "h1": [
+        "Ожидание"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client",
+      "path": "/report.php?id=87709cb1a6cecf46cd02f9a9478bd92a",
+      "title": "Состояние отчёта: processing",
+      "status": 200,
+      "h1": [
+        "В обработке"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client",
+      "path": "/report.php?id=9bd272d537c49a2530a4f46f7207ccd2",
+      "title": "Приостановленный отчёт",
+      "status": 200,
+      "h1": [
+        "Заморожен"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client-other",
+      "path": "/user-dashboard.php",
+      "title": "Кабинет другого клиента",
+      "status": 200,
+      "h1": [
+        "Личный кабинет"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "client-other",
+      "path": "/report.php?id=d1dea7b7e880bb8c042872b1205bd19c",
+      "title": "Отчёт с ошибкой",
+      "status": 200,
+      "h1": [
+        "Ошибка обработки"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-dashboard.php",
+      "title": "Панель администратора",
+      "status": 200,
+      "h1": [
+        "Панель управления"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "toggle_note",
+              "type": "submit",
+              "label": "Изменить статус заметки",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_note",
+              "type": "submit",
+              "label": "Удалить заметку",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "toggle_note",
+              "type": "submit",
+              "label": "Изменить статус заметки",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_note",
+              "type": "submit",
+              "label": "Удалить заметку",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "toggle_note",
+              "type": "submit",
+              "label": "Изменить статус заметки",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_note",
+              "type": "submit",
+              "label": "Удалить заметку",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "toggle_note",
+              "type": "submit",
+              "label": "Изменить статус заметки",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_note",
+              "type": "submit",
+              "label": "Удалить заметку",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "toggle_note",
+              "type": "submit",
+              "label": "Изменить статус заметки",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_note",
+              "type": "submit",
+              "label": "Удалить заметку",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "toggle_note",
+              "type": "submit",
+              "label": "Изменить статус заметки",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_note",
+              "type": "submit",
+              "label": "Удалить заметку",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_text",
+              "type": "text",
+              "label": "Новая заметка...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "add_note",
+              "type": "submit",
+              "label": "add_note",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-dashboard.php?period=year",
+      "title": "Показатели за год",
+      "status": 200,
+      "h1": [
+        "Панель управления"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "toggle_note",
+              "type": "submit",
+              "label": "Изменить статус заметки",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_note",
+              "type": "submit",
+              "label": "Удалить заметку",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "toggle_note",
+              "type": "submit",
+              "label": "Изменить статус заметки",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_note",
+              "type": "submit",
+              "label": "Удалить заметку",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "toggle_note",
+              "type": "submit",
+              "label": "Изменить статус заметки",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_note",
+              "type": "submit",
+              "label": "Удалить заметку",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "toggle_note",
+              "type": "submit",
+              "label": "Изменить статус заметки",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_note",
+              "type": "submit",
+              "label": "Удалить заметку",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "toggle_note",
+              "type": "submit",
+              "label": "Изменить статус заметки",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_note",
+              "type": "submit",
+              "label": "Удалить заметку",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "toggle_note",
+              "type": "submit",
+              "label": "Изменить статус заметки",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_id",
+              "type": "hidden",
+              "label": "note_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_note",
+              "type": "submit",
+              "label": "Удалить заметку",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-dashboard.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "note_text",
+              "type": "text",
+              "label": "Новая заметка...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "add_note",
+              "type": "submit",
+              "label": "add_note",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-reports.php",
+      "title": "Все отчёты",
+      "status": 200,
+      "h1": [
+        "Управление отчетами"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "get",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "status",
+              "type": "select-one",
+              "label": "status",
+              "disabled": false,
+              "readonly": false,
+              "options": [
+                "Все статусы",
+                "Ожидание",
+                "Обработка",
+                "Завершено",
+                "Ошибка"
+              ]
+            },
+            {
+              "name": "frozen",
+              "type": "select-one",
+              "label": "frozen",
+              "disabled": false,
+              "readonly": false,
+              "options": [
+                "Все",
+                "Активные",
+                "Замороженные"
+              ]
+            },
+            {
+              "name": "search",
+              "type": "text",
+              "label": "ИНН, сайт или ID отчета",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Найти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-reports.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "report_id",
+              "type": "hidden",
+              "label": "report_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "action",
+              "type": "submit",
+              "label": "action",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "ID",
+            "Входные данные",
+            "Тип",
+            "Статус",
+            "Дата создания",
+            "Время",
+            "Ссылка",
+            "Действия"
+          ],
+          "caption": ""
+        }
+      ],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-report-view.php?id=43cb914504d5a8206d2fe4ab582adaff",
+      "title": "Карточка отчёта",
+      "status": 200,
+      "h1": [
+        "Просмотр демонстрационного отчёта"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-report-view.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "input_value",
+              "type": "text",
+              "label": "input_value",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "",
+              "type": "button",
+              "label": "Раздел 1",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "button",
+              "label": "Раздел 2",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "button",
+              "label": "Раздел 3",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "button",
+              "label": "Раздел 4",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "button",
+              "label": "Раздел 5",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "result_1",
+              "type": "textarea",
+              "label": "result_1",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "result_2",
+              "type": "textarea",
+              "label": "result_2",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "result_3",
+              "type": "textarea",
+              "label": "result_3",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "result_4",
+              "type": "textarea",
+              "label": "result_4",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "result_5",
+              "type": "textarea",
+              "label": "result_5",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "save_report",
+              "type": "submit",
+              "label": "save_report",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-users.php",
+      "title": "Клиенты",
+      "status": 200,
+      "h1": [
+        "Управление пользователями"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-users.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "action",
+              "type": "hidden",
+              "label": "action",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user_id",
+              "type": "hidden",
+              "label": "user_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "email",
+              "type": "email",
+              "label": "email",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "label": "Оставьте пустым, чтобы не менять",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "role",
+              "type": "select-one",
+              "label": "role",
+              "disabled": true,
+              "readonly": false,
+              "options": [
+                "Пользователь",
+                "Администратор"
+              ]
+            },
+            {
+              "name": "status",
+              "type": "select-one",
+              "label": "status",
+              "disabled": true,
+              "readonly": false,
+              "options": [
+                "Активен",
+                "Заблокирован"
+              ]
+            },
+            {
+              "name": "",
+              "type": "button",
+              "label": "Закрыть",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Сохранить изменения",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "ID",
+            "Email",
+            "Роль",
+            "Статус",
+            "Отчетов",
+            "Входов",
+            "Последний вход",
+            "Регистрация",
+            "Действия"
+          ],
+          "caption": ""
+        }
+      ],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-logs.php",
+      "title": "Журнал регистраций",
+      "status": 200,
+      "h1": [
+        "Журнал регистраций"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "ID",
+            "Email",
+            "Роль",
+            "Статус",
+            "Дата регистрации"
+          ],
+          "caption": ""
+        },
+        {
+          "headers": [
+            "ID",
+            "Email",
+            "Роль",
+            "Статус",
+            "Время"
+          ],
+          "caption": ""
+        },
+        {
+          "headers": [
+            "ID",
+            "Email",
+            "Роль",
+            "Статус",
+            "Дата регистрации"
+          ],
+          "caption": ""
+        },
+        {
+          "headers": [
+            "ID",
+            "Email",
+            "Роль",
+            "Статус",
+            "Дата регистрации"
+          ],
+          "caption": ""
+        }
+      ],
+      "tabs": [
+        {
+          "id": "tab-all",
+          "title": "Все регистрации"
+        },
+        {
+          "id": "tab-today",
+          "title": "Сегодня"
+        },
+        {
+          "id": "tab-week",
+          "title": "Неделя"
+        },
+        {
+          "id": "tab-month",
+          "title": "Месяц"
+        }
+      ]
+    },
+    {
+      "role": "admin",
+      "path": "/admin-smtp-settings.php",
+      "title": "Настройки почты",
+      "status": 200,
+      "h1": [
+        "SMTP Настройки"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-smtp-settings.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "smtp_host",
+              "type": "text",
+              "label": "SMTP Сервер",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "smtp_port",
+              "type": "number",
+              "label": "SMTP Порт",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "smtp_secure",
+              "type": "select-one",
+              "label": "Тип шифрования",
+              "disabled": true,
+              "readonly": false,
+              "options": [
+                "TLS",
+                "SSL"
+              ]
+            },
+            {
+              "name": "smtp_username",
+              "type": "email",
+              "label": "SMTP Логин (Email)",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "smtp_password",
+              "type": "password",
+              "label": "SMTP Пароль",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "admin_email",
+              "type": "email",
+              "label": "Email администратора",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "from_name",
+              "type": "text",
+              "label": "Имя отправителя",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "save_smtp",
+              "type": "submit",
+              "label": "save_smtp",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-smtp-settings.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "test_email",
+              "type": "email",
+              "label": "Email получателя",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "test_smtp",
+              "type": "submit",
+              "label": "test_smtp",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-payment.php",
+      "title": "Платежные настройки",
+      "status": 200,
+      "h1": [
+        "Онлайн оплата"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-payment.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "merchant_login",
+              "type": "text",
+              "label": "merchant_login",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "password1",
+              "type": "text",
+              "label": "password1",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "password2",
+              "type": "text",
+              "label": "password2",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "result_url",
+              "type": "text",
+              "label": "http://127.0.0.1:19184/payment-result.php",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "success_url",
+              "type": "text",
+              "label": "http://127.0.0.1:19184/payment-success.php",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "fail_url",
+              "type": "text",
+              "label": "http://127.0.0.1:19184/payment-fail.php",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "report_price",
+              "type": "number",
+              "label": "report_price",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "test_mode",
+              "type": "checkbox",
+              "label": "test_mode",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "is_active",
+              "type": "checkbox",
+              "label": "is_active",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "save_settings",
+              "type": "submit",
+              "label": "save_settings",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "ID заказа",
+            "Сумма",
+            "Email",
+            "Статус",
+            "Дата создания",
+            "Дата оплаты"
+          ],
+          "caption": ""
+        }
+      ],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-prompts.php",
+      "title": "Шаблоны анализа",
+      "status": 200,
+      "h1": [
+        "Поисковые промты"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-prompts.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "name",
+              "type": "text",
+              "label": "Например: Анализ компании по ИНН",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "prompt_1",
+              "type": "textarea",
+              "label": "Введите первый промт для анализа...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "prompt_2",
+              "type": "textarea",
+              "label": "Введите второй промт (необязательно)...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "prompt_3",
+              "type": "textarea",
+              "label": "Введите третий промт (необязательно)...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "prompt_4",
+              "type": "textarea",
+              "label": "Введите четвертый промт (необязательно)...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "prompt_5",
+              "type": "textarea",
+              "label": "Введите пятый промт (необязательно)...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "is_active",
+              "type": "checkbox",
+              "label": "Активный набор",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "save_prompts",
+              "type": "submit",
+              "label": "save_prompts",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "ID",
+            "Название",
+            "Количество промтов",
+            "Статус",
+            "Дата создания",
+            "Действия"
+          ],
+          "caption": ""
+        }
+      ],
+      "tabs": [
+        {
+          "id": "tab-list",
+          "title": "Все наборы промтов"
+        },
+        {
+          "id": "tab-create",
+          "title": "Создать набор"
+        }
+      ]
+    },
+    {
+      "role": "admin",
+      "path": "/admin-prompts.php?edit=1",
+      "title": "Форма шаблона",
+      "status": 200,
+      "h1": [
+        "Поисковые промты"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-prompts.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "prompt_id",
+              "type": "hidden",
+              "label": "prompt_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "name",
+              "type": "text",
+              "label": "Например: Анализ компании по ИНН",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "prompt_1",
+              "type": "textarea",
+              "label": "Введите первый промт для анализа...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "prompt_2",
+              "type": "textarea",
+              "label": "Введите второй промт (необязательно)...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "prompt_3",
+              "type": "textarea",
+              "label": "Введите третий промт (необязательно)...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "prompt_4",
+              "type": "textarea",
+              "label": "Введите четвертый промт (необязательно)...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "prompt_5",
+              "type": "textarea",
+              "label": "Введите пятый промт (необязательно)...",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "is_active",
+              "type": "checkbox",
+              "label": "Активный набор",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "save_prompts",
+              "type": "submit",
+              "label": "save_prompts",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "ID",
+            "Название",
+            "Количество промтов",
+            "Статус",
+            "Дата создания",
+            "Действия"
+          ],
+          "caption": ""
+        }
+      ],
+      "tabs": [
+        {
+          "id": "tab-list",
+          "title": "Все наборы промтов"
+        },
+        {
+          "id": "tab-create",
+          "title": "Редактировать"
+        }
+      ]
+    },
+    {
+      "role": "admin",
+      "path": "/admin-pages.php",
+      "title": "Страницы",
+      "status": 200,
+      "h1": [
+        "Управление страницами"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-pages.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "title",
+              "type": "text",
+              "label": "Введите заголовок",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "slug",
+              "type": "text",
+              "label": "url-stranitsy",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "content",
+              "type": "textarea",
+              "label": "content",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "status",
+              "type": "select-one",
+              "label": "status",
+              "disabled": true,
+              "readonly": false,
+              "options": [
+                "Черновик",
+                "Опубликовано"
+              ]
+            },
+            {
+              "name": "meta_title",
+              "type": "text",
+              "label": "SEO заголовок",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "meta_description",
+              "type": "textarea",
+              "label": "SEO описание",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "meta_keywords",
+              "type": "text",
+              "label": "ключ1, ключ2",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "save_page",
+              "type": "submit",
+              "label": "save_page",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "ID",
+            "Заголовок",
+            "Адрес страницы",
+            "Статус",
+            "Дата создания",
+            "Действия"
+          ],
+          "caption": ""
+        }
+      ],
+      "tabs": [
+        {
+          "id": "tab-list",
+          "title": "Все страницы"
+        },
+        {
+          "id": "tab-create",
+          "title": "Создать страницу"
+        }
+      ]
+    },
+    {
+      "role": "admin",
+      "path": "/admin-pages.php?edit=4",
+      "title": "Редактор страницы",
+      "status": 200,
+      "h1": [
+        "Управление страницами"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-pages.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "page_id",
+              "type": "hidden",
+              "label": "page_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "title",
+              "type": "text",
+              "label": "Введите заголовок",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "slug",
+              "type": "text",
+              "label": "url-stranitsy",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "content",
+              "type": "textarea",
+              "label": "content",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "status",
+              "type": "select-one",
+              "label": "status",
+              "disabled": true,
+              "readonly": false,
+              "options": [
+                "Черновик",
+                "Опубликовано"
+              ]
+            },
+            {
+              "name": "meta_title",
+              "type": "text",
+              "label": "SEO заголовок",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "meta_description",
+              "type": "textarea",
+              "label": "SEO описание",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "meta_keywords",
+              "type": "text",
+              "label": "ключ1, ключ2",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "save_page",
+              "type": "submit",
+              "label": "save_page",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "ID",
+            "Заголовок",
+            "Адрес страницы",
+            "Статус",
+            "Дата создания",
+            "Действия"
+          ],
+          "caption": ""
+        }
+      ],
+      "tabs": [
+        {
+          "id": "tab-list",
+          "title": "Все страницы"
+        },
+        {
+          "id": "tab-create",
+          "title": "Редактировать"
+        }
+      ]
+    },
+    {
+      "role": "admin",
+      "path": "/admin-pages.php?edit=7",
+      "title": "Черновик страницы",
+      "status": 200,
+      "h1": [
+        "Управление страницами"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-pages.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "page_id",
+              "type": "hidden",
+              "label": "page_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "title",
+              "type": "text",
+              "label": "Введите заголовок",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "slug",
+              "type": "text",
+              "label": "url-stranitsy",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "content",
+              "type": "textarea",
+              "label": "content",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "status",
+              "type": "select-one",
+              "label": "status",
+              "disabled": true,
+              "readonly": false,
+              "options": [
+                "Черновик",
+                "Опубликовано"
+              ]
+            },
+            {
+              "name": "meta_title",
+              "type": "text",
+              "label": "SEO заголовок",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "meta_description",
+              "type": "textarea",
+              "label": "SEO описание",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "meta_keywords",
+              "type": "text",
+              "label": "ключ1, ключ2",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "save_page",
+              "type": "submit",
+              "label": "save_page",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "ID",
+            "Заголовок",
+            "Адрес страницы",
+            "Статус",
+            "Дата создания",
+            "Действия"
+          ],
+          "caption": ""
+        }
+      ],
+      "tabs": [
+        {
+          "id": "tab-list",
+          "title": "Все страницы"
+        },
+        {
+          "id": "tab-create",
+          "title": "Редактировать"
+        }
+      ]
+    },
+    {
+      "role": "admin",
+      "path": "/admin-ads.php",
+      "title": "Рекламные блоки",
+      "status": 200,
+      "h1": [
+        "Рекламные блоки"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-ads.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "is_active_1",
+              "type": "checkbox",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "ad_code_1",
+              "type": "textarea",
+              "label": "Вставьте сюда код рекламного блока (HTML, JavaScript, iframe и т.д.)\n\nНапример:\n<img src='https://gifterzz.com/wp-content/uploads/2021/01/Clothing-Woman-Cate-Banner.jpg' style='width: 100%; max-width: 1270px; height: auto;'>",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "is_active_2",
+              "type": "checkbox",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "ad_code_2",
+              "type": "textarea",
+              "label": "Вставьте сюда код рекламного блока (HTML, JavaScript, iframe и т.д.)\n\nНапример:\n<img src='https://gifterzz.com/wp-content/uploads/2021/01/Clothing-Woman-Cate-Banner.jpg' style='width: 100%; max-width: 1270px; height: auto;'>",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "is_active_3",
+              "type": "checkbox",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "ad_code_3",
+              "type": "textarea",
+              "label": "Вставьте сюда код рекламного блока (HTML, JavaScript, iframe и т.д.)\n\nНапример:\n<img src='https://gifterzz.com/wp-content/uploads/2021/01/Clothing-Woman-Cate-Banner.jpg' style='width: 100%; max-width: 1270px; height: auto;'>",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "is_active_4",
+              "type": "checkbox",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "ad_code_4",
+              "type": "textarea",
+              "label": "Вставьте сюда код рекламного блока (HTML, JavaScript, iframe и т.д.)\n\nНапример:\n<img src='https://gifterzz.com/wp-content/uploads/2021/01/Clothing-Woman-Cate-Banner.jpg' style='width: 100%; max-width: 1270px; height: auto;'>",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "is_active_5",
+              "type": "checkbox",
+              "label": "",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "ad_code_5",
+              "type": "textarea",
+              "label": "Вставьте сюда код рекламного блока (HTML, JavaScript, iframe и т.д.)\n\nНапример:\n<img src='https://gifterzz.com/wp-content/uploads/2021/01/Clothing-Woman-Cate-Banner.jpg' style='width: 100%; max-width: 1270px; height: auto;'>",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "save_ads",
+              "type": "submit",
+              "label": "save_ads",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-antivirus.php",
+      "title": "Контроль файлов",
+      "status": 200,
+      "h1": [
+        "Антивирус"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-antivirus.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "create_snapshot",
+              "type": "submit",
+              "label": "create_snapshot",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-antivirus.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "check_changes",
+              "type": "submit",
+              "label": "check_changes",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-antivirus.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "clear_snapshots",
+              "type": "submit",
+              "label": "clear_snapshots",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Дата создания",
+            "Файлов",
+            "Общий размер"
+          ],
+          "caption": ""
+        }
+      ],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-security.php",
+      "title": "История запросов",
+      "status": 200,
+      "h1": [
+        "Безопасность и журнал запросов"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "get",
+          "action": "/admin-security.php",
+          "id": "filterForm",
+          "fields": [
+            {
+              "name": "date_from",
+              "type": "date",
+              "label": "date_from",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "date_to",
+              "type": "date",
+              "label": "date_to",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "ip",
+              "type": "text",
+              "label": "192.168.1.1",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "user",
+              "type": "text",
+              "label": "Email или ID",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "type",
+              "type": "select-one",
+              "label": "type",
+              "disabled": false,
+              "readonly": false,
+              "options": [
+                "Все типы",
+                "Поиск",
+                "Создание отчета",
+                "Просмотр отчета",
+                "Инициация оплаты",
+                "Успешная оплата",
+                "Авторизация",
+                "Регистрация"
+              ]
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Фильтр",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-security.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "",
+              "type": "button",
+              "label": "",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "clear_period",
+              "type": "radio",
+              "label": "Очистить всю историю",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "clear_period",
+              "type": "radio",
+              "label": "Удалить записи старше",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "days",
+              "type": "number",
+              "label": "days",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "clear_period",
+              "type": "radio",
+              "label": "Удалить за период",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "clear_date_from",
+              "type": "date",
+              "label": "С",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "clear_date_to",
+              "type": "date",
+              "label": "По",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "",
+              "type": "button",
+              "label": "Отмена",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "clear_history",
+              "type": "submit",
+              "label": "clear_history",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-seo-settings.php",
+      "title": "Метаданные и служебные файлы",
+      "status": 200,
+      "h1": [
+        "SEO Настройки"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-seo-settings.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "meta_title",
+              "type": "text",
+              "label": "Заголовок страницы для поисковых систем",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "meta_description",
+              "type": "textarea",
+              "label": "Описание страницы для поисковых систем",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "meta_keywords",
+              "type": "text",
+              "label": "Ключевые слова через запятую",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "save_meta",
+              "type": "submit",
+              "label": "save_meta",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-seo-settings.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "robots_content",
+              "type": "textarea",
+              "label": "robots_content",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "save_robots",
+              "type": "submit",
+              "label": "save_robots",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-seo-settings.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "htaccess_content",
+              "type": "textarea",
+              "label": "htaccess_content",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "save_htaccess",
+              "type": "submit",
+              "label": "save_htaccess",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": [
+        {
+          "id": "tab-meta",
+          "title": "Мета-теги"
+        },
+        {
+          "id": "tab-robots",
+          "title": "robots.txt"
+        },
+        {
+          "id": "tab-htaccess",
+          "title": ".htaccess"
+        }
+      ]
+    },
+    {
+      "role": "admin",
+      "path": "/admin-tickets.php",
+      "title": "Все обращения",
+      "status": 200,
+      "h1": [
+        "Обращения в поддержку"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "get",
+          "action": "/admin-tickets.php",
+          "id": "filterForm",
+          "fields": [
+            {
+              "name": "status",
+              "type": "select-one",
+              "label": "status",
+              "disabled": false,
+              "readonly": false,
+              "options": [
+                "Все",
+                "Открытые",
+                "Отвеченные",
+                "Закрытые"
+              ]
+            },
+            {
+              "name": "priority",
+              "type": "select-one",
+              "label": "priority",
+              "disabled": false,
+              "readonly": false,
+              "options": [
+                "Все",
+                "Срочные",
+                "Высокие",
+                "Обычные",
+                "Низкие"
+              ]
+            },
+            {
+              "name": "category",
+              "type": "select-one",
+              "label": "category",
+              "disabled": false,
+              "readonly": false,
+              "options": [
+                "Все",
+                "Общие вопросы",
+                "Технические",
+                "Оплата",
+                "Ошибки"
+              ]
+            },
+            {
+              "name": "per_page",
+              "type": "select-one",
+              "label": "per_page",
+              "disabled": false,
+              "readonly": false,
+              "options": [
+                "25",
+                "50",
+                "100",
+                "200"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-tickets.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "",
+              "type": "button",
+              "label": "",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_type",
+              "type": "radio",
+              "label": "Удалить ВСЕ тикеты\n                                Будут удалены все тикеты и все ответы",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "delete_type",
+              "type": "radio",
+              "label": "Удалить только закрытые тикеты\n                                Будут удалены тикеты со статусом \"Закрыт\"",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "delete_type",
+              "type": "radio",
+              "label": "Удалить тикеты старше N дней",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "days",
+              "type": "number",
+              "label": "days",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "",
+              "type": "button",
+              "label": "Отмена",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_all_tickets",
+              "type": "submit",
+              "label": "delete_all_tickets",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-tickets.php?view=1",
+      "title": "Переписка администратора",
+      "status": 200,
+      "h1": [
+        "Как сохранить отчёт по контрагенту"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-tickets.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "ticket_id",
+              "type": "hidden",
+              "label": "ticket_id",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "priority",
+              "type": "select-one",
+              "label": "priority",
+              "disabled": true,
+              "readonly": false,
+              "options": [
+                "Низкий",
+                "Обычный",
+                "Высокий",
+                "Срочный"
+              ]
+            },
+            {
+              "name": "change_priority",
+              "type": "hidden",
+              "label": "change_priority",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-tickets.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "",
+              "type": "button",
+              "label": "",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_type",
+              "type": "radio",
+              "label": "Удалить ВСЕ тикеты\n                                Будут удалены все тикеты и все ответы",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "delete_type",
+              "type": "radio",
+              "label": "Удалить только закрытые тикеты\n                                Будут удалены тикеты со статусом \"Закрыт\"",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "delete_type",
+              "type": "radio",
+              "label": "Удалить тикеты старше N дней",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "days",
+              "type": "number",
+              "label": "days",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "",
+              "type": "button",
+              "label": "Отмена",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "delete_all_tickets",
+              "type": "submit",
+              "label": "delete_all_tickets",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-sitemap.php",
+      "title": "Карта сайта",
+      "status": 200,
+      "h1": [
+        "Карта публичных страниц"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/admin-maintenance.php",
+      "title": "Настройки обслуживания",
+      "status": 200,
+      "h1": [
+        "Технические работы"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/admin-maintenance.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "is_enabled",
+              "type": "checkbox",
+              "label": "Включить режим обслуживания\n                                При включении сайт будет недоступен для посетителей",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "title",
+              "type": "text",
+              "label": "title",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "message",
+              "type": "textarea",
+              "label": "message",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "meta_description",
+              "type": "textarea",
+              "label": "meta_description",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "estimated_time",
+              "type": "datetime-local",
+              "label": "estimated_time",
+              "disabled": false,
+              "readonly": true
+            },
+            {
+              "name": "allow_admin",
+              "type": "checkbox",
+              "label": "Разрешить доступ администраторам\n                                Администраторы смогут работать с сайтом в режиме обслуживания",
+              "disabled": true,
+              "readonly": false
+            },
+            {
+              "name": "save_settings",
+              "type": "submit",
+              "label": "save_settings",
+              "disabled": true,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    },
+    {
+      "role": "admin",
+      "path": "/logout.php",
+      "title": "Выход администратора",
+      "status": 200,
+      "h1": [
+        "Выйти из кабинета?"
+      ],
+      "forms": [
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        },
+        {
+          "method": "post",
+          "action": "/logout.php",
+          "id": "",
+          "fields": [
+            {
+              "name": "csrf",
+              "type": "hidden",
+              "label": "csrf",
+              "disabled": false,
+              "readonly": false
+            },
+            {
+              "name": "",
+              "type": "submit",
+              "label": "Выйти",
+              "disabled": false,
+              "readonly": false
+            }
+          ]
+        }
+      ],
+      "tables": [],
+      "tabs": []
+    }
+  ]
+}

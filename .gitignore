@@ -1,0 +1,12 @@
+/private/
+/runtime/
+/.env
+/web/.env
+/web/cache/
+/web/logs/
+/web/sessions/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

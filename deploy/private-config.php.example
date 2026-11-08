@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+// Copy outside web/, set real local credentials and keep this file private.
+return [
+    'host' => '127.0.0.1',
+    'database' => 'proverka_demo',
+    'username' => 'proverka_reader',
+    'password' => 'CHANGE_ME_TO_A_PRIVATE_DATABASE_PASSWORD',
+    'base_url' => 'http://127.0.0.1:8080',
+    'session_path' => '/var/lib/proverka/sessions',
+];

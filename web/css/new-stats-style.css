@@ -1,0 +1,284 @@
+/* Стили для блока статистики */
+.stats-section {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 80px 0;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.stats-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%234a89dc' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    opacity: 0.5;
+    z-index: 0;
+}
+
+.stats-section .col-lg-10 {
+    display: flex;
+    justify-content: center;
+}
+
+.stats-section .row {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.section-title {
+    color: #2c3e50;
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    background: linear-gradient(135deg, #2c3e50 0%, #4a89dc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+    z-index: 1;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, #4a89dc, #5d9cec);
+    border-radius: 2px;
+    z-index: 1;
+}
+
+.section-subtitle {
+    color: #5a6a7e;
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+    font-weight: 400;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stat-box {
+    background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+    border-radius: 16px;
+    padding: 35px 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    border: 1px solid rgba(74, 137, 220, 0.1);
+    opacity: 1;
+    transform: none;
+    margin: 0 auto;
+    max-width: 300px;
+    z-index: 1;
+}
+
+.stat-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, #4a89dc, #5d9cec);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.stat-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    border-color: rgba(74, 137, 220, 0.3);
+    background: linear-gradient(135deg, #ffffff 0%, #eef5ff 100%);
+}
+
+.stat-box:hover::before {
+    opacity: 1;
+}
+
+.stat-box.animated, .stat-box.stat-card-animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(74, 137, 220, 0.1) 0%, rgba(93, 156, 236, 0.1) 100%);
+    color: #4a89dc;
+    font-size: 2.2rem;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+}
+
+.stat-icon::after {
+    content: '';
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 2px dashed rgba(74, 137, 220, 0.3);
+    animation: spin 15s linear infinite;
+}
+
+.stat-box:hover .stat-icon {
+    background: linear-gradient(135deg, #4a89dc 0%, #5d9cec 100%);
+    color: #fff;
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 10px 20px rgba(74, 137, 220, 0.3);
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.stat-number {
+    font-size: 3.2rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #2c3e50 0%, #4a89dc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+    margin-bottom: 10px;
+    line-height: 1;
+    display: inline-block;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.stat-box:hover .stat-number {
+    transform: scale(1.05);
+    text-shadow: 0 0 15px rgba(74, 137, 220, 0.3);
+}
+
+.percent {
+    font-size: 2.2rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #2c3e50 0%, #4a89dc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+    position: relative;
+    top: -5px;
+    margin-left: 3px;
+}
+
+.stat-text {
+    font-size: 1.1rem;
+    color: #5a6a7e;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.stat-text::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%) scaleX(0);
+    width: 50px;
+    height: 2px;
+    background: linear-gradient(90deg, #4a89dc, #5d9cec);
+    transition: transform 0.3s ease;
+}
+
+.stat-box:hover .stat-text {
+    color: #2c3e50;
+}
+
+.stat-box:hover .stat-text::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+/* Стили для карточки с выделением */
+.stat-box.highlight {
+    background: linear-gradient(135deg, #e6f0ff 0%, #d9e8ff 100%);
+    border-color: rgba(74, 137, 220, 0.3);
+    box-shadow: 0 15px 35px rgba(74, 137, 220, 0.15);
+    position: relative;
+    z-index: 2;
+}
+
+.stat-box.highlight::before {
+    opacity: 1;
+    height: 6px;
+}
+
+.stat-box.highlight .stat-icon {
+    background: linear-gradient(135deg, rgba(74, 137, 220, 0.2) 0%, rgba(93, 156, 236, 0.2) 100%);
+    transform: scale(1.05);
+}
+
+.stat-box.highlight:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 45px rgba(74, 137, 220, 0.2);
+}
+
+/* Эффект завершения счетчика */
+.counter-completed {
+    animation: pulse 0.5s ease;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Медиа-запросы для адаптивности */
+@media (max-width: 767px) {
+    .stat-box {
+        margin-bottom: 20px;
+    }
+    
+    .stat-number {
+        font-size: 2.4rem;
+    }
+    
+    .percent {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .stats-section {
+        padding: 40px 0;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .stat-number {
+        font-size: 2.2rem;
+    }
+    
+    .percent {
+        font-size: 1.6rem;
+    }
+}

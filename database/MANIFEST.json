@@ -1,0 +1,35 @@
+{
+  "release": "1.0.0",
+  "tables": {
+    "ad_blocks": 4,
+    "admin_notes": 6,
+    "auth_logs": 36,
+    "file_snapshots": 12,
+    "maintenance_settings": 1,
+    "meta_settings": 1,
+    "pages": 4,
+    "payment_settings": 1,
+    "payment_transactions": 36,
+    "prompts": 3,
+    "reports": 38,
+    "request_logs": 72,
+    "smtp_settings": 1,
+    "ticket_replies": 32,
+    "tickets": 12,
+    "user_activity": 0,
+    "users": 12
+  },
+  "columns": 165,
+  "foreignKeys": 4,
+  "rows": 271,
+  "files": {
+    "schema.sql": {
+      "sha256": "d1934e6e83369c5fbb9002a5ce4de602f0b77df3214c9cd086a45425eacdc9ad",
+      "bytes": 17618
+    },
+    "demo.sql": {
+      "sha256": "83c36f86117376fb884d970d80263c99a2199b762c28e9d2e10f49fdf336c313",
+      "bytes": 322147
+    }
+  }
+}

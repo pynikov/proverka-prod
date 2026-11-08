@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /$
+Allow: /page.php
+Disallow: /admin
+Disallow: /user-dashboard
+Disallow: /api/
+Disallow: /login.php
+Disallow: /logout.php
+Disallow: /support.php
+Disallow: /report.php
+Disallow: /search.php
+Disallow: /payment
+Disallow: /process
+Disallow: /includes/
+Disallow: /logs/
+Disallow: /vendor/
+Sitemap: https://proverka.wdsr.ru/sitemap.xml

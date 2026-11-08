@@ -1,0 +1,16 @@
+# Документация
+
+- [Установка](INSTALL.md)
+- [Руководство пользователя](USER_GUIDE.md)
+- [Карта интерфейса и вложенных форм](UI_MAP.md)
+- [Каталог снимков](SCREENSHOTS.md)
+- [Все HTTP-обработчики](ROUTES.md)
+- [База данных: таблицы, столбцы и связи](DATABASE.md)
+- [Все файлы](FILE_CATALOG.md)
+- [Все каталоги](DIRECTORY_CATALOG.md)
+- [Машинный реестр состава](REPOSITORY_INVENTORY.json)
+- [Эксплуатация](OPERATIONS.md)
+- [Сведения разработчика](ATTRIBUTION.md)
+- [История первого выпуска](../CHANGELOG.md)
+- [Безопасность](../SECURITY.md)
+- [Лицензия](../LICENSE) и [сторонние компоненты](../THIRD_PARTY_NOTICES.md)

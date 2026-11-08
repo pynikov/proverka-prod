@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const bar=document.querySelector('.demo-access');if(bar)new ResizeObserver(()=>document.documentElement.style.setProperty('--demo-access-height',bar.offsetHeight+'px')).observe(bar)});

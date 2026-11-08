@@ -1,0 +1,90 @@
+name: Source, documentation and demo database
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: proverka-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ALLOW_EMPTY_PASSWORD: 'yes'
+          MYSQL_ROOT_HOST: '%'
+          MYSQL_DATABASE: proverka_ci
+        ports:
+          - '127.0.0.1:3306:3306'
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 --silent"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=12
+    env:
+      PROVERKA_DEMO_CONFIG: ${{ github.workspace }}/private/config.php
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+        with:
+          php-version: '8.3'
+          extensions: mysqli, mbstring, dom, session
+          coverage: none
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - name: Source syntax and portable configuration
+        shell: bash
+        run: |
+          set -euo pipefail
+          find web deploy tools -type f -name '*.php' -print0 | xargs -0 -r -n1 php -l
+          find web -type f -name '*.js' -print0 | xargs -0 -r -n1 node --check
+          php tools/check-configuration.php
+      - name: Full demo database import and SELECT-only account
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os, pathlib, secrets, subprocess, sys
+          client = pathlib.Path(os.environ['RUNNER_TEMP']) / 'proverka-mysql.cnf'
+          client.write_text('[client]\nhost=127.0.0.1\nuser=root\n', encoding='utf8')
+          client.chmod(0o600)
+          command = [sys.executable, 'tools/import-demo.py', '--database', 'proverka_ci', '--defaults-file', str(client)]
+          subprocess.run(command, check=True)
+          subprocess.run(command + ['--apply'], check=True)
+          password = secrets.token_hex(24)
+          print('::add-mask::' + password)
+          sql = "CREATE USER 'proverka_viewer'@'%' IDENTIFIED BY '" + password + "'; GRANT SELECT ON proverka_ci.* TO 'proverka_viewer'@'%';"
+          subprocess.run(['mysql', '--host=127.0.0.1', '--user=root'], input=sql, text=True, check=True, stdout=subprocess.DEVNULL)
+          private = pathlib.Path('private').resolve()
+          private.mkdir(exist_ok=True)
+          sessions = private / 'sessions'
+          sessions.mkdir(mode=0o700, exist_ok=True)
+          config = {'host': '127.0.0.1', 'database': 'proverka_ci', 'username': 'proverka_viewer', 'password': password, 'base_url': 'http://127.0.0.1:8080', 'session_path': str(sessions)}
+          quote = lambda value: "'" + value.replace('\\', '\\\\').replace("'", "\\'") + "'"
+          target = private / 'config.php'
+          target.write_text('<?php return [' + ','.join(quote(key) + '=>' + quote(value) for key, value in config.items()) + '];\n', encoding='utf8')
+          target.chmod(0o600)
+          PY
+      - name: Restored database
+        run: php tools/check-environment.php
+      - name: HTTP and access contracts
+        shell: bash
+        run: |
+          set -euo pipefail
+          php -S 127.0.0.1:8080 -t web deploy/router.php > "$RUNNER_TEMP/proverka-http.log" 2>&1 &
+          proverka_server_pid=$!
+          trap 'kill "$proverka_server_pid" 2>/dev/null || true' EXIT
+          python tools/smoke.py --base-url http://127.0.0.1:8080
+      - name: Documentation and complete catalogues
+        run: python tools/check-docs.py

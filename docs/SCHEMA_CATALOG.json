@@ -1,0 +1,775 @@
+{
+  "release": "1.0.0",
+  "tables": {
+    "ad_blocks": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "block_number",
+          "definition": "int NOT NULL"
+        },
+        {
+          "name": "ad_code",
+          "definition": "text"
+        },
+        {
+          "name": "is_active",
+          "definition": "tinyint(1) DEFAULT '1'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 4
+    },
+    "admin_notes": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "admin_id",
+          "definition": "int NOT NULL"
+        },
+        {
+          "name": "note_text",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "is_completed",
+          "definition": "tinyint(1) DEFAULT '0'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 6
+    },
+    "auth_logs": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "user_id",
+          "definition": "int NOT NULL"
+        },
+        {
+          "name": "login_time",
+          "definition": "datetime NOT NULL"
+        },
+        {
+          "name": "ip_address",
+          "definition": "varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        },
+        {
+          "name": "user_agent",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci"
+        },
+        {
+          "name": "action",
+          "definition": "varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT 'login'"
+        }
+      ],
+      "foreignKeys": [
+        "CONSTRAINT `auth_logs_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE"
+      ],
+      "rows": 36
+    },
+    "file_snapshots": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "file_path",
+          "definition": "varchar(500) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL"
+        },
+        {
+          "name": "file_hash",
+          "definition": "varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL"
+        },
+        {
+          "name": "file_size",
+          "definition": "bigint NOT NULL"
+        },
+        {
+          "name": "snapshot_date",
+          "definition": "datetime NOT NULL"
+        },
+        {
+          "name": "is_deleted",
+          "definition": "tinyint(1) DEFAULT '0'"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 12
+    },
+    "maintenance_settings": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "is_enabled",
+          "definition": "tinyint(1) DEFAULT '0'"
+        },
+        {
+          "name": "title",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT 'Технические работы'"
+        },
+        {
+          "name": "message",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci"
+        },
+        {
+          "name": "estimated_time",
+          "definition": "datetime DEFAULT NULL"
+        },
+        {
+          "name": "allow_admin",
+          "definition": "tinyint(1) DEFAULT '1'"
+        },
+        {
+          "name": "meta_description",
+          "definition": "varchar(500) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL"
+        },
+        {
+          "name": "created_at",
+          "definition": "datetime DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 1
+    },
+    "meta_settings": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "page_name",
+          "definition": "varchar(100) NOT NULL"
+        },
+        {
+          "name": "meta_title",
+          "definition": "varchar(255) DEFAULT NULL"
+        },
+        {
+          "name": "meta_description",
+          "definition": "text"
+        },
+        {
+          "name": "meta_keywords",
+          "definition": "text"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 1
+    },
+    "pages": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "title",
+          "definition": "varchar(255) NOT NULL"
+        },
+        {
+          "name": "slug",
+          "definition": "varchar(255) NOT NULL"
+        },
+        {
+          "name": "content",
+          "definition": "text"
+        },
+        {
+          "name": "meta_title",
+          "definition": "varchar(255) DEFAULT NULL"
+        },
+        {
+          "name": "meta_description",
+          "definition": "text"
+        },
+        {
+          "name": "meta_keywords",
+          "definition": "varchar(255) DEFAULT NULL"
+        },
+        {
+          "name": "status",
+          "definition": "enum('published','draft') DEFAULT 'draft'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 4
+    },
+    "payment_settings": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "merchant_login",
+          "definition": "varchar(255) NOT NULL"
+        },
+        {
+          "name": "password1",
+          "definition": "varchar(255) NOT NULL COMMENT 'Пароль #1 для формирования подписи'"
+        },
+        {
+          "name": "password2",
+          "definition": "varchar(255) NOT NULL COMMENT 'Пароль #2 для проверки результата оплаты'"
+        },
+        {
+          "name": "test_mode",
+          "definition": "tinyint(1) DEFAULT '1' COMMENT 'Тестовый режим'"
+        },
+        {
+          "name": "is_active",
+          "definition": "tinyint(1) DEFAULT '0' COMMENT 'Включена ли оплата'"
+        },
+        {
+          "name": "report_price",
+          "definition": "decimal(10,2) DEFAULT '500.00' COMMENT 'Стоимость одного отчета'"
+        },
+        {
+          "name": "result_url",
+          "definition": "varchar(255) DEFAULT '' COMMENT 'Result URL'"
+        },
+        {
+          "name": "success_url",
+          "definition": "varchar(255) DEFAULT '' COMMENT 'Success URL'"
+        },
+        {
+          "name": "fail_url",
+          "definition": "varchar(255) DEFAULT '' COMMENT 'Fail URL'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 1
+    },
+    "payment_transactions": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "invoice_id",
+          "definition": "varchar(100) NOT NULL COMMENT 'Номер заказа'"
+        },
+        {
+          "name": "amount",
+          "definition": "decimal(10,2) NOT NULL COMMENT 'Сумма платежа'"
+        },
+        {
+          "name": "user_id",
+          "definition": "int DEFAULT NULL COMMENT 'ID пользователя'"
+        },
+        {
+          "name": "email",
+          "definition": "varchar(255) DEFAULT NULL COMMENT 'Email плательщика'"
+        },
+        {
+          "name": "description",
+          "definition": "text COMMENT 'Описание платежа'"
+        },
+        {
+          "name": "input_type",
+          "definition": "varchar(50) DEFAULT NULL COMMENT 'website или inn'"
+        },
+        {
+          "name": "input_value",
+          "definition": "varchar(255) DEFAULT NULL COMMENT 'значение для поиска'"
+        },
+        {
+          "name": "report_id",
+          "definition": "varchar(100) DEFAULT NULL COMMENT 'ID созданного отчета'"
+        },
+        {
+          "name": "status",
+          "definition": "varchar(50) DEFAULT 'pending' COMMENT 'pending, success, failed, cancelled'"
+        },
+        {
+          "name": "robokassa_invoice_id",
+          "definition": "varchar(100) DEFAULT NULL COMMENT 'InvId от Robokassa'"
+        },
+        {
+          "name": "payment_method",
+          "definition": "varchar(100) DEFAULT NULL COMMENT 'Способ оплаты'"
+        },
+        {
+          "name": "paid_at",
+          "definition": "datetime DEFAULT NULL COMMENT 'Дата оплаты'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 36
+    },
+    "prompts": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "name",
+          "definition": "varchar(255) NOT NULL"
+        },
+        {
+          "name": "prompt_1",
+          "definition": "text"
+        },
+        {
+          "name": "prompt_2",
+          "definition": "text"
+        },
+        {
+          "name": "prompt_3",
+          "definition": "text"
+        },
+        {
+          "name": "prompt_4",
+          "definition": "text"
+        },
+        {
+          "name": "prompt_5",
+          "definition": "text"
+        },
+        {
+          "name": "is_active",
+          "definition": "tinyint(1) DEFAULT '1'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 3
+    },
+    "reports": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "user_id",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "report_id",
+          "definition": "varchar(32) NOT NULL"
+        },
+        {
+          "name": "input_type",
+          "definition": "enum('inn','website') NOT NULL"
+        },
+        {
+          "name": "input_value",
+          "definition": "varchar(255) NOT NULL"
+        },
+        {
+          "name": "company_name",
+          "definition": "varchar(500) DEFAULT NULL"
+        },
+        {
+          "name": "inn",
+          "definition": "varchar(20) DEFAULT NULL"
+        },
+        {
+          "name": "query_type",
+          "definition": "varchar(20) DEFAULT NULL"
+        },
+        {
+          "name": "prompt_set_id",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "result_1",
+          "definition": "text"
+        },
+        {
+          "name": "result_2",
+          "definition": "text"
+        },
+        {
+          "name": "result_3",
+          "definition": "text"
+        },
+        {
+          "name": "result_4",
+          "definition": "text"
+        },
+        {
+          "name": "result_5",
+          "definition": "text"
+        },
+        {
+          "name": "final_report",
+          "definition": "longtext"
+        },
+        {
+          "name": "status",
+          "definition": "enum('pending','processing','completed','failed') DEFAULT 'pending'"
+        },
+        {
+          "name": "is_frozen",
+          "definition": "tinyint(1) DEFAULT '0'"
+        },
+        {
+          "name": "error_message",
+          "definition": "text"
+        },
+        {
+          "name": "processing_time",
+          "definition": "int DEFAULT '0'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "scenario_title",
+          "definition": "varchar(255) NOT NULL DEFAULT ''"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 38
+    },
+    "request_logs": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "user_id",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "user_email",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        },
+        {
+          "name": "ip_address",
+          "definition": "varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "user_agent",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci"
+        },
+        {
+          "name": "requested_url",
+          "definition": "varchar(500) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        },
+        {
+          "name": "requested_inn",
+          "definition": "varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL"
+        },
+        {
+          "name": "request_type",
+          "definition": "varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT 'search, report_view, payment, etc'"
+        },
+        {
+          "name": "request_data",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT 'Дополнительные данные в JSON'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [
+        "CONSTRAINT `request_logs_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL"
+      ],
+      "rows": 72
+    },
+    "smtp_settings": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "smtp_host",
+          "definition": "varchar(255) NOT NULL DEFAULT 'smtp.gmail.com'"
+        },
+        {
+          "name": "smtp_port",
+          "definition": "int NOT NULL DEFAULT '587'"
+        },
+        {
+          "name": "smtp_username",
+          "definition": "varchar(255) NOT NULL"
+        },
+        {
+          "name": "smtp_password",
+          "definition": "varchar(255) NOT NULL"
+        },
+        {
+          "name": "smtp_secure",
+          "definition": "varchar(10) NOT NULL DEFAULT 'tls'"
+        },
+        {
+          "name": "admin_email",
+          "definition": "varchar(255) NOT NULL"
+        },
+        {
+          "name": "from_name",
+          "definition": "varchar(255) NOT NULL DEFAULT 'Система проверки'"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 1
+    },
+    "ticket_replies": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "ticket_id",
+          "definition": "int NOT NULL COMMENT 'ID тикета'"
+        },
+        {
+          "name": "user_id",
+          "definition": "int DEFAULT NULL COMMENT 'ID пользователя (NULL если админ)'"
+        },
+        {
+          "name": "message",
+          "definition": "text NOT NULL COMMENT 'Текст ответа'"
+        },
+        {
+          "name": "is_admin",
+          "definition": "tinyint(1) DEFAULT '0' COMMENT 'Ответ от администратора'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [
+        "CONSTRAINT `ticket_replies_ibfk_1` FOREIGN KEY (`ticket_id`) REFERENCES `tickets` (`id`) ON DELETE CASCADE"
+      ],
+      "rows": 32
+    },
+    "tickets": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "ticket_number",
+          "definition": "varchar(20) NOT NULL COMMENT 'Номер тикета'"
+        },
+        {
+          "name": "user_id",
+          "definition": "int NOT NULL COMMENT 'ID пользователя'"
+        },
+        {
+          "name": "subject",
+          "definition": "varchar(255) NOT NULL COMMENT 'Тема обращения'"
+        },
+        {
+          "name": "message",
+          "definition": "text NOT NULL COMMENT 'Сообщение'"
+        },
+        {
+          "name": "category",
+          "definition": "varchar(50) DEFAULT 'general' COMMENT 'Категория: general, technical, payment, bug'"
+        },
+        {
+          "name": "status",
+          "definition": "varchar(20) DEFAULT 'open' COMMENT 'Статус: open, answered, closed'"
+        },
+        {
+          "name": "priority",
+          "definition": "varchar(20) DEFAULT 'normal' COMMENT 'Приоритет: low, normal, high, urgent'"
+        },
+        {
+          "name": "last_reply_at",
+          "definition": "datetime DEFAULT NULL COMMENT 'Дата последнего ответа'"
+        },
+        {
+          "name": "admin_read",
+          "definition": "tinyint(1) DEFAULT '0' COMMENT 'Прочитано админом'"
+        },
+        {
+          "name": "user_read",
+          "definition": "tinyint(1) DEFAULT '1' COMMENT 'Прочитано пользователем'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [
+        "CONSTRAINT `tickets_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE"
+      ],
+      "rows": 12
+    },
+    "user_activity": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "user_id",
+          "definition": "int DEFAULT NULL"
+        },
+        {
+          "name": "session_id",
+          "definition": "varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "ip_address",
+          "definition": "varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL"
+        },
+        {
+          "name": "user_agent",
+          "definition": "text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci"
+        },
+        {
+          "name": "last_activity",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 0
+    },
+    "users": {
+      "columns": [
+        {
+          "name": "id",
+          "definition": "int NOT NULL AUTO_INCREMENT"
+        },
+        {
+          "name": "email",
+          "definition": "varchar(255) NOT NULL"
+        },
+        {
+          "name": "password",
+          "definition": "varchar(255) NOT NULL"
+        },
+        {
+          "name": "role",
+          "definition": "enum('user','admin') DEFAULT 'user'"
+        },
+        {
+          "name": "created_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "updated_at",
+          "definition": "timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP"
+        },
+        {
+          "name": "deleted_at",
+          "definition": "timestamp NULL DEFAULT NULL"
+        },
+        {
+          "name": "last_login",
+          "definition": "timestamp NULL DEFAULT NULL"
+        },
+        {
+          "name": "status",
+          "definition": "enum('active','blocked') DEFAULT 'active'"
+        },
+        {
+          "name": "username",
+          "definition": "varchar(64) DEFAULT NULL"
+        },
+        {
+          "name": "display_name",
+          "definition": "varchar(120) DEFAULT NULL"
+        }
+      ],
+      "foreignKeys": [],
+      "rows": 12
+    }
+  }
+}

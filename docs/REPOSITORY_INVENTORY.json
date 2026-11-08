@@ -1,0 +1,1233 @@
+{
+  "release": "1.0.0",
+  "files_count": 250,
+  "directories_count_excluding_root": 31,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "purpose": "Строки LF и бинарные ресурсы"
+    },
+    {
+      "path": ".github/workflows/checks.yml",
+      "purpose": "Автоматические проверки исходников, документов и SQL-импорта"
+    },
+    {
+      "path": ".gitignore",
+      "purpose": "Исключение приватных и рабочих данных"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "purpose": "История подтверждённых выпусков"
+    },
+    {
+      "path": "LICENSE",
+      "purpose": "WDSR Attribution License"
+    },
+    {
+      "path": "NOTICE",
+      "purpose": "Сведения правообладателя"
+    },
+    {
+      "path": "README.md",
+      "purpose": "Обзор и навигация"
+    },
+    {
+      "path": "SECURITY.md",
+      "purpose": "Безопасность"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "purpose": "Лицензии сторонних компонентов"
+    },
+    {
+      "path": "VERSION",
+      "purpose": "Версия выпуска"
+    },
+    {
+      "path": "database/MANIFEST.json",
+      "purpose": "Контрольные суммы SQL и количества строк"
+    },
+    {
+      "path": "database/demo.sql",
+      "purpose": "Полный демонстрационный SQL"
+    },
+    {
+      "path": "database/schema.sql",
+      "purpose": "Структура базы без записей"
+    },
+    {
+      "path": "deploy/error-pages/400.html",
+      "purpose": "Русская страница ошибки 400"
+    },
+    {
+      "path": "deploy/error-pages/403.html",
+      "purpose": "Русская страница ошибки 403"
+    },
+    {
+      "path": "deploy/error-pages/404.html",
+      "purpose": "Русская страница ошибки 404"
+    },
+    {
+      "path": "deploy/error-pages/405.html",
+      "purpose": "Русская страница ошибки 405"
+    },
+    {
+      "path": "deploy/error-pages/413.html",
+      "purpose": "Русская страница ошибки 413"
+    },
+    {
+      "path": "deploy/error-pages/500.html",
+      "purpose": "Русская страница ошибки 500"
+    },
+    {
+      "path": "deploy/error-pages/502.html",
+      "purpose": "Русская страница ошибки 502"
+    },
+    {
+      "path": "deploy/error-pages/503.html",
+      "purpose": "Русская страница ошибки 503"
+    },
+    {
+      "path": "deploy/nginx.conf.example",
+      "purpose": "Пример Nginx с закрытыми путями"
+    },
+    {
+      "path": "deploy/php-fpm.conf.example",
+      "purpose": "Пример отдельного пула PHP-FPM"
+    },
+    {
+      "path": "deploy/private-config.php.example",
+      "purpose": "Шаблон внешней конфигурации без секретов"
+    },
+    {
+      "path": "deploy/router.php",
+      "purpose": "Защищённый локальный просмотр PHP"
+    },
+    {
+      "path": "docs/ATTRIBUTION.md",
+      "purpose": "Сведения разработчика"
+    },
+    {
+      "path": "docs/CONTENT_HASHES.json",
+      "purpose": "Контрольные суммы остальных файлов"
+    },
+    {
+      "path": "docs/DATABASE.md",
+      "purpose": "База данных"
+    },
+    {
+      "path": "docs/DIRECTORY_CATALOG.md",
+      "purpose": "Прямые и рекурсивные количества каталогов"
+    },
+    {
+      "path": "docs/FILE_CATALOG.md",
+      "purpose": "Назначение каждого файла"
+    },
+    {
+      "path": "docs/INDEX.md",
+      "purpose": "Документация"
+    },
+    {
+      "path": "docs/INSTALL.md",
+      "purpose": "Установка демонстрационной версии"
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "purpose": "Эксплуатация"
+    },
+    {
+      "path": "docs/RELEASE.md",
+      "purpose": "Выпуск 1.0.0"
+    },
+    {
+      "path": "docs/REPOSITORY_INVENTORY.json",
+      "purpose": "Полный машиночитаемый состав"
+    },
+    {
+      "path": "docs/ROUTES.md",
+      "purpose": "HTTP-обработчики"
+    },
+    {
+      "path": "docs/SCHEMA_CATALOG.json",
+      "purpose": "Машинный каталог таблиц и столбцов"
+    },
+    {
+      "path": "docs/SCREENSHOTS.md",
+      "purpose": "Каталог снимков"
+    },
+    {
+      "path": "docs/UI_CATALOG.json",
+      "purpose": "Машинная карта интерфейса"
+    },
+    {
+      "path": "docs/UI_MAP.md",
+      "purpose": "Карта интерфейса"
+    },
+    {
+      "path": "docs/USER_GUIDE.md",
+      "purpose": "Руководство пользователя"
+    },
+    {
+      "path": "docs/assets/readme-er.svg",
+      "purpose": "Векторная обзорная схема: readme-er.svg"
+    },
+    {
+      "path": "docs/assets/readme-platform-architecture.svg",
+      "purpose": "Векторная обзорная схема: readme-platform-architecture.svg"
+    },
+    {
+      "path": "docs/assets/readme-server-architecture.svg",
+      "purpose": "Векторная обзорная схема: readme-server-architecture.svg"
+    },
+    {
+      "path": "docs/assets/readme-structure.svg",
+      "purpose": "Векторная обзорная схема: readme-structure.svg"
+    },
+    {
+      "path": "docs/assets/readme-technologies.svg",
+      "purpose": "Векторная обзорная схема: readme-technologies.svg"
+    },
+    {
+      "path": "docs/assets/technology-logos/LICENSE",
+      "purpose": "Devicon: LICENSE; оригинал, лицензия или источник"
+    },
+    {
+      "path": "docs/assets/technology-logos/SOURCE.json",
+      "purpose": "Devicon: SOURCE.json; оригинал, лицензия или источник"
+    },
+    {
+      "path": "docs/assets/technology-logos/bootstrap.svg",
+      "purpose": "Devicon: bootstrap.svg; оригинал, лицензия или источник"
+    },
+    {
+      "path": "docs/assets/technology-logos/css3.svg",
+      "purpose": "Devicon: css3.svg; оригинал, лицензия или источник"
+    },
+    {
+      "path": "docs/assets/technology-logos/git.svg",
+      "purpose": "Devicon: git.svg; оригинал, лицензия или источник"
+    },
+    {
+      "path": "docs/assets/technology-logos/github.svg",
+      "purpose": "Devicon: github.svg; оригинал, лицензия или источник"
+    },
+    {
+      "path": "docs/assets/technology-logos/html5.svg",
+      "purpose": "Devicon: html5.svg; оригинал, лицензия или источник"
+    },
+    {
+      "path": "docs/assets/technology-logos/javascript.svg",
+      "purpose": "Devicon: javascript.svg; оригинал, лицензия или источник"
+    },
+    {
+      "path": "docs/assets/technology-logos/linux.svg",
+      "purpose": "Devicon: linux.svg; оригинал, лицензия или источник"
+    },
+    {
+      "path": "docs/assets/technology-logos/mysql.svg",
+      "purpose": "Devicon: mysql.svg; оригинал, лицензия или источник"
+    },
+    {
+      "path": "docs/assets/technology-logos/nginx.svg",
+      "purpose": "Devicon: nginx.svg; оригинал, лицензия или источник"
+    },
+    {
+      "path": "docs/assets/technology-logos/php.svg",
+      "purpose": "Devicon: php.svg; оригинал, лицензия или источник"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/ads-1440.png",
+      "purpose": "Снимок: Рекламные блоки"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/client-dialog-390.png",
+      "purpose": "Снимок: Карточка клиента"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/dashboard-1440.png",
+      "purpose": "Снимок: Панель администратора"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/dashboard-390.png",
+      "purpose": "Снимок: Панель администратора"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/draft-edit-1440.png",
+      "purpose": "Снимок: Черновик страницы"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/draft-edit-create-1440.png",
+      "purpose": "Снимок: Черновик страницы — Редактировать"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/draft-edit-list-1440.png",
+      "purpose": "Снимок: Черновик страницы — Все страницы"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/files-1440.png",
+      "purpose": "Снимок: Контроль файлов"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/logout-1440.png",
+      "purpose": "Снимок: Выход администратора"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/logs-1440.png",
+      "purpose": "Снимок: Журнал регистраций"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/logs-month-1440.png",
+      "purpose": "Снимок: Журнал регистраций — Месяц"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/logs-today-1440.png",
+      "purpose": "Снимок: Журнал регистраций — Сегодня"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/logs-week-1440.png",
+      "purpose": "Снимок: Журнал регистраций — Неделя"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/maintenance-1440.png",
+      "purpose": "Снимок: Настройки обслуживания"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/page-edit-1440.png",
+      "purpose": "Снимок: Редактор страницы"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/page-edit-create-1440.png",
+      "purpose": "Снимок: Редактор страницы — Редактировать"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/page-edit-list-1440.png",
+      "purpose": "Снимок: Редактор страницы — Все страницы"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/pages-1440.png",
+      "purpose": "Снимок: Страницы"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/pages-390.png",
+      "purpose": "Снимок: Страницы"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/pages-create-1440.png",
+      "purpose": "Снимок: Страницы — Создать страницу"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/payment-1440.png",
+      "purpose": "Снимок: Платежные настройки"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/payment-390.png",
+      "purpose": "Снимок: Платежные настройки"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/prompt-edit-1440.png",
+      "purpose": "Снимок: Форма шаблона"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/prompt-edit-create-1440.png",
+      "purpose": "Снимок: Форма шаблона — Редактировать"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/prompt-edit-list-1440.png",
+      "purpose": "Снимок: Форма шаблона — Все наборы промтов"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/prompts-1440.png",
+      "purpose": "Снимок: Шаблоны анализа"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/prompts-create-1440.png",
+      "purpose": "Снимок: Шаблоны анализа — Создать набор"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/report-card-1440.png",
+      "purpose": "Снимок: Карточка отчёта"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/reports-1440.png",
+      "purpose": "Снимок: Все отчёты"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/reports-390.png",
+      "purpose": "Снимок: Все отчёты"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/security-1440.png",
+      "purpose": "Снимок: История запросов"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/security-390.png",
+      "purpose": "Снимок: История запросов"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/seo-1440.png",
+      "purpose": "Снимок: Метаданные и служебные файлы"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/seo-390.png",
+      "purpose": "Снимок: Метаданные и служебные файлы"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/seo-htaccess-1440.png",
+      "purpose": "Снимок: Метаданные и служебные файлы — .htaccess"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/seo-robots-1440.png",
+      "purpose": "Снимок: Метаданные и служебные файлы — robots.txt"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/sitemap-1440.png",
+      "purpose": "Снимок: Карта сайта"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/smtp-1440.png",
+      "purpose": "Снимок: Настройки почты"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/ticket-1440.png",
+      "purpose": "Снимок: Переписка администратора"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/tickets-1440.png",
+      "purpose": "Снимок: Все обращения"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/users-1440.png",
+      "purpose": "Снимок: Клиенты"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/users-390.png",
+      "purpose": "Снимок: Клиенты"
+    },
+    {
+      "path": "screenshots/1.0.0/admin/year-1440.png",
+      "purpose": "Снимок: Показатели за год"
+    },
+    {
+      "path": "screenshots/1.0.0/client-other/dashboard-1440.png",
+      "purpose": "Снимок: Кабинет другого клиента"
+    },
+    {
+      "path": "screenshots/1.0.0/client-other/dashboard-390.png",
+      "purpose": "Снимок: Кабинет другого клиента"
+    },
+    {
+      "path": "screenshots/1.0.0/client-other/report-failed-1440.png",
+      "purpose": "Снимок: Отчёт с ошибкой"
+    },
+    {
+      "path": "screenshots/1.0.0/client/dashboard-1440.png",
+      "purpose": "Снимок: Кабинет клиента"
+    },
+    {
+      "path": "screenshots/1.0.0/client/dashboard-390.png",
+      "purpose": "Снимок: Кабинет клиента"
+    },
+    {
+      "path": "screenshots/1.0.0/client/logout-1440.png",
+      "purpose": "Снимок: Выход из кабинета"
+    },
+    {
+      "path": "screenshots/1.0.0/client/logs-1440.png",
+      "purpose": "Снимок: История входов"
+    },
+    {
+      "path": "screenshots/1.0.0/client/owned-report-1440.png",
+      "purpose": "Снимок: Отчёт клиента"
+    },
+    {
+      "path": "screenshots/1.0.0/client/payments-1440.png",
+      "purpose": "Снимок: История оплат"
+    },
+    {
+      "path": "screenshots/1.0.0/client/profile-1440.png",
+      "purpose": "Снимок: Профиль клиента"
+    },
+    {
+      "path": "screenshots/1.0.0/client/profile-390.png",
+      "purpose": "Снимок: Профиль клиента"
+    },
+    {
+      "path": "screenshots/1.0.0/client/report-frozen-1440.png",
+      "purpose": "Снимок: Приостановленный отчёт"
+    },
+    {
+      "path": "screenshots/1.0.0/client/report-pending-1440.png",
+      "purpose": "Снимок: Состояние отчёта: pending"
+    },
+    {
+      "path": "screenshots/1.0.0/client/report-processing-1440.png",
+      "purpose": "Снимок: Состояние отчёта: processing"
+    },
+    {
+      "path": "screenshots/1.0.0/client/reports-page2-1440.png",
+      "purpose": "Снимок: Следующая страница отчётов"
+    },
+    {
+      "path": "screenshots/1.0.0/client/support-1440.png",
+      "purpose": "Снимок: Обращения клиента"
+    },
+    {
+      "path": "screenshots/1.0.0/client/support-390.png",
+      "purpose": "Снимок: Обращения клиента"
+    },
+    {
+      "path": "screenshots/1.0.0/client/ticket-1440.png",
+      "purpose": "Снимок: Переписка по обращению"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/about-1440.png",
+      "purpose": "Снимок: О проекте"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/demo-data-1440.png",
+      "purpose": "Снимок: Демонстрационные данные"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/error404-1440.png",
+      "purpose": "Снимок: Страница не найдена"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/faq-1440.png",
+      "purpose": "Снимок: Вопросы и ответы"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/home-1440.png",
+      "purpose": "Снимок: Главная страница"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/home-390.png",
+      "purpose": "Снимок: Главная страница"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/how-it-works-1440.png",
+      "purpose": "Снимок: Как это работает"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/login-1440.png",
+      "purpose": "Снимок: Выбор кабинета"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/login-390.png",
+      "purpose": "Снимок: Выбор кабинета"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/maintenance-1440.png",
+      "purpose": "Снимок: Страница обслуживания"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/public-report-1440.png",
+      "purpose": "Снимок: Публичный отчёт"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/public-report-390.png",
+      "purpose": "Снимок: Публичный отчёт"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/registration-1440.png",
+      "purpose": "Снимок: Экран недоступного действия"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/search-1440.png",
+      "purpose": "Снимок: Публичные отчёты"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/search-empty-1440.png",
+      "purpose": "Снимок: Пустая выдача поиска"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/search-inn-1440.png",
+      "purpose": "Снимок: Поиск по ИНН"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/services-1440.png",
+      "purpose": "Снимок: Возможности сервиса"
+    },
+    {
+      "path": "screenshots/1.0.0/guest/support-info-1440.png",
+      "purpose": "Снимок: Информация о поддержке"
+    },
+    {
+      "path": "screenshots/CATALOG.json",
+      "purpose": "Роли, адреса, состояния и размеры снимков"
+    },
+    {
+      "path": "tools/build-diagrams.py",
+      "purpose": "Построение пяти SVG-схем"
+    },
+    {
+      "path": "tools/catalog.py",
+      "purpose": "Полный состав, каталоги и контрольные суммы"
+    },
+    {
+      "path": "tools/check-configuration.php",
+      "purpose": "Проверка внешней конфигурации"
+    },
+    {
+      "path": "tools/check-docs.py",
+      "purpose": "Проверка документации и состава"
+    },
+    {
+      "path": "tools/check-environment.php",
+      "purpose": "Проверка PHP и восстановленной базы"
+    },
+    {
+      "path": "tools/import-demo.py",
+      "purpose": "Импорт только в пустую базу"
+    },
+    {
+      "path": "tools/smoke.py",
+      "purpose": "HTTP-проверки ролей, сессии и прав"
+    },
+    {
+      "path": "web/.htaccess",
+      "purpose": "Правила Apache для закрытых служебных путей"
+    },
+    {
+      "path": "web/admin-ads.php",
+      "purpose": "Рекламные блоки"
+    },
+    {
+      "path": "web/admin-antivirus.php",
+      "purpose": "Контроль файлов"
+    },
+    {
+      "path": "web/admin-dashboard.php",
+      "purpose": "Панель администратора"
+    },
+    {
+      "path": "web/admin-logs.php",
+      "purpose": "Журнал регистраций"
+    },
+    {
+      "path": "web/admin-maintenance.php",
+      "purpose": "Настройки обслуживания"
+    },
+    {
+      "path": "web/admin-pages.php",
+      "purpose": "Страницы"
+    },
+    {
+      "path": "web/admin-payment.php",
+      "purpose": "Платежные настройки"
+    },
+    {
+      "path": "web/admin-prompts.php",
+      "purpose": "Шаблоны анализа"
+    },
+    {
+      "path": "web/admin-report-view.php",
+      "purpose": "Карточка отчёта"
+    },
+    {
+      "path": "web/admin-reports.php",
+      "purpose": "Все отчёты"
+    },
+    {
+      "path": "web/admin-security.php",
+      "purpose": "История запросов"
+    },
+    {
+      "path": "web/admin-seo-settings.php",
+      "purpose": "Метаданные и служебные файлы"
+    },
+    {
+      "path": "web/admin-sitemap.php",
+      "purpose": "Карта сайта"
+    },
+    {
+      "path": "web/admin-smtp-settings.php",
+      "purpose": "Настройки почты"
+    },
+    {
+      "path": "web/admin-tickets.php",
+      "purpose": "Все обращения"
+    },
+    {
+      "path": "web/admin-users.php",
+      "purpose": "Клиенты"
+    },
+    {
+      "path": "web/admin/index.php",
+      "purpose": "Совместимый вход в административную панель"
+    },
+    {
+      "path": "web/api/check-progress.php",
+      "purpose": "JSON состояния доступного отчёта"
+    },
+    {
+      "path": "web/api/process-prompts.php",
+      "purpose": "Завершённый JSON-обработчик генерации"
+    },
+    {
+      "path": "web/assets/favicon.svg",
+      "purpose": "Фирменный знак приложения"
+    },
+    {
+      "path": "web/assets/vendor/LICENSE-bootstrap.txt",
+      "purpose": "Локальная библиотека интерфейса или лицензия: LICENSE-bootstrap.txt"
+    },
+    {
+      "path": "web/assets/vendor/LICENSE-chartjs.txt",
+      "purpose": "Локальная библиотека интерфейса или лицензия: LICENSE-chartjs.txt"
+    },
+    {
+      "path": "web/assets/vendor/bootstrap.bundle.min.js",
+      "purpose": "Локальная библиотека интерфейса или лицензия: bootstrap.bundle.min.js"
+    },
+    {
+      "path": "web/assets/vendor/bootstrap.min.css",
+      "purpose": "Локальная библиотека интерфейса или лицензия: bootstrap.min.css"
+    },
+    {
+      "path": "web/assets/vendor/chart.umd.min.js",
+      "purpose": "Локальная библиотека интерфейса или лицензия: chart.umd.min.js"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/LICENSE.txt",
+      "purpose": "Локальный компонент Font Awesome: LICENSE.txt"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/css/all.min.css",
+      "purpose": "Локальный компонент Font Awesome: all.min.css"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/webfonts/fa-brands-400.woff2",
+      "purpose": "Локальный компонент Font Awesome: fa-brands-400.woff2"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/webfonts/fa-regular-400.woff2",
+      "purpose": "Локальный компонент Font Awesome: fa-regular-400.woff2"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/webfonts/fa-solid-900.woff2",
+      "purpose": "Локальный компонент Font Awesome: fa-solid-900.woff2"
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/webfonts/fa-v4compatibility.woff2",
+      "purpose": "Локальный компонент Font Awesome: fa-v4compatibility.woff2"
+    },
+    {
+      "path": "web/css/admin-style.css",
+      "purpose": "Стили интерфейса: admin-style"
+    },
+    {
+      "path": "web/css/admin.css",
+      "purpose": "Стили интерфейса: admin"
+    },
+    {
+      "path": "web/css/auth.css",
+      "purpose": "Стили интерфейса: auth"
+    },
+    {
+      "path": "web/css/demo-access.css",
+      "purpose": "Стили интерфейса: demo-access"
+    },
+    {
+      "path": "web/css/demo-rail.css",
+      "purpose": "Стили интерфейса: demo-rail"
+    },
+    {
+      "path": "web/css/new-stats-style.css",
+      "purpose": "Стили интерфейса: new-stats-style"
+    },
+    {
+      "path": "web/css/portfolio.css",
+      "purpose": "Стили интерфейса: portfolio"
+    },
+    {
+      "path": "web/css/process.css",
+      "purpose": "Стили интерфейса: process"
+    },
+    {
+      "path": "web/css/report.css",
+      "purpose": "Стили интерфейса: report"
+    },
+    {
+      "path": "web/css/style.css",
+      "purpose": "Стили интерфейса: style"
+    },
+    {
+      "path": "web/css/ui-audit.css",
+      "purpose": "Стили интерфейса: ui-audit"
+    },
+    {
+      "path": "web/css/wdsr-attribution.css",
+      "purpose": "Стили интерфейса: wdsr-attribution"
+    },
+    {
+      "path": "web/faq.php",
+      "purpose": "Вопросы и ответы"
+    },
+    {
+      "path": "web/how-it-works.php",
+      "purpose": "Как это работает"
+    },
+    {
+      "path": "web/includes/RobokassaHelper.php",
+      "purpose": "Наследуемый платёжный вспомогательный класс"
+    },
+    {
+      "path": "web/includes/admin-layout-end.php",
+      "purpose": "Завершение панели администратора"
+    },
+    {
+      "path": "web/includes/admin-layout-start.php",
+      "purpose": "Навигация администратора"
+    },
+    {
+      "path": "web/includes/config.php",
+      "purpose": "Внешняя конфигурация и подключение mysqli"
+    },
+    {
+      "path": "web/includes/demo-access.php",
+      "purpose": "Панель выбора кабинета"
+    },
+    {
+      "path": "web/includes/footer.php",
+      "purpose": "Подвал кабинета"
+    },
+    {
+      "path": "web/includes/functions.php",
+      "purpose": "Заглушка отправки почты"
+    },
+    {
+      "path": "web/includes/header.php",
+      "purpose": "Шапка кабинета"
+    },
+    {
+      "path": "web/includes/menu.php",
+      "purpose": "Общее меню"
+    },
+    {
+      "path": "web/includes/portfolio.php",
+      "purpose": "Сессия, роли, принадлежность, CSRF и безопасный HTML"
+    },
+    {
+      "path": "web/includes/public-footer.php",
+      "purpose": "Публичный подвал"
+    },
+    {
+      "path": "web/includes/public-header.php",
+      "purpose": "Публичная шапка"
+    },
+    {
+      "path": "web/includes/public-menu.php",
+      "purpose": "Публичное меню"
+    },
+    {
+      "path": "web/includes/report-footer.php",
+      "purpose": "Подвал отчёта"
+    },
+    {
+      "path": "web/includes/report-header.php",
+      "purpose": "Шапка отчёта"
+    },
+    {
+      "path": "web/includes/request-logger.php",
+      "purpose": "Компонент истории запросов"
+    },
+    {
+      "path": "web/includes/robokassa/Client/HttpClient.php",
+      "purpose": "Наследуемый платёжный компонент: HttpClient"
+    },
+    {
+      "path": "web/includes/robokassa/Exception/RobokassaException.php",
+      "purpose": "Наследуемый платёжный компонент: RobokassaException"
+    },
+    {
+      "path": "web/includes/robokassa/Robokassa.php",
+      "purpose": "Наследуемый платёжный компонент: Robokassa"
+    },
+    {
+      "path": "web/includes/robokassa/Service/PaymentService.php",
+      "purpose": "Наследуемый платёжный компонент: PaymentService"
+    },
+    {
+      "path": "web/includes/robokassa/Service/ReceiptService.php",
+      "purpose": "Наследуемый платёжный компонент: ReceiptService"
+    },
+    {
+      "path": "web/includes/robokassa/Service/StatusService.php",
+      "purpose": "Наследуемый платёжный компонент: StatusService"
+    },
+    {
+      "path": "web/includes/robokassa/Service/WebService.php",
+      "purpose": "Наследуемый платёжный компонент: WebService"
+    },
+    {
+      "path": "web/includes/robokassa/Signature/SignatureService.php",
+      "purpose": "Наследуемый платёжный компонент: SignatureService"
+    },
+    {
+      "path": "web/includes/wdsr-attribution.php",
+      "purpose": "Видимые сведения разработчика"
+    },
+    {
+      "path": "web/includes/web-search.php",
+      "purpose": "Заглушки внешнего поиска"
+    },
+    {
+      "path": "web/index.php",
+      "purpose": "Главная страница и поиск"
+    },
+    {
+      "path": "web/js/admin.js",
+      "purpose": "Браузерный сценарий: admin"
+    },
+    {
+      "path": "web/js/demo-access.js",
+      "purpose": "Браузерный сценарий: demo-access"
+    },
+    {
+      "path": "web/js/demo-rail.js",
+      "purpose": "Браузерный сценарий: demo-rail"
+    },
+    {
+      "path": "web/js/main.js",
+      "purpose": "Браузерный сценарий: main"
+    },
+    {
+      "path": "web/js/portfolio.js",
+      "purpose": "Браузерный сценарий: portfolio"
+    },
+    {
+      "path": "web/js/ui-audit.js",
+      "purpose": "Браузерный сценарий: ui-audit"
+    },
+    {
+      "path": "web/login.php",
+      "purpose": "Выбор кабинета"
+    },
+    {
+      "path": "web/logout.php",
+      "purpose": "Выход из кабинета"
+    },
+    {
+      "path": "web/maintenance-preview.php",
+      "purpose": "Сохранённый обработчик завершённого потока;403"
+    },
+    {
+      "path": "web/maintenance.php",
+      "purpose": "Страница обслуживания"
+    },
+    {
+      "path": "web/page.php",
+      "purpose": "О проекте"
+    },
+    {
+      "path": "web/payment-choice.php",
+      "purpose": "Сохранённый обработчик завершённого потока;403"
+    },
+    {
+      "path": "web/payment-fail.php",
+      "purpose": "Сохранённый обработчик завершённого потока;403"
+    },
+    {
+      "path": "web/payment-guest.php",
+      "purpose": "Сохранённый обработчик завершённого потока;403"
+    },
+    {
+      "path": "web/payment-process.php",
+      "purpose": "Сохранённый обработчик завершённого потока;403"
+    },
+    {
+      "path": "web/payment-result.php",
+      "purpose": "Сохранённый обработчик завершённого потока;403"
+    },
+    {
+      "path": "web/payment-success.php",
+      "purpose": "Сохранённый обработчик завершённого потока;403"
+    },
+    {
+      "path": "web/process-payment.php",
+      "purpose": "Сохранённый обработчик завершённого потока;403"
+    },
+    {
+      "path": "web/process.php",
+      "purpose": "Сохранённый обработчик завершённого потока;403"
+    },
+    {
+      "path": "web/register.php",
+      "purpose": "Экран недоступного действия"
+    },
+    {
+      "path": "web/report.php",
+      "purpose": "Публичный отчёт"
+    },
+    {
+      "path": "web/robots.txt",
+      "purpose": "Правила индексирования"
+    },
+    {
+      "path": "web/search-init.php",
+      "purpose": "Сохранённый обработчик завершённого потока;403"
+    },
+    {
+      "path": "web/search.php",
+      "purpose": "Публичные отчёты"
+    },
+    {
+      "path": "web/services.php",
+      "purpose": "Возможности сервиса"
+    },
+    {
+      "path": "web/sitemap.xml",
+      "purpose": "Карта публичных адресов"
+    },
+    {
+      "path": "web/support.php",
+      "purpose": "Обращения клиента"
+    },
+    {
+      "path": "web/user-dashboard-logs.php",
+      "purpose": "История входов клиента"
+    },
+    {
+      "path": "web/user-dashboard-payments.php",
+      "purpose": "История оплат клиента"
+    },
+    {
+      "path": "web/user-dashboard-profile.php",
+      "purpose": "Поля профиля и окно удаления"
+    },
+    {
+      "path": "web/user-dashboard-reports.php",
+      "purpose": "Карточки отчётов клиента"
+    },
+    {
+      "path": "web/user-dashboard.php",
+      "purpose": "Кабинет клиента"
+    }
+  ],
+  "directories": [
+    {
+      "path": ".",
+      "direct_files": 9,
+      "direct_directories": 7,
+      "recursive_files": 250,
+      "recursive_directories": 31
+    },
+    {
+      "path": ".github",
+      "direct_files": 0,
+      "direct_directories": 1,
+      "recursive_files": 1,
+      "recursive_directories": 1
+    },
+    {
+      "path": ".github/workflows",
+      "direct_files": 1,
+      "direct_directories": 0,
+      "recursive_files": 1,
+      "recursive_directories": 0
+    },
+    {
+      "path": "database",
+      "direct_files": 3,
+      "direct_directories": 0,
+      "recursive_files": 3,
+      "recursive_directories": 0
+    },
+    {
+      "path": "deploy",
+      "direct_files": 4,
+      "direct_directories": 1,
+      "recursive_files": 12,
+      "recursive_directories": 1
+    },
+    {
+      "path": "deploy/error-pages",
+      "direct_files": 8,
+      "direct_directories": 0,
+      "recursive_files": 8,
+      "recursive_directories": 0
+    },
+    {
+      "path": "docs",
+      "direct_files": 16,
+      "direct_directories": 1,
+      "recursive_files": 33,
+      "recursive_directories": 2
+    },
+    {
+      "path": "docs/assets",
+      "direct_files": 5,
+      "direct_directories": 1,
+      "recursive_files": 17,
+      "recursive_directories": 1
+    },
+    {
+      "path": "docs/assets/technology-logos",
+      "direct_files": 12,
+      "direct_directories": 0,
+      "recursive_files": 12,
+      "recursive_directories": 0
+    },
+    {
+      "path": "screenshots",
+      "direct_files": 1,
+      "direct_directories": 1,
+      "recursive_files": 80,
+      "recursive_directories": 5
+    },
+    {
+      "path": "screenshots/1.0.0",
+      "direct_files": 0,
+      "direct_directories": 4,
+      "recursive_files": 79,
+      "recursive_directories": 4
+    },
+    {
+      "path": "screenshots/1.0.0/admin",
+      "direct_files": 43,
+      "direct_directories": 0,
+      "recursive_files": 43,
+      "recursive_directories": 0
+    },
+    {
+      "path": "screenshots/1.0.0/client",
+      "direct_files": 15,
+      "direct_directories": 0,
+      "recursive_files": 15,
+      "recursive_directories": 0
+    },
+    {
+      "path": "screenshots/1.0.0/client-other",
+      "direct_files": 3,
+      "direct_directories": 0,
+      "recursive_files": 3,
+      "recursive_directories": 0
+    },
+    {
+      "path": "screenshots/1.0.0/guest",
+      "direct_files": 18,
+      "direct_directories": 0,
+      "recursive_files": 18,
+      "recursive_directories": 0
+    },
+    {
+      "path": "tools",
+      "direct_files": 7,
+      "direct_directories": 0,
+      "recursive_files": 7,
+      "recursive_directories": 0
+    },
+    {
+      "path": "web",
+      "direct_files": 46,
+      "direct_directories": 6,
+      "recursive_files": 105,
+      "recursive_directories": 15
+    },
+    {
+      "path": "web/admin",
+      "direct_files": 1,
+      "direct_directories": 0,
+      "recursive_files": 1,
+      "recursive_directories": 0
+    },
+    {
+      "path": "web/api",
+      "direct_files": 2,
+      "direct_directories": 0,
+      "recursive_files": 2,
+      "recursive_directories": 0
+    },
+    {
+      "path": "web/assets",
+      "direct_files": 1,
+      "direct_directories": 1,
+      "recursive_files": 12,
+      "recursive_directories": 4
+    },
+    {
+      "path": "web/assets/vendor",
+      "direct_files": 5,
+      "direct_directories": 1,
+      "recursive_files": 11,
+      "recursive_directories": 3
+    },
+    {
+      "path": "web/assets/vendor/fontawesome",
+      "direct_files": 1,
+      "direct_directories": 2,
+      "recursive_files": 6,
+      "recursive_directories": 2
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/css",
+      "direct_files": 1,
+      "direct_directories": 0,
+      "recursive_files": 1,
+      "recursive_directories": 0
+    },
+    {
+      "path": "web/assets/vendor/fontawesome/webfonts",
+      "direct_files": 4,
+      "direct_directories": 0,
+      "recursive_files": 4,
+      "recursive_directories": 0
+    },
+    {
+      "path": "web/css",
+      "direct_files": 12,
+      "direct_directories": 0,
+      "recursive_files": 12,
+      "recursive_directories": 0
+    },
+    {
+      "path": "web/includes",
+      "direct_files": 18,
+      "direct_directories": 1,
+      "recursive_files": 26,
+      "recursive_directories": 5
+    },
+    {
+      "path": "web/includes/robokassa",
+      "direct_files": 1,
+      "direct_directories": 4,
+      "recursive_files": 8,
+      "recursive_directories": 4
+    },
+    {
+      "path": "web/includes/robokassa/Client",
+      "direct_files": 1,
+      "direct_directories": 0,
+      "recursive_files": 1,
+      "recursive_directories": 0
+    },
+    {
+      "path": "web/includes/robokassa/Exception",
+      "direct_files": 1,
+      "direct_directories": 0,
+      "recursive_files": 1,
+      "recursive_directories": 0
+    },
+    {
+      "path": "web/includes/robokassa/Service",
+      "direct_files": 4,
+      "direct_directories": 0,
+      "recursive_files": 4,
+      "recursive_directories": 0
+    },
+    {
+      "path": "web/includes/robokassa/Signature",
+      "direct_files": 1,
+      "direct_directories": 0,
+      "recursive_files": 1,
+      "recursive_directories": 0
+    },
+    {
+      "path": "web/js",
+      "direct_files": 6,
+      "direct_directories": 0,
+      "recursive_files": 6,
+      "recursive_directories": 0
+    }
+  ]
+}

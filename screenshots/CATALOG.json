@@ -1,0 +1,1033 @@
+{
+  "version": "1.0.0",
+  "date": "2026-11-08",
+  "screens": [
+    {
+      "file": "screenshots/1.0.0/guest/home-1440.png",
+      "role": "guest",
+      "title": "Главная страница",
+      "path": "/",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/home-390.png",
+      "role": "guest",
+      "title": "Главная страница",
+      "path": "/",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/login-1440.png",
+      "role": "guest",
+      "title": "Выбор кабинета",
+      "path": "/login.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/login-390.png",
+      "role": "guest",
+      "title": "Выбор кабинета",
+      "path": "/login.php",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/services-1440.png",
+      "role": "guest",
+      "title": "Возможности сервиса",
+      "path": "/services.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/how-it-works-1440.png",
+      "role": "guest",
+      "title": "Как это работает",
+      "path": "/how-it-works.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/faq-1440.png",
+      "role": "guest",
+      "title": "Вопросы и ответы",
+      "path": "/faq.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/about-1440.png",
+      "role": "guest",
+      "title": "О проекте",
+      "path": "/page.php?slug=about",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/demo-data-1440.png",
+      "role": "guest",
+      "title": "Демонстрационные данные",
+      "path": "/page.php?slug=demo-data",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/support-info-1440.png",
+      "role": "guest",
+      "title": "Информация о поддержке",
+      "path": "/page.php?slug=support-info",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/search-1440.png",
+      "role": "guest",
+      "title": "Публичные отчёты",
+      "path": "/search.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/search-inn-1440.png",
+      "role": "guest",
+      "title": "Поиск по ИНН",
+      "path": "/search.php?q=7707083893",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/search-empty-1440.png",
+      "role": "guest",
+      "title": "Пустая выдача поиска",
+      "path": "/search.php?q=нетсовпадений8274",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/public-report-1440.png",
+      "role": "guest",
+      "title": "Публичный отчёт",
+      "path": "/report.php?id=babe4a87a8d1f7425af25307ae78b81b",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/public-report-390.png",
+      "role": "guest",
+      "title": "Публичный отчёт",
+      "path": "/report.php?id=babe4a87a8d1f7425af25307ae78b81b",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/maintenance-1440.png",
+      "role": "guest",
+      "title": "Страница обслуживания",
+      "path": "/maintenance.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/error404-1440.png",
+      "role": "guest",
+      "title": "Страница не найдена",
+      "path": "/report.php?id=missing",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/guest/registration-1440.png",
+      "role": "guest",
+      "title": "Экран недоступного действия",
+      "path": "/register.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/dashboard-1440.png",
+      "role": "client",
+      "title": "Кабинет клиента",
+      "path": "/user-dashboard.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/dashboard-390.png",
+      "role": "client",
+      "title": "Кабинет клиента",
+      "path": "/user-dashboard.php",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/reports-page2-1440.png",
+      "role": "client",
+      "title": "Следующая страница отчётов",
+      "path": "/user-dashboard.php?page=2",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/payments-1440.png",
+      "role": "client",
+      "title": "История оплат",
+      "path": "/user-dashboard.php?tab=payments",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/profile-1440.png",
+      "role": "client",
+      "title": "Профиль клиента",
+      "path": "/user-dashboard.php?tab=profile",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/profile-390.png",
+      "role": "client",
+      "title": "Профиль клиента",
+      "path": "/user-dashboard.php?tab=profile",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/logs-1440.png",
+      "role": "client",
+      "title": "История входов",
+      "path": "/user-dashboard.php?tab=logs",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/support-1440.png",
+      "role": "client",
+      "title": "Обращения клиента",
+      "path": "/support.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/support-390.png",
+      "role": "client",
+      "title": "Обращения клиента",
+      "path": "/support.php",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/ticket-1440.png",
+      "role": "client",
+      "title": "Переписка по обращению",
+      "path": "/support.php?view=1",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/owned-report-1440.png",
+      "role": "client",
+      "title": "Отчёт клиента",
+      "path": "/report.php?id=43cb914504d5a8206d2fe4ab582adaff",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/logout-1440.png",
+      "role": "client",
+      "title": "Выход из кабинета",
+      "path": "/logout.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/report-pending-1440.png",
+      "role": "client",
+      "title": "Состояние отчёта: pending",
+      "path": "/report.php?id=bd2989914f8c594745ea2ce26d45e718",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/report-processing-1440.png",
+      "role": "client",
+      "title": "Состояние отчёта: processing",
+      "path": "/report.php?id=87709cb1a6cecf46cd02f9a9478bd92a",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client/report-frozen-1440.png",
+      "role": "client",
+      "title": "Приостановленный отчёт",
+      "path": "/report.php?id=9bd272d537c49a2530a4f46f7207ccd2",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client-other/dashboard-1440.png",
+      "role": "client-other",
+      "title": "Кабинет другого клиента",
+      "path": "/user-dashboard.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client-other/dashboard-390.png",
+      "role": "client-other",
+      "title": "Кабинет другого клиента",
+      "path": "/user-dashboard.php",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/client-other/report-failed-1440.png",
+      "role": "client-other",
+      "title": "Отчёт с ошибкой",
+      "path": "/report.php?id=d1dea7b7e880bb8c042872b1205bd19c",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/dashboard-1440.png",
+      "role": "admin",
+      "title": "Панель администратора",
+      "path": "/admin-dashboard.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/dashboard-390.png",
+      "role": "admin",
+      "title": "Панель администратора",
+      "path": "/admin-dashboard.php",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/year-1440.png",
+      "role": "admin",
+      "title": "Показатели за год",
+      "path": "/admin-dashboard.php?period=year",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/reports-1440.png",
+      "role": "admin",
+      "title": "Все отчёты",
+      "path": "/admin-reports.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/reports-390.png",
+      "role": "admin",
+      "title": "Все отчёты",
+      "path": "/admin-reports.php",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/report-card-1440.png",
+      "role": "admin",
+      "title": "Карточка отчёта",
+      "path": "/admin-report-view.php?id=43cb914504d5a8206d2fe4ab582adaff",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/users-1440.png",
+      "role": "admin",
+      "title": "Клиенты",
+      "path": "/admin-users.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/users-390.png",
+      "role": "admin",
+      "title": "Клиенты",
+      "path": "/admin-users.php",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/logs-1440.png",
+      "role": "admin",
+      "title": "Журнал регистраций",
+      "path": "/admin-logs.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/logs-today-1440.png",
+      "role": "admin",
+      "title": "Журнал регистраций — Сегодня",
+      "path": "/admin-logs.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-today",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/logs-week-1440.png",
+      "role": "admin",
+      "title": "Журнал регистраций — Неделя",
+      "path": "/admin-logs.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-week",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/logs-month-1440.png",
+      "role": "admin",
+      "title": "Журнал регистраций — Месяц",
+      "path": "/admin-logs.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-month",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/smtp-1440.png",
+      "role": "admin",
+      "title": "Настройки почты",
+      "path": "/admin-smtp-settings.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/payment-1440.png",
+      "role": "admin",
+      "title": "Платежные настройки",
+      "path": "/admin-payment.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/payment-390.png",
+      "role": "admin",
+      "title": "Платежные настройки",
+      "path": "/admin-payment.php",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/prompts-1440.png",
+      "role": "admin",
+      "title": "Шаблоны анализа",
+      "path": "/admin-prompts.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/prompts-create-1440.png",
+      "role": "admin",
+      "title": "Шаблоны анализа — Создать набор",
+      "path": "/admin-prompts.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-create",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/prompt-edit-1440.png",
+      "role": "admin",
+      "title": "Форма шаблона",
+      "path": "/admin-prompts.php?edit=1",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/prompt-edit-list-1440.png",
+      "role": "admin",
+      "title": "Форма шаблона — Все наборы промтов",
+      "path": "/admin-prompts.php?edit=1",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-list",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/prompt-edit-create-1440.png",
+      "role": "admin",
+      "title": "Форма шаблона — Редактировать",
+      "path": "/admin-prompts.php?edit=1",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-create",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/pages-1440.png",
+      "role": "admin",
+      "title": "Страницы",
+      "path": "/admin-pages.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/pages-create-1440.png",
+      "role": "admin",
+      "title": "Страницы — Создать страницу",
+      "path": "/admin-pages.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-create",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/pages-390.png",
+      "role": "admin",
+      "title": "Страницы",
+      "path": "/admin-pages.php",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/page-edit-1440.png",
+      "role": "admin",
+      "title": "Редактор страницы",
+      "path": "/admin-pages.php?edit=4",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/page-edit-list-1440.png",
+      "role": "admin",
+      "title": "Редактор страницы — Все страницы",
+      "path": "/admin-pages.php?edit=4",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-list",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/page-edit-create-1440.png",
+      "role": "admin",
+      "title": "Редактор страницы — Редактировать",
+      "path": "/admin-pages.php?edit=4",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-create",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/draft-edit-1440.png",
+      "role": "admin",
+      "title": "Черновик страницы",
+      "path": "/admin-pages.php?edit=7",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/draft-edit-list-1440.png",
+      "role": "admin",
+      "title": "Черновик страницы — Все страницы",
+      "path": "/admin-pages.php?edit=7",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-list",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/draft-edit-create-1440.png",
+      "role": "admin",
+      "title": "Черновик страницы — Редактировать",
+      "path": "/admin-pages.php?edit=7",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-create",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/ads-1440.png",
+      "role": "admin",
+      "title": "Рекламные блоки",
+      "path": "/admin-ads.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/files-1440.png",
+      "role": "admin",
+      "title": "Контроль файлов",
+      "path": "/admin-antivirus.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/security-1440.png",
+      "role": "admin",
+      "title": "История запросов",
+      "path": "/admin-security.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/security-390.png",
+      "role": "admin",
+      "title": "История запросов",
+      "path": "/admin-security.php",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/seo-1440.png",
+      "role": "admin",
+      "title": "Метаданные и служебные файлы",
+      "path": "/admin-seo-settings.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/seo-robots-1440.png",
+      "role": "admin",
+      "title": "Метаданные и служебные файлы — robots.txt",
+      "path": "/admin-seo-settings.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-robots",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/seo-htaccess-1440.png",
+      "role": "admin",
+      "title": "Метаданные и служебные файлы — .htaccess",
+      "path": "/admin-seo-settings.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "tab-htaccess",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/seo-390.png",
+      "role": "admin",
+      "title": "Метаданные и служебные файлы",
+      "path": "/admin-seo-settings.php",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/tickets-1440.png",
+      "role": "admin",
+      "title": "Все обращения",
+      "path": "/admin-tickets.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/ticket-1440.png",
+      "role": "admin",
+      "title": "Переписка администратора",
+      "path": "/admin-tickets.php?view=1",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/sitemap-1440.png",
+      "role": "admin",
+      "title": "Карта сайта",
+      "path": "/admin-sitemap.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/maintenance-1440.png",
+      "role": "admin",
+      "title": "Настройки обслуживания",
+      "path": "/admin-maintenance.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/logout-1440.png",
+      "role": "admin",
+      "title": "Выход администратора",
+      "path": "/logout.php",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "tab": "",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    },
+    {
+      "file": "screenshots/1.0.0/admin/client-dialog-390.png",
+      "role": "admin",
+      "title": "Карточка клиента",
+      "path": "/admin-users.php",
+      "viewport": {
+        "width": 390,
+        "height": 1000
+      },
+      "tab": "client-dialog",
+      "date": "2026-11-08",
+      "version": "1.0.0"
+    }
+  ]
+}

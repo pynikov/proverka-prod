@@ -1,0 +1,383 @@
+.processing-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+    padding: 50px;
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.processing-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 50%, #667eea 100%);
+    background-size: 200% 100%;
+    animation: gradientMove 3s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.processing-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.processing-icon {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3); }
+    50% { transform: scale(1.05); box-shadow: 0 15px 40px rgba(102, 126, 234, 0.4); }
+}
+
+.processing-icon i {
+    font-size: 50px;
+    color: white;
+}
+
+.processing-header h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+
+.processing-header p {
+    font-size: 16px;
+    color: #666;
+}
+
+.progress-container {
+    margin-bottom: 45px;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.progress-bar {
+    height: 14px;
+    background: linear-gradient(90deg, #f0f0f0 0%, #e8e8e8 100%);
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 50%, #667eea 100%);
+    background-size: 200% 100%;
+    border-radius: 12px;
+    width: 0%;
+    transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    animation: progressShine 2s ease-in-out infinite;
+}
+
+@keyframes progressShine {
+    0% { background-position: 200% center; }
+    100% { background-position: -200% center; }
+}
+
+.progress-fill::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+.progress-text {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-top: 18px;
+}
+
+.processing-steps {
+    margin-bottom: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    padding: 20px 25px;
+    margin-bottom: 0;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.step::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: #e0e0e0;
+    transition: all 0.4s ease;
+}
+
+.step.active {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.08) 0%, rgba(118, 75, 162, 0.08) 100%);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.15);
+    transform: translateX(5px);
+}
+
+.step.active::before {
+    background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+    width: 5px;
+}
+
+.step.completed {
+    background: linear-gradient(135deg, rgba(76, 175, 80, 0.08) 0%, rgba(139, 195, 74, 0.08) 100%);
+    box-shadow: 0 6px 20px rgba(76, 175, 80, 0.12);
+}
+
+.step.completed::before {
+    background: linear-gradient(180deg, #4caf50 0%, #8bc34a 100%);
+}
+
+.step-number {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 700;
+    color: #999;
+    margin-right: 15px;
+    transition: all 0.4s ease;
+    flex-shrink: 0;
+}
+
+.step.active .step-number {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.step.completed .step-number {
+    background: linear-gradient(135deg, #4caf50 0%, #66bb6a 100%);
+    color: white;
+}
+
+.step-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s ease;
+    flex-shrink: 0;
+}
+
+.step.active .step-icon {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
+    animation: iconPulse 2s ease-in-out infinite;
+}
+
+@keyframes iconPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+}
+
+.step.completed .step-icon {
+    background: linear-gradient(135deg, #4caf50 0%, #66bb6a 100%);
+    box-shadow: 0 5px 15px rgba(76, 175, 80, 0.25);
+}
+
+.step-icon i {
+    font-size: 26px;
+    color: #999;
+    transition: color 0.4s ease;
+}
+
+.step.active .step-icon i,
+.step.completed .step-icon i {
+    color: white;
+}
+
+.step-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.step-title {
+    font-size: 17px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+.step.active .step-title {
+    color: #667eea;
+}
+
+.step.completed .step-title {
+    color: #4caf50;
+}
+
+.step-status {
+    font-size: 13px;
+    color: #7f8c8d;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.processing-info {
+    text-align: center;
+    padding: 22px 30px;
+    background: linear-gradient(135deg, #fff8e1 0%, #fff3cd 100%);
+    border-radius: 15px;
+    border: 2px solid #ffd54f;
+    box-shadow: 0 4px 15px rgba(255, 193, 7, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.processing-info::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    animation: infoShine 3s infinite;
+}
+
+@keyframes infoShine {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+.processing-info p {
+    margin: 0;
+    color: #f57c00;
+    font-size: 15px;
+    font-weight: 600;
+    position: relative;
+    z-index: 1;
+}
+
+.processing-info i {
+    font-size: 18px;
+    vertical-align: middle;
+}
+
+@media (max-width: 768px) {
+    .processing-card {
+        padding: 30px 20px;
+    }
+    
+    .processing-icon {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .processing-icon i {
+        font-size: 40px;
+    }
+    
+    .processing-header h2 {
+        font-size: 24px;
+    }
+    
+    .processing-header p {
+        font-size: 14px;
+    }
+    
+    .progress-container {
+        padding: 20px;
+    }
+    
+    .step {
+        padding: 15px 18px;
+    }
+    
+    .step-number {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+        margin-right: 12px;
+    }
+    
+    .step-icon {
+        width: 45px;
+        height: 45px;
+        margin-right: 15px;
+    }
+    
+    .step-icon i {
+        font-size: 22px;
+    }
+    
+    .step-title {
+        font-size: 15px;
+    }
+    
+    .step-status {
+        font-size: 12px;
+    }
+    
+    .processing-info {
+        padding: 18px 20px;
+    }
+    
+    .processing-info p {
+        font-size: 14px;
+    }
+}
