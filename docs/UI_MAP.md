@@ -7,7 +7,7 @@
 
 Роль: **Посетитель** · адрес `/`.
 
-**Форма 1: `GET http://127.0.0.1:19184/search.php`**
+**Форма 1: `GET /search.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>q</code></td><td>text</td><td>Компания или реквизиты</td></tr>
@@ -24,7 +24,7 @@
 
 Роль: **Посетитель** · адрес `/login.php`.
 
-**Форма 1: `POST /login.php`** · 3 повторений в строках
+**Форма 1: `POST /login.php`** · 3 повторения в строках
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
@@ -230,7 +230,7 @@
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>action</code></td><td>hidden</td><td>action</td></tr>
 <tr><td><code>confirm_delete</code></td><td>checkbox</td><td>Я понимаю последствия и хочу удалить профиль</td></tr>
-<tr><td><code>delete_password</code></td><td>password</td><td>Введите пароль для подтверждения: </td></tr>
+<tr><td><code>delete_password</code></td><td>password</td><td>Введите пароль для подтверждения:</td></tr>
 <tr><td><code>button</code></td><td>button</td><td>Отмена</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Удалить профиль</td></tr>
 </tbody></table>
@@ -308,7 +308,7 @@
 
 Роль: **Клиент** · адрес `/logout.php`.
 
-**Форма 1: `POST /logout.php`** · 2 повторений в строках
+**Форма 1: `POST /logout.php`** · 2 повторения в строках
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
@@ -523,7 +523,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
-**Форма 2: `POST /admin-users.php`** · 24 повторений в строках
+**Форма 2: `POST /admin-users.php`** · 24 повторения в строках
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>action</code></td><td>hidden</td><td>action</td></tr>
@@ -624,9 +624,9 @@
 <tr><td><code>merchant_login</code></td><td>text</td><td>merchant_login</td></tr>
 <tr><td><code>password1</code></td><td>text</td><td>password1</td></tr>
 <tr><td><code>password2</code></td><td>text</td><td>password2</td></tr>
-<tr><td><code>result_url</code></td><td>text</td><td>http://127.0.0.1:19184/payment-result.php</td></tr>
-<tr><td><code>success_url</code></td><td>text</td><td>http://127.0.0.1:19184/payment-success.php</td></tr>
-<tr><td><code>fail_url</code></td><td>text</td><td>http://127.0.0.1:19184/payment-fail.php</td></tr>
+<tr><td><code>result_url</code></td><td>text</td><td>/payment-result.php</td></tr>
+<tr><td><code>success_url</code></td><td>text</td><td>/payment-success.php</td></tr>
+<tr><td><code>fail_url</code></td><td>text</td><td>/payment-fail.php</td></tr>
 <tr><td><code>report_price</code></td><td>number</td><td>report_price</td></tr>
 <tr><td><code>test_mode</code></td><td>checkbox</td><td>test_mode</td></tr>
 <tr><td><code>is_active</code></td><td>checkbox</td><td>is_active</td></tr>
@@ -1066,7 +1066,7 @@
 
 Роль: **Администратор** · адрес `/logout.php`.
 
-**Форма 1: `POST /logout.php`** · 2 повторений в строках
+**Форма 1: `POST /logout.php`** · 2 повторения в строках
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>

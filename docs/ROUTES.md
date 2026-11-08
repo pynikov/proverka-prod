@@ -1,6 +1,6 @@
 # HTTP-обработчики
 
-Права и режим доступа определены в [README](../README.md#overview). Вход и выход принимаютPOST с защитным кодом; остальные изменяющие запросы отклоняются общим серверным ограничением.
+Права и режим доступа определены в [README](../README.md#overview). Вход и выход принимают <code>POST</code> с защитным кодом; остальные изменяющие запросы отклоняются общим серверным ограничением.
 
 
 <table width="100%"><thead><tr><th align="left" width="220">Адрес</th><th align="left" width="250">Доступ</th><th align="left" width="330">Назначение</th><th align="left" width="200">Исходник</th></tr></thead><tbody>
@@ -53,10 +53,10 @@
 
 <table width="100%"><thead><tr><th align="left" width="330">Адрес</th><th align="left" width="670">Поведение</th></tr></thead><tbody>
 <tr><td><code>/</code></td><td>Главная</td></tr>
-<tr><td><code>/logout</code></td><td>Совместимый адрес logout.php с сохранением методаPOST</td></tr>
+<tr><td><code>/logout</code></td><td>Совместимый адрес logout.php с сохранением метода <code>POST</code></td></tr>
 <tr><td><code>/admin/</code></td><td>Перенаправление в административную панель после проверки входа</td></tr>
 <tr><td><code>/api/check-progress.php?id=…</code></td><td>JSON состояния доступного отчёта</td></tr>
-<tr><td><code>/api/process-prompts.php</code></td><td>JSON403</td></tr>
+<tr><td><code>/api/process-prompts.php</code></td><td>JSON 403</td></tr>
 <tr><td><code>/page.php?slug=…</code></td><td>Только опубликованные страницы</td></tr>
 <tr><td><code>/user-dashboard.php?tab=…</code></td><td>reports / payments / profile / logs</td></tr>
 </tbody></table>

@@ -230,7 +230,7 @@
 <tr><td>История входов</td><td>Дата, действие, IP и сведения об устройстве.</td><td><a href="web/user-dashboard-logs.php"><code>user-dashboard-logs.php</code></a></td></tr>
 <tr><td>Поддержка</td><td>Список обращений, карточка, приоритет, сообщения и форма ответа.</td><td><a href="web/support.php"><code>support.php</code></a></td></tr>
 <tr><td>Карточка отчёта</td><td>Пять разделов, источники, дата и состояния готовности.</td><td><a href="web/report.php"><code>report.php</code></a></td></tr>
-<tr><td>Выход</td><td>Подтверждение, сохранение сессии приGET и завершение черезPOST.</td><td><a href="web/logout.php"><code>logout.php</code></a></td></tr>
+<tr><td>Выход</td><td>Подтверждение, сохранение сессии при <code>GET</code> и завершение через <code>POST</code>.</td><td><a href="web/logout.php"><code>logout.php</code></a></td></tr>
 </tbody></table>
 
 </details>
@@ -293,7 +293,7 @@
 
 <table width="100%"><thead><tr><th align="left" width="250">Обработчик</th><th align="left" width="450">Вход и доступ</th><th align="left" width="300">Ответ</th></tr></thead><tbody>
 <tr><td>GET <code>/api/check-progress.php?id=…</code></td><td>32-значный идентификатор; сессия и доступ к отчёту.</td><td>JSON: <code>status</code>, <code>current_step</code>, <code>error</code>;401/403/404 при отказе.</td></tr>
-<tr><td>POST <code>/api/process-prompts.php</code></td><td>Сохранённый адрес генерации.</td><td>JSON403; внешний вызов не выполняется.</td></tr>
+<tr><td>POST <code>/api/process-prompts.php</code></td><td>Сохранённый адрес генерации.</td><td>JSON 403; внешний вызов не выполняется.</td></tr>
 </tbody></table>
 
 </details>
@@ -358,7 +358,7 @@ Composer и npm для обычных запросов приложения не
 
 <p align="center"><a href="docs/assets/readme-er.svg"><img src="docs/assets/readme-er.svg" width="1000" alt="Все 17 таблиц и основные физические и логические связи"></a></p>
 
-Схема содержит **17 таблиц, 165 столбцов и 4 внешнихключа SQL**. Полный демонстрационный набор — **271 запись**. Сплошные связи показывают FOREIGN KEY, пунктирные — связи приложения.
+Схема содержит **17 таблиц, 165 столбцов и 4 внешних ключа SQL**. Полный демонстрационный набор — **271 запись**. Сплошные связи показывают FOREIGN KEY, пунктирные — связи приложения.
 
 <details>
 <summary><strong>💾 Все таблицы базы · 17 таблиц</strong></summary>

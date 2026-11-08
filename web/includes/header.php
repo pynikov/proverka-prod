@@ -1,7 +1,10 @@
 <?php
 require_once __DIR__.'/config.php';
 $portfolioIsLanding=($GLOBALS['portfolio_route']??'')==='index.php';
-$portfolioTitle=$portfolioIsLanding?'Проверка контрагентов — демонстрационный веб-проект':(($pageTitle??'Демонстрация').' · Проверка контрагентов');
+$portfolioBrand='Проверка контрагентов';
+$portfolioBaseTitle=trim((string)($pageTitle??'Демонстрация'));
+if($portfolioBaseTitle==='')$portfolioBaseTitle='Демонстрация';
+$portfolioTitle=$portfolioIsLanding?'Проверка контрагентов — демонстрационный веб-проект':(str_ends_with($portfolioBaseTitle,$portfolioBrand)?$portfolioBaseTitle:$portfolioBaseTitle.' · '.$portfolioBrand);
 $portfolioDescription=$portfolioIsLanding?'Демонстрационный прототип сервиса проверки контрагентов: кабинет клиента, примеры отчётов, обращения и панель администратора. Вымышленные данные, доступ только на чтение.':($metaDescription??'Демонстрационные экраны сервиса проверки контрагентов.');
 $portfolioCanonical=rtrim(BASE_URL,'/').($portfolioIsLanding?'/':('/'.($GLOBALS['portfolio_route']??'')));
 if(($GLOBALS['portfolio_route']??'')==='page.php'&&isset($_GET['slug']))$portfolioCanonical.='?slug='.rawurlencode($_GET['slug']);

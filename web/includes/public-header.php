@@ -37,6 +37,14 @@ if (empty($meta_title)) {
 if (empty($meta_description)) {
     $meta_description = 'Реквизиты компаний, примеры отчётов, история запросов и личный кабинет сервиса проверки контрагентов.';
 }
+$publicCanonicalPaths = [
+    'index.php' => '/',
+    'services.php' => '/services.php',
+    'how-it-works.php' => '/how-it-works.php',
+    'faq.php' => '/faq.php',
+    'search.php' => '/search.php',
+];
+$publicCanonical = rtrim(BASE_URL, '/') . ($publicCanonicalPaths[$GLOBALS['portfolio_route'] ?? ''] ?? '/');
 ?>
 <!DOCTYPE html>
 <html lang="ru">
@@ -53,7 +61,7 @@ if (empty($meta_description)) {
     <link rel="stylesheet" href="<?php echo rtrim(BASE_URL,'/'); ?>/css/style.css">
     <link rel="stylesheet" href="<?php echo rtrim(BASE_URL,'/'); ?>/css/new-stats-style.css">
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><?php if(in_array($GLOBALS['portfolio_route']??'', ['search.php','services.php','how-it-works.php','faq.php'],true)): ?><link rel="stylesheet" href="/css/ui-audit.css?v=20261108-1"><?php endif; ?>
-<link rel="stylesheet" href="/css/demo-access.css"><link rel="canonical" href="<?=sanitize(BASE_URL)?>"><script src="/assets/vendor/bootstrap.bundle.min.js" defer></script><script src="/js/demo-access.js" defer></script><link rel="stylesheet" href="/css/demo-rail.css"><script src="/js/demo-rail.js" defer></script></head>
+<link rel="stylesheet" href="/css/demo-access.css"><link rel="canonical" href="<?=sanitize($publicCanonical)?>"><script src="/assets/vendor/bootstrap.bundle.min.js" defer></script><script src="/js/demo-access.js" defer></script><link rel="stylesheet" href="/css/demo-rail.css"><script src="/js/demo-rail.js" defer></script></head>
 <body><?php require __DIR__."/demo-access.php"; ?>
     <header class="bg-dark text-white py-3">
         <div class="container">

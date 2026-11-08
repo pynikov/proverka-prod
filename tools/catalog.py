@@ -9,8 +9,27 @@ def put(path,text):
  p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True)
  if p.suffix=='.md':text=re.sub(r'(?<=[0-9])(?=[А-Яа-яЁё])|(?<=[А-Яа-яЁё])(?=[0-9])',' ',text)
  p.write_bytes(text.encode('utf8'))
+
+def typography(text):
+ text=text.replace('внешнихключа','внешних ключа')
+ text=re.sub(r'\b(при|через)(GET|POST)\b',r'\1 <code>\2</code>',text)
+ text=re.sub(r'(?<=[А-Яа-яЁё])(GET|POST|JSON)\b',r' <code>\1</code>',text)
+ text=text.replace('при `GET`','при <code>GET</code>').replace('через `POST`','через <code>POST</code>')
+ text=re.sub(r'\bJSON(\d{3})\b',r'JSON \1',text)
+ text=re.sub(r'·(?=\d)', '· ', text)
+ return text
+
+def portable_ui(value):
+ if isinstance(value,dict):return {k:portable_ui(v) for k,v in value.items()}
+ if isinstance(value,list):return [portable_ui(v) for v in value]
+ if isinstance(value,str) and value.startswith(('http://','https://')):
+  parts=urllib.parse.urlsplit(value)
+  if parts.scheme in ['http','https'] and parts.hostname in ['127.0.0.1','localhost','::1']:
+   return urllib.parse.urlunsplit(('', '', parts.path or '/', parts.query, parts.fragment))
+ return value
 def files():return sorted(set(subprocess.check_output(['git','-C',str(ROOT),'ls-files','--cached','--others','--exclude-standard'],text=True,encoding='utf8').splitlines()))
-pages=json.loads((ROOT/'docs/UI_CATALOG.json').read_text(encoding='utf8'))['pages'];titles={}
+ui_catalog=portable_ui(json.loads((ROOT/'docs/UI_CATALOG.json').read_text(encoding='utf8')))
+pages=ui_catalog['pages'];titles={}
 for page in pages:titles.setdefault(urllib.parse.urlsplit(page['path']).path.lstrip('/'),page['title'])
 screen_names={x['file']:x['title'] for x in json.loads((ROOT/'screenshots/CATALOG.json').read_text(encoding='utf8'))['screens']}
 include_names={'config.php':'Внешняя конфигурация и подключение mysqli','portfolio.php':'Сессия, роли, принадлежность, CSRF и безопасный HTML','functions.php':'Заглушка отправки почты','web-search.php':'Заглушки внешнего поиска','request-logger.php':'Компонент истории запросов','wdsr-attribution.php':'Видимые сведения разработчика','header.php':'Шапка кабинета','footer.php':'Подвал кабинета','public-header.php':'Публичная шапка','public-menu.php':'Публичное меню','public-footer.php':'Публичный подвал','menu.php':'Общее меню','report-header.php':'Шапка отчёта','report-footer.php':'Подвал отчёта','admin-layout-start.php':'Навигация администратора','admin-layout-end.php':'Завершение панели администратора','demo-access.php':'Панель выбора кабинета','RobokassaHelper.php':'Наследуемый платёжный вспомогательный класс'}
@@ -50,6 +69,7 @@ def purpose(path):
   return {'user-dashboard-reports.php':'Карточки отчётов клиента','user-dashboard-profile.php':'Поля профиля и окно удаления','user-dashboard-payments.php':'История оплат клиента','user-dashboard-logs.php':'История входов клиента','robots.txt':'Правила индексирования','sitemap.xml':'Карта публичных адресов'}[rel]
  return {'README.md':'Обзор и навигация','LICENSE':'WDSR Attribution License','NOTICE':'Сведения правообладателя','VERSION':'Версия выпуска','CHANGELOG.md':'История подтверждённых выпусков','SECURITY.md':'Безопасность','THIRD_PARTY_NOTICES.md':'Лицензии сторонних компонентов','.gitignore':'Исключение приватных и рабочих данных','.gitattributes':'Строки LF и бинарные ресурсы'}[path]
 if not args.write:print(json.dumps({'files':len(files()),'mode':'dry-run'}));raise SystemExit(0)
+put('docs/UI_CATALOG.json',json.dumps(ui_catalog,ensure_ascii=False,indent=2)+'\n')
 for path in ['docs/FILE_CATALOG.md','docs/DIRECTORY_CATALOG.md','docs/REPOSITORY_INVENTORY.json','docs/CONTENT_HASHES.json','docs/assets/readme-structure.svg']:
  if not (ROOT/path).exists():put(path,'')
 data=files();directories={'.'}
@@ -65,10 +85,32 @@ inventory={'release':'1.0.0','files_count':len(data),'directories_count_excludin
 put('docs/REPOSITORY_INVENTORY.json',json.dumps(inventory,ensure_ascii=False,indent=2)+'\n')
 def table(headers,body):
  return '<table width="100%"><thead><tr>'+''.join('<th align="left">'+html.escape(x)+'</th>' for x in headers)+'</tr></thead><tbody>\n'+''.join('<tr>'+''.join('<td>'+x+'</td>' for x in row)+'</tr>\n' for row in body)+'</tbody></table>\n'
+
+def ui_table(headers,rows):
+ widths=[330,670] if len(headers)==2 else [250,450,300]
+ return '<table width="100%"><thead><tr>'+''.join(f'<th align="left" width="{w}">{html.escape(h)}</th>' for h,w in zip(headers,widths))+'</tr></thead><tbody>\n'+''.join('<tr>'+''.join('<td>'+v+'</td>' for v in row)+'</tr>\n' for row in rows)+'</tbody></table>\n'
+
+roles={'guest':'Посетитель','client':'Клиент','client-other':'Клиент — другой профиль','admin':'Администратор'}
+code=lambda s:'<code>'+html.escape(str(s))+'</code>'
+ui=['# Карта интерфейса\n\nВерсия 1.0.0. Перечень включает публичные страницы, два клиентских профиля и администратора, вложенные вкладки, формы и колонки таблиц. Общие формы входа/выхода и повторяющиеся действия строк сгруппированы; значения паролей и полей записей здесь не публикуются.\n']
+for page in pages:
+ body=f'Роль: **{roles[page["role"]]}** · адрес `{page["path"]}`.\n\n'
+ if page['tabs']:body+=ui_table(['Вкладка','Идентификатор'],[[html.escape(t['title']),code(t['id'])] for t in page['tabs']])
+ unique={}
+ for form in page['forms']:
+  signature=json.dumps(form,sort_keys=True,ensure_ascii=False);unique.setdefault(signature,{'form':form,'instances':0})['instances']+=1
+ for i,item in enumerate(unique.values(),1):
+  form=item['form'];count=item['instances'];body+=f'**Форма {i}: `{form["method"].upper()} {form["action"]}`**'+(f' · {count} '+plural(count,'повторение','повторения','повторений')+' в строках' if count>1 else '')+'\n\n'
+  body+=ui_table(['Поле или действие','Тип','Подпись / варианты'],[[code(f['name'] or 'button'),html.escape(f['type']),html.escape(f['label'])+(' · '+html.escape(', '.join(f['options'])) if f.get('options') else '')] for f in form['fields']])
+ for i,t in enumerate(page['tables'],1):body+=f'**Таблица {i}:** '+', '.join('`'+h+'`' for h in t['headers'])+'.\n\n'
+ ui.append('<details>\n<summary><strong>'+html.escape(page['title'])+' · '+roles[page['role']]+'</strong></summary>\n\n'+body+'\n</details>\n')
+put('docs/UI_MAP.md','\n'.join(ui).rstrip()+'\n')
 put('docs/FILE_CATALOG.md','# Полный каталог файлов\n\nВыпуск1.0.0: '+str(len(data))+' '+plural(len(data),'файл','файла','файлов')+'.\n\n'+table(['Файл','Назначение'],[['<a href="../'+p+'"><code>'+p+'</code></a>',html.escape(purpose(p))] for p in data]))
 put('docs/DIRECTORY_CATALOG.md','# Все каталоги\n\nВыпуск1.0.0: '+str(len(directories)-1)+' '+plural(len(directories)-1,'каталог','каталога','каталогов')+' без корня. Прямые количества относятся к текущему каталогу, рекурсивные — ко всему поддереву.\n\n'+table(['Каталог','Файлов напрямую','Папок напрямую','Файлов рекурсивно','Папок рекурсивно'],[['<code>'+x['path']+'</code>',str(x['direct_files']),str(x['direct_directories']),str(x['recursive_files']),str(x['recursive_directories'])] for x in rows]))
 readme=(ROOT/'README.md').read_text(encoding='utf8');summary='Состав выпуска **1.0.0**: **'+str(len(data))+' файлов** и **'+str(len(directories)-1)+' '+plural(len(directories)-1,'каталог','каталога','каталогов')+'** без корня. Полный список соответствует файлам поставки в ветке <code>main</code>.'
 readme=re.sub(r'<!-- repository-counts:start -->.*?<!-- repository-counts:end -->','<!-- repository-counts:start -->\n'+summary+'\n<!-- repository-counts:end -->',readme,flags=re.S);put('README.md',readme)
+for path in [ROOT/'README.md',*sorted((ROOT/'docs').glob('*.md'))]:
+ put(path.relative_to(ROOT),typography(path.read_text(encoding='utf8')))
 subprocess.run([sys.executable,str(ROOT/'tools/build-diagrams.py')],check=True)
 text_suffix={'.md','.txt','.php','.py','.json','.sql','.xml','.svg','.yml','.yaml','.css','.js','.example'}
 for path in data:

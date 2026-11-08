@@ -12,7 +12,7 @@
       "forms": [
         {
           "method": "get",
-          "action": "http://127.0.0.1:19184/search.php",
+          "action": "/search.php",
           "id": "search-form",
           "fields": [
             {
@@ -3636,21 +3636,21 @@
             {
               "name": "result_url",
               "type": "text",
-              "label": "http://127.0.0.1:19184/payment-result.php",
+              "label": "/payment-result.php",
               "disabled": false,
               "readonly": true
             },
             {
               "name": "success_url",
               "type": "text",
-              "label": "http://127.0.0.1:19184/payment-success.php",
+              "label": "/payment-success.php",
               "disabled": false,
               "readonly": true
             },
             {
               "name": "fail_url",
               "type": "text",
-              "label": "http://127.0.0.1:19184/payment-fail.php",
+              "label": "/payment-fail.php",
               "disabled": false,
               "readonly": true
             },
