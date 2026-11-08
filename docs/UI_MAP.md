@@ -209,6 +209,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST ?tab=profile`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -216,6 +217,7 @@
 <tr><td><code>email</code></td><td>email</td><td>Электронная почта</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Сохранить изменения</td></tr>
 </tbody></table>
+
 **Форма 3: `POST ?tab=profile`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -225,6 +227,7 @@
 <tr><td><code>confirm_password</code></td><td>password</td><td>Подтвердите новый пароль</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Изменить пароль</td></tr>
 </tbody></table>
+
 **Форма 4: `POST ?tab=profile`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -248,6 +251,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Таблица 1:** `Дата и время`, `Действие`, `IP адрес`, `Браузер`, `ОС`, `Устройство`.
 
 
@@ -264,6 +268,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /support.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -398,18 +403,21 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-dashboard.php`** · 6 повторений в строках
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>note_id</code></td><td>hidden</td><td>note_id</td></tr>
 <tr><td><code>toggle_note</code></td><td>submit</td><td>Изменить статус заметки</td></tr>
 </tbody></table>
+
 **Форма 3: `POST /admin-dashboard.php`** · 6 повторений в строках
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>note_id</code></td><td>hidden</td><td>note_id</td></tr>
 <tr><td><code>delete_note</code></td><td>submit</td><td>Удалить заметку</td></tr>
 </tbody></table>
+
 **Форма 4: `POST /admin-dashboard.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -430,18 +438,21 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-dashboard.php`** · 6 повторений в строках
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>note_id</code></td><td>hidden</td><td>note_id</td></tr>
 <tr><td><code>toggle_note</code></td><td>submit</td><td>Изменить статус заметки</td></tr>
 </tbody></table>
+
 **Форма 3: `POST /admin-dashboard.php`** · 6 повторений в строках
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>note_id</code></td><td>hidden</td><td>note_id</td></tr>
 <tr><td><code>delete_note</code></td><td>submit</td><td>Удалить заметку</td></tr>
 </tbody></table>
+
 **Форма 4: `POST /admin-dashboard.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -462,6 +473,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `GET /admin-reports.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -470,6 +482,7 @@
 <tr><td><code>search</code></td><td>text</td><td>ИНН, сайт или ID отчета</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Найти</td></tr>
 </tbody></table>
+
 **Форма 3: `POST /admin-reports.php`** · 25 повторений в строках
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -477,6 +490,7 @@
 <tr><td><code>action</code></td><td>submit</td><td>action</td></tr>
 <tr><td><code>action</code></td><td>submit</td><td>action</td></tr>
 </tbody></table>
+
 **Таблица 1:** `ID`, `Входные данные`, `Тип`, `Статус`, `Дата создания`, `Время`, `Ссылка`, `Действия`.
 
 
@@ -493,6 +507,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-report-view.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -523,6 +538,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-users.php`** · 24 повторения в строках
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -530,6 +546,7 @@
 <tr><td><code>user_id</code></td><td>hidden</td><td>user_id</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td></td></tr>
 </tbody></table>
+
 **Форма 3: `POST /admin-users.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -542,6 +559,7 @@
 <tr><td><code>button</code></td><td>button</td><td>Закрыть</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Сохранить изменения</td></tr>
 </tbody></table>
+
 **Таблица 1:** `ID`, `Email`, `Роль`, `Статус`, `Отчетов`, `Входов`, `Последний вход`, `Регистрация`, `Действия`.
 
 
@@ -558,12 +576,14 @@
 <tr><td>Неделя</td><td><code>tab-week</code></td></tr>
 <tr><td>Месяц</td><td><code>tab-month</code></td></tr>
 </tbody></table>
+
 **Форма 1: `POST /logout.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Таблица 1:** `ID`, `Email`, `Роль`, `Статус`, `Дата регистрации`.
 
 **Таблица 2:** `ID`, `Email`, `Роль`, `Статус`, `Время`.
@@ -586,6 +606,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-smtp-settings.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -598,6 +619,7 @@
 <tr><td><code>from_name</code></td><td>text</td><td>Имя отправителя</td></tr>
 <tr><td><code>save_smtp</code></td><td>submit</td><td>save_smtp</td></tr>
 </tbody></table>
+
 **Форма 3: `POST /admin-smtp-settings.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -618,6 +640,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-payment.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -632,6 +655,7 @@
 <tr><td><code>is_active</code></td><td>checkbox</td><td>is_active</td></tr>
 <tr><td><code>save_settings</code></td><td>submit</td><td>save_settings</td></tr>
 </tbody></table>
+
 **Таблица 1:** `ID заказа`, `Сумма`, `Email`, `Статус`, `Дата создания`, `Дата оплаты`.
 
 
@@ -646,12 +670,14 @@
 <tr><td>Все наборы промтов</td><td><code>tab-list</code></td></tr>
 <tr><td>Создать набор</td><td><code>tab-create</code></td></tr>
 </tbody></table>
+
 **Форма 1: `POST /logout.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-prompts.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -664,6 +690,7 @@
 <tr><td><code>is_active</code></td><td>checkbox</td><td>Активный набор</td></tr>
 <tr><td><code>save_prompts</code></td><td>submit</td><td>save_prompts</td></tr>
 </tbody></table>
+
 **Таблица 1:** `ID`, `Название`, `Количество промтов`, `Статус`, `Дата создания`, `Действия`.
 
 
@@ -678,12 +705,14 @@
 <tr><td>Все наборы промтов</td><td><code>tab-list</code></td></tr>
 <tr><td>Редактировать</td><td><code>tab-create</code></td></tr>
 </tbody></table>
+
 **Форма 1: `POST /logout.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-prompts.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -697,6 +726,7 @@
 <tr><td><code>is_active</code></td><td>checkbox</td><td>Активный набор</td></tr>
 <tr><td><code>save_prompts</code></td><td>submit</td><td>save_prompts</td></tr>
 </tbody></table>
+
 **Таблица 1:** `ID`, `Название`, `Количество промтов`, `Статус`, `Дата создания`, `Действия`.
 
 
@@ -711,12 +741,14 @@
 <tr><td>Все страницы</td><td><code>tab-list</code></td></tr>
 <tr><td>Создать страницу</td><td><code>tab-create</code></td></tr>
 </tbody></table>
+
 **Форма 1: `POST /logout.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-pages.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -729,6 +761,7 @@
 <tr><td><code>meta_keywords</code></td><td>text</td><td>ключ 1, ключ 2</td></tr>
 <tr><td><code>save_page</code></td><td>submit</td><td>save_page</td></tr>
 </tbody></table>
+
 **Таблица 1:** `ID`, `Заголовок`, `Адрес страницы`, `Статус`, `Дата создания`, `Действия`.
 
 
@@ -743,12 +776,14 @@
 <tr><td>Все страницы</td><td><code>tab-list</code></td></tr>
 <tr><td>Редактировать</td><td><code>tab-create</code></td></tr>
 </tbody></table>
+
 **Форма 1: `POST /logout.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-pages.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -762,6 +797,7 @@
 <tr><td><code>meta_keywords</code></td><td>text</td><td>ключ 1, ключ 2</td></tr>
 <tr><td><code>save_page</code></td><td>submit</td><td>save_page</td></tr>
 </tbody></table>
+
 **Таблица 1:** `ID`, `Заголовок`, `Адрес страницы`, `Статус`, `Дата создания`, `Действия`.
 
 
@@ -776,12 +812,14 @@
 <tr><td>Все страницы</td><td><code>tab-list</code></td></tr>
 <tr><td>Редактировать</td><td><code>tab-create</code></td></tr>
 </tbody></table>
+
 **Форма 1: `POST /logout.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-pages.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -795,6 +833,7 @@
 <tr><td><code>meta_keywords</code></td><td>text</td><td>ключ 1, ключ 2</td></tr>
 <tr><td><code>save_page</code></td><td>submit</td><td>save_page</td></tr>
 </tbody></table>
+
 **Таблица 1:** `ID`, `Заголовок`, `Адрес страницы`, `Статус`, `Дата создания`, `Действия`.
 
 
@@ -811,6 +850,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-ads.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -855,21 +895,25 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-antivirus.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>create_snapshot</code></td><td>submit</td><td>create_snapshot</td></tr>
 </tbody></table>
+
 **Форма 3: `POST /admin-antivirus.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>check_changes</code></td><td>submit</td><td>check_changes</td></tr>
 </tbody></table>
+
 **Форма 4: `POST /admin-antivirus.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>clear_snapshots</code></td><td>submit</td><td>clear_snapshots</td></tr>
 </tbody></table>
+
 **Таблица 1:** `Дата создания`, `Файлов`, `Общий размер`.
 
 
@@ -886,6 +930,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `GET /admin-security.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -896,6 +941,7 @@
 <tr><td><code>type</code></td><td>select-one</td><td>type · Все типы, Поиск, Создание отчета, Просмотр отчета, Инициация оплаты, Успешная оплата, Авторизация, Регистрация</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Фильтр</td></tr>
 </tbody></table>
+
 **Форма 3: `POST /admin-security.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -922,12 +968,14 @@
 <tr><td>robots.txt</td><td><code>tab-robots</code></td></tr>
 <tr><td>.htaccess</td><td><code>tab-htaccess</code></td></tr>
 </tbody></table>
+
 **Форма 1: `POST /logout.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-seo-settings.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -936,12 +984,14 @@
 <tr><td><code>meta_keywords</code></td><td>text</td><td>Ключевые слова через запятую</td></tr>
 <tr><td><code>save_meta</code></td><td>submit</td><td>save_meta</td></tr>
 </tbody></table>
+
 **Форма 3: `POST /admin-seo-settings.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
 <tr><td><code>robots_content</code></td><td>textarea</td><td>robots_content</td></tr>
 <tr><td><code>save_robots</code></td><td>submit</td><td>save_robots</td></tr>
 </tbody></table>
+
 **Форма 4: `POST /admin-seo-settings.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -962,6 +1012,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `GET /admin-tickets.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -970,6 +1021,7 @@
 <tr><td><code>category</code></td><td>select-one</td><td>category · Все, Общие вопросы, Технические, Оплата, Ошибки</td></tr>
 <tr><td><code>per_page</code></td><td>select-one</td><td>per_page · 25, 50, 100, 200</td></tr>
 </tbody></table>
+
 **Форма 3: `POST /admin-tickets.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -997,6 +1049,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-tickets.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -1004,6 +1057,7 @@
 <tr><td><code>priority</code></td><td>select-one</td><td>priority · Низкий, Обычный, Высокий, Срочный</td></tr>
 <tr><td><code>change_priority</code></td><td>hidden</td><td>change_priority</td></tr>
 </tbody></table>
+
 **Форма 3: `POST /admin-tickets.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>
@@ -1045,6 +1099,7 @@
 <tr><td><code>csrf</code></td><td>hidden</td><td>csrf</td></tr>
 <tr><td><code>button</code></td><td>submit</td><td>Выйти</td></tr>
 </tbody></table>
+
 **Форма 2: `POST /admin-maintenance.php`**
 
 <table width="100%"><thead><tr><th align="left" width="250">Поле или действие</th><th align="left" width="450">Тип</th><th align="left" width="300">Подпись / варианты</th></tr></thead><tbody>

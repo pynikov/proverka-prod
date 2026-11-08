@@ -7,11 +7,14 @@ parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--write
 def plural(n,one,few,many):return one if n%10==1 and n%100!=11 else few if n%10 in [2,3,4] and n%100 not in [12,13,14] else many
 def put(path,text):
  p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True)
- if p.suffix=='.md':text=re.sub(r'(?<=[0-9])(?=[А-Яа-яЁё])|(?<=[А-Яа-яЁё])(?=[0-9])',' ',text)
+ if p.suffix=='.md':
+  text=re.sub(r'(?<=[0-9])(?=[А-Яа-яЁё])|(?<=[А-Яа-яЁё])(?=[0-9])',' ',text)
+  text=re.sub(r'(?m)^(.*</(?:details|table)>[ \t]*)\n(?=[ \t]*\S)',r'\1\n\n',text)
  p.write_bytes(text.encode('utf8'))
 
 def typography(text):
  text=text.replace('внешнихключа','внешних ключа')
+ text=text.replace('пятьSVG-схем','пять SVG-схем')
  text=re.sub(r'\b(при|через)(GET|POST)\b',r'\1 <code>\2</code>',text)
  text=re.sub(r'(?<=[А-Яа-яЁё])(GET|POST|JSON)\b',r' <code>\1</code>',text)
  text=text.replace('при `GET`','при <code>GET</code>').replace('через `POST`','через <code>POST</code>')
@@ -105,8 +108,8 @@ for page in pages:
  for i,t in enumerate(page['tables'],1):body+=f'**Таблица {i}:** '+', '.join('`'+h+'`' for h in t['headers'])+'.\n\n'
  ui.append('<details>\n<summary><strong>'+html.escape(page['title'])+' · '+roles[page['role']]+'</strong></summary>\n\n'+body+'\n</details>\n')
 put('docs/UI_MAP.md','\n'.join(ui).rstrip()+'\n')
-put('docs/FILE_CATALOG.md','# Полный каталог файлов\n\nВыпуск1.0.0: '+str(len(data))+' '+plural(len(data),'файл','файла','файлов')+'.\n\n'+table(['Файл','Назначение'],[['<a href="../'+p+'"><code>'+p+'</code></a>',html.escape(purpose(p))] for p in data]))
-put('docs/DIRECTORY_CATALOG.md','# Все каталоги\n\nВыпуск1.0.0: '+str(len(directories)-1)+' '+plural(len(directories)-1,'каталог','каталога','каталогов')+' без корня. Прямые количества относятся к текущему каталогу, рекурсивные — ко всему поддереву.\n\n'+table(['Каталог','Файлов напрямую','Папок напрямую','Файлов рекурсивно','Папок рекурсивно'],[['<code>'+x['path']+'</code>',str(x['direct_files']),str(x['direct_directories']),str(x['recursive_files']),str(x['recursive_directories'])] for x in rows]))
+put('docs/FILE_CATALOG.md','# Полный каталог файлов\n\nВыпуск 1.0.0: '+str(len(data))+' '+plural(len(data),'файл','файла','файлов')+'.\n\n'+table(['Файл','Назначение'],[['<a href="../'+p+'"><code>'+p+'</code></a>',html.escape(purpose(p))] for p in data]))
+put('docs/DIRECTORY_CATALOG.md','# Все каталоги\n\nВыпуск 1.0.0: '+str(len(directories)-1)+' '+plural(len(directories)-1,'каталог','каталога','каталогов')+' без корня. Прямые количества относятся к текущему каталогу, рекурсивные — ко всему поддереву.\n\n'+table(['Каталог','Файлов напрямую','Папок напрямую','Файлов рекурсивно','Папок рекурсивно'],[['<code>'+x['path']+'</code>',str(x['direct_files']),str(x['direct_directories']),str(x['recursive_files']),str(x['recursive_directories'])] for x in rows]))
 readme=(ROOT/'README.md').read_text(encoding='utf8');summary='Состав выпуска **1.0.0**: **'+str(len(data))+' файлов** и **'+str(len(directories)-1)+' '+plural(len(directories)-1,'каталог','каталога','каталогов')+'** без корня. Полный список соответствует файлам поставки в ветке <code>main</code>.'
 readme=re.sub(r'<!-- repository-counts:start -->.*?<!-- repository-counts:end -->','<!-- repository-counts:start -->\n'+summary+'\n<!-- repository-counts:end -->',readme,flags=re.S);put('README.md',readme)
 for path in [ROOT/'README.md',*sorted((ROOT/'docs').glob('*.md'))]:

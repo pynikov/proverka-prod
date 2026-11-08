@@ -36,6 +36,7 @@
 <tr><td>Содержание</td><td>Администратор просматривает страницы, черновики, информационные блоки и шаблоны пяти разделов.</td></tr>
 <tr><td>Реестры и настройки</td><td>Администратор открывает клиентов, отчёты, журналы, метаданные и формы настройки.</td></tr>
 </tbody></table>
+
 <details>
 <summary><strong>👥 Роли и доступ · 3 роли</strong></summary>
 
@@ -73,6 +74,7 @@
 *Посетитель. Версия 1.0.0 · 08.11.2026 · 1440 px.*
 
 </details>
+
 <details>
 <summary><strong>💻 Выбор кабинета</strong></summary>
 
@@ -83,6 +85,7 @@
 *Посетитель. Версия 1.0.0 · 08.11.2026 · 1440 px.*
 
 </details>
+
 <details>
 <summary><strong>💻 Кабинет клиента</strong></summary>
 
@@ -93,6 +96,7 @@
 *Клиент. Версия 1.0.0 · 08.11.2026 · 1440 px.*
 
 </details>
+
 <details>
 <summary><strong>💻 Панель администратора</strong></summary>
 
@@ -127,6 +131,7 @@
 </tbody></table>
 
 </details>
+
 <p align="center"><a href="docs/assets/readme-server-architecture.svg"><img src="docs/assets/readme-server-architecture.svg" width="1000" alt="Nginx, PHP-FPM, приложение, MySQL и внешняя приватная конфигурация"></a></p>
 
 <details>
@@ -143,6 +148,7 @@
 </tbody></table>
 
 </details>
+
 Примеры развёртывания находятся в [deploy](deploy), порядок установки — в [docs/INSTALL.md](docs/INSTALL.md).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -189,6 +195,7 @@
 </tbody></table>
 
 </details>
+
 <details>
 <summary><strong>🗂️ Сохранённые адреса завершённых потоков · 12 обработчиков</strong></summary>
 
@@ -208,6 +215,7 @@
 </tbody></table>
 
 </details>
+
 [Полный каталог HTTP-обработчиков и прав](docs/ROUTES.md).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -234,6 +242,7 @@
 </tbody></table>
 
 </details>
+
 Формы профиля, удаления аккаунта, обращения и ответа, а также все колонки и состояния перечислены в [карте интерфейса](docs/UI_MAP.md). Прямые адреса четырёх файлов вкладок возвращают 404: они подключаются внутри `user-dashboard.php`.
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -269,6 +278,7 @@
 </tbody></table>
 
 </details>
+
 [Вложенные вкладки, поля всех форм и колонки таблиц](docs/UI_MAP.md) · [HTTP-обработчики](docs/ROUTES.md).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -288,6 +298,7 @@
 <tr><td>Локальные библиотеки</td><td>Bootstrap, Chart.js, Font Awesome и шрифты.</td><td><a href="web/assets/vendor/"><code>web/assets/vendor/</code></a></td></tr>
 <tr><td>Установка и сопровождение</td><td>Импорт, проверка окружения, HTTP-контракты и каталоги.</td><td><a href="tools/"><code>tools/</code></a></td></tr>
 </tbody></table>
+
 <details>
 <summary><strong>🌐 Все JSON-обработчики · 2 записи</strong></summary>
 
@@ -297,6 +308,7 @@
 </tbody></table>
 
 </details>
+
 <details>
 <summary><strong>🧰 Инструменты сопровождения</strong></summary>
 
@@ -311,6 +323,7 @@
 </tbody></table>
 
 </details>
+
 Задания cron и таймеры systemd для приложения не требуются. Наследуемые платёжные классы и заглушки поиска сохранены в полном коде, но не являются действующими внешними интеграциями. Пользовательские вложения не поставляются.
 
 [Развёртывание](docs/INSTALL.md) · [Эксплуатация](docs/OPERATIONS.md) · [Безопасность](SECURITY.md).
@@ -346,6 +359,7 @@
 </tbody></table>
 
 </details>
+
 Composer и npm для обычных запросов приложения не нужны. Все библиотеки интерфейса включены локально. Логотипы Devicon: [исходные SVG и источники](docs/assets/technology-logos), редакция `54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08`, [MIT](docs/assets/technology-logos/LICENSE). [Уведомления сторонних компонентов](THIRD_PARTY_NOTICES.md).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -384,6 +398,7 @@ Composer и npm для обычных запросов приложения не
 </tbody></table>
 
 </details>
+
 [Все столбцы и ограничения](docs/DATABASE.md) · [Схема](database/schema.sql) · [Полный демонстрационный дамп](database/demo.sql) · [Контрольные суммы и количества](database/MANIFEST.json).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -404,11 +419,12 @@ Composer и npm для обычных запросов приложения не
 - Переносимая внешняя конфигурация и общее подключение страницы обслуживания.
 - Проверяемый импорт, локальный запуск и примеры Nginx/PHP-FPM.
 - Полные каталоги файлов, экранов, форм, HTTP-обработчиков и столбцов базы.
-- Галерея 79 снимков и пятьSVG-схем.
+- Галерея 79 снимков и пять SVG-схем.
 
 [История выпуска](CHANGELOG.md) · [Состав и назначение](docs/RELEASE.md).
 
 </details>
+
 **Создание сайтов [WDSR.RU](https://wdsr.ru/).**
 
 © 2026 Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус». ИНН 5043091883 · КПП 504301001 · ОГРН 1255000092995.
