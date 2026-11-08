@@ -1,6 +1,6 @@
 {
   "release": "1.0.0",
-  "files_count": 250,
+  "files_count": 252,
   "directories_count_excluding_root": 31,
   "files": [
     {
@@ -728,6 +728,10 @@
       "purpose": "Стили интерфейса: demo-access"
     },
     {
+      "path": "web/css/demo-presentation.css",
+      "purpose": "Стили интерфейса: demo-presentation"
+    },
+    {
       "path": "web/css/demo-rail.css",
       "purpose": "Стили интерфейса: demo-rail"
     },
@@ -884,6 +888,10 @@
       "purpose": "Браузерный сценарий: demo-access"
     },
     {
+      "path": "web/js/demo-presentation.js",
+      "purpose": "Браузерный сценарий: demo-presentation"
+    },
+    {
       "path": "web/js/demo-rail.js",
       "purpose": "Браузерный сценарий: demo-rail"
     },
@@ -1009,7 +1017,7 @@
       "path": ".",
       "direct_files": 9,
       "direct_directories": 7,
-      "recursive_files": 250,
+      "recursive_files": 252,
       "recursive_directories": 31
     },
     {
@@ -1121,7 +1129,7 @@
       "path": "web",
       "direct_files": 46,
       "direct_directories": 6,
-      "recursive_files": 105,
+      "recursive_files": 107,
       "recursive_directories": 15
     },
     {
@@ -1175,9 +1183,9 @@
     },
     {
       "path": "web/css",
-      "direct_files": 12,
+      "direct_files": 13,
       "direct_directories": 0,
-      "recursive_files": 12,
+      "recursive_files": 13,
       "recursive_directories": 0
     },
     {
@@ -1224,9 +1232,9 @@
     },
     {
       "path": "web/js",
-      "direct_files": 6,
+      "direct_files": 7,
       "direct_directories": 0,
-      "recursive_files": 6,
+      "recursive_files": 7,
       "recursive_directories": 0
     }
   ]

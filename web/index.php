@@ -1,4 +1,5 @@
 <?php
+header('X-Robots-Tag: index, follow, max-image-preview:large');
 require_once __DIR__.'/includes/config.php';
 $showcaseDb=connectDB();
 $showcaseStats=$showcaseDb->query('SELECT COUNT(*) reports FROM reports')->fetch_assoc();

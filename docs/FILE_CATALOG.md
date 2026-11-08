@@ -1,6 +1,6 @@
 # Полный каталог файлов
 
-Выпуск 1.0.0: 250 файлов.
+Выпуск 1.0.0: 252 файла.
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Строки LF и бинарные ресурсы</td></tr>
@@ -184,6 +184,7 @@
 <tr><td><a href="../web/css/admin.css"><code>web/css/admin.css</code></a></td><td>Стили интерфейса: admin</td></tr>
 <tr><td><a href="../web/css/auth.css"><code>web/css/auth.css</code></a></td><td>Стили интерфейса: auth</td></tr>
 <tr><td><a href="../web/css/demo-access.css"><code>web/css/demo-access.css</code></a></td><td>Стили интерфейса: demo-access</td></tr>
+<tr><td><a href="../web/css/demo-presentation.css"><code>web/css/demo-presentation.css</code></a></td><td>Стили интерфейса: demo-presentation</td></tr>
 <tr><td><a href="../web/css/demo-rail.css"><code>web/css/demo-rail.css</code></a></td><td>Стили интерфейса: demo-rail</td></tr>
 <tr><td><a href="../web/css/new-stats-style.css"><code>web/css/new-stats-style.css</code></a></td><td>Стили интерфейса: new-stats-style</td></tr>
 <tr><td><a href="../web/css/portfolio.css"><code>web/css/portfolio.css</code></a></td><td>Стили интерфейса: portfolio</td></tr>
@@ -223,6 +224,7 @@
 <tr><td><a href="../web/index.php"><code>web/index.php</code></a></td><td>Главная страница и поиск</td></tr>
 <tr><td><a href="../web/js/admin.js"><code>web/js/admin.js</code></a></td><td>Браузерный сценарий: admin</td></tr>
 <tr><td><a href="../web/js/demo-access.js"><code>web/js/demo-access.js</code></a></td><td>Браузерный сценарий: demo-access</td></tr>
+<tr><td><a href="../web/js/demo-presentation.js"><code>web/js/demo-presentation.js</code></a></td><td>Браузерный сценарий: demo-presentation</td></tr>
 <tr><td><a href="../web/js/demo-rail.js"><code>web/js/demo-rail.js</code></a></td><td>Браузерный сценарий: demo-rail</td></tr>
 <tr><td><a href="../web/js/main.js"><code>web/js/main.js</code></a></td><td>Браузерный сценарий: main</td></tr>
 <tr><td><a href="../web/js/portfolio.js"><code>web/js/portfolio.js</code></a></td><td>Браузерный сценарий: portfolio</td></tr>
