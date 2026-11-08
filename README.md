@@ -160,7 +160,7 @@
 ## 📂 Структура проекта
 
 <!-- repository-counts:start -->
-Состав выпуска **1.0.0**: **252 файлов** и **31 каталог** без корня. Полный список соответствует файлам поставки в ветке <code>main</code>.
+Состав выпуска **1.0.0**: **261 файлов** и **32 каталога** без корня. Полный список соответствует файлам поставки в ветке <code>main</code>.
 <!-- repository-counts:end -->
 
 <p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура полного состава выпуска 1.0.0"></a></p>
@@ -425,12 +425,37 @@ Composer и npm для обычных запросов приложения не
 
 </details>
 
-**Создание сайтов [WDSR.RU](https://wdsr.ru/).**
-
-© 2026 Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус». ИНН 5043091883 · КПП 504301001 · ОГРН 1255000092995.
-
 Условия использования — [WDSR Attribution License](LICENSE). [Атрибуция](docs/ATTRIBUTION.md) · [Безопасность](SECURITY.md) · [Документация](docs/INDEX.md).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
+
+<!-- wdsr-attribution:start -->
+
+<hr>
+
+<p align="center">
+  <strong><a href="https://wdsr.ru/">Создание сайтов WDSR.RU</a></strong><br>
+  © 2026 Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»<br>
+  <strong>ИНН</strong> 5043091883 &nbsp;·&nbsp; <strong>КПП</strong> 504301001 &nbsp;·&nbsp; <strong>ОГРН</strong> 1255000092995
+</p>
+
+<p align="center">
+  Разработчик<br>
+  <strong>Пыников Дмитрий Дмитриевич</strong> &nbsp;·&nbsp; <a href="https://t.me/pynikovdd">@pynikovdd</a>
+</p>
+
+<p align="center">
+  <a href="https://vk.com/pynikovdd"><img src="docs/assets/wdsr/vk.svg" width="112" height="32" alt="ВКонтакте — @pynikovdd"></a>
+  <a href="https://dzen.ru/pynikovdd"><img src="docs/assets/wdsr/dzen.svg" width="112" height="32" alt="Дзен — @pynikovdd"></a>
+  <a href="https://t.me/pynikovdd"><img src="docs/assets/wdsr/telegram.svg" width="112" height="32" alt="Telegram — @pynikovdd"></a>
+  <a href="https://max.ru/pynikovdd"><img src="docs/assets/wdsr/max.svg" width="112" height="32" alt="MAX — @pynikovdd"></a>
+  <a href="https://x.com/pynikovdd"><img src="docs/assets/wdsr/x.svg" width="112" height="32" alt="X — @pynikovdd"></a>
+  <a href="https://www.youtube.com/@pynikovdd"><img src="docs/assets/wdsr/youtube.svg" width="112" height="32" alt="YouTube — @pynikovdd"></a>
+  <a href="https://rutube.ru/u/pynikovdd/"><img src="docs/assets/wdsr/rutube.svg" width="112" height="32" alt="RUTUBE — @pynikovdd"></a>
+</p>
+
+<p align="center"><a href="NOTICE">Сведения о правообладателе</a></p>
+
+<!-- wdsr-attribution:end -->

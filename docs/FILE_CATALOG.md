@@ -1,6 +1,6 @@
 # Полный каталог файлов
 
-Выпуск 1.0.0: 252 файла.
+Выпуск 1.0.0: 261 файл.
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Строки LF и бинарные ресурсы</td></tr>
@@ -61,6 +61,15 @@
 <tr><td><a href="../docs/assets/technology-logos/mysql.svg"><code>docs/assets/technology-logos/mysql.svg</code></a></td><td>Devicon: mysql.svg; оригинал, лицензия или источник</td></tr>
 <tr><td><a href="../docs/assets/technology-logos/nginx.svg"><code>docs/assets/technology-logos/nginx.svg</code></a></td><td>Devicon: nginx.svg; оригинал, лицензия или источник</td></tr>
 <tr><td><a href="../docs/assets/technology-logos/php.svg"><code>docs/assets/technology-logos/php.svg</code></a></td><td>Devicon: php.svg; оригинал, лицензия или источник</td></tr>
+<tr><td><a href="../docs/assets/wdsr/LICENSE-CC0.txt"><code>docs/assets/wdsr/LICENSE-CC0.txt</code></a></td><td>Векторная обзорная схема: LICENSE-CC0.txt</td></tr>
+<tr><td><a href="../docs/assets/wdsr/SOURCES.json"><code>docs/assets/wdsr/SOURCES.json</code></a></td><td>Векторная обзорная схема: SOURCES.json</td></tr>
+<tr><td><a href="../docs/assets/wdsr/dzen.svg"><code>docs/assets/wdsr/dzen.svg</code></a></td><td>Векторная обзорная схема: dzen.svg</td></tr>
+<tr><td><a href="../docs/assets/wdsr/max.svg"><code>docs/assets/wdsr/max.svg</code></a></td><td>Векторная обзорная схема: max.svg</td></tr>
+<tr><td><a href="../docs/assets/wdsr/rutube.svg"><code>docs/assets/wdsr/rutube.svg</code></a></td><td>Векторная обзорная схема: rutube.svg</td></tr>
+<tr><td><a href="../docs/assets/wdsr/telegram.svg"><code>docs/assets/wdsr/telegram.svg</code></a></td><td>Векторная обзорная схема: telegram.svg</td></tr>
+<tr><td><a href="../docs/assets/wdsr/vk.svg"><code>docs/assets/wdsr/vk.svg</code></a></td><td>Векторная обзорная схема: vk.svg</td></tr>
+<tr><td><a href="../docs/assets/wdsr/x.svg"><code>docs/assets/wdsr/x.svg</code></a></td><td>Векторная обзорная схема: x.svg</td></tr>
+<tr><td><a href="../docs/assets/wdsr/youtube.svg"><code>docs/assets/wdsr/youtube.svg</code></a></td><td>Векторная обзорная схема: youtube.svg</td></tr>
 <tr><td><a href="../screenshots/1.0.0/admin/ads-1440.png"><code>screenshots/1.0.0/admin/ads-1440.png</code></a></td><td>Снимок: Рекламные блоки</td></tr>
 <tr><td><a href="../screenshots/1.0.0/admin/client-dialog-390.png"><code>screenshots/1.0.0/admin/client-dialog-390.png</code></a></td><td>Снимок: Карточка клиента</td></tr>
 <tr><td><a href="../screenshots/1.0.0/admin/dashboard-1440.png"><code>screenshots/1.0.0/admin/dashboard-1440.png</code></a></td><td>Снимок: Панель администратора</td></tr>

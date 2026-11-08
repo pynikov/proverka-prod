@@ -1,7 +1,7 @@
 {
   "release": "1.0.0",
-  "files_count": 252,
-  "directories_count_excluding_root": 31,
+  "files_count": 261,
+  "directories_count_excluding_root": 32,
   "files": [
     {
       "path": ".gitattributes",
@@ -234,6 +234,42 @@
     {
       "path": "docs/assets/technology-logos/php.svg",
       "purpose": "Devicon: php.svg; оригинал, лицензия или источник"
+    },
+    {
+      "path": "docs/assets/wdsr/LICENSE-CC0.txt",
+      "purpose": "Векторная обзорная схема: LICENSE-CC0.txt"
+    },
+    {
+      "path": "docs/assets/wdsr/SOURCES.json",
+      "purpose": "Векторная обзорная схема: SOURCES.json"
+    },
+    {
+      "path": "docs/assets/wdsr/dzen.svg",
+      "purpose": "Векторная обзорная схема: dzen.svg"
+    },
+    {
+      "path": "docs/assets/wdsr/max.svg",
+      "purpose": "Векторная обзорная схема: max.svg"
+    },
+    {
+      "path": "docs/assets/wdsr/rutube.svg",
+      "purpose": "Векторная обзорная схема: rutube.svg"
+    },
+    {
+      "path": "docs/assets/wdsr/telegram.svg",
+      "purpose": "Векторная обзорная схема: telegram.svg"
+    },
+    {
+      "path": "docs/assets/wdsr/vk.svg",
+      "purpose": "Векторная обзорная схема: vk.svg"
+    },
+    {
+      "path": "docs/assets/wdsr/x.svg",
+      "purpose": "Векторная обзорная схема: x.svg"
+    },
+    {
+      "path": "docs/assets/wdsr/youtube.svg",
+      "purpose": "Векторная обзорная схема: youtube.svg"
     },
     {
       "path": "screenshots/1.0.0/admin/ads-1440.png",
@@ -1017,8 +1053,8 @@
       "path": ".",
       "direct_files": 9,
       "direct_directories": 7,
-      "recursive_files": 252,
-      "recursive_directories": 31
+      "recursive_files": 261,
+      "recursive_directories": 32
     },
     {
       "path": ".github",
@@ -1059,21 +1095,28 @@
       "path": "docs",
       "direct_files": 16,
       "direct_directories": 1,
-      "recursive_files": 33,
-      "recursive_directories": 2
+      "recursive_files": 42,
+      "recursive_directories": 3
     },
     {
       "path": "docs/assets",
       "direct_files": 5,
-      "direct_directories": 1,
-      "recursive_files": 17,
-      "recursive_directories": 1
+      "direct_directories": 2,
+      "recursive_files": 26,
+      "recursive_directories": 2
     },
     {
       "path": "docs/assets/technology-logos",
       "direct_files": 12,
       "direct_directories": 0,
       "recursive_files": 12,
+      "recursive_directories": 0
+    },
+    {
+      "path": "docs/assets/wdsr",
+      "direct_files": 9,
+      "direct_directories": 0,
+      "recursive_files": 9,
       "recursive_directories": 0
     },
     {

@@ -1,17 +1,18 @@
 # Все каталоги
 
-Выпуск 1.0.0: 31 каталог без корня. Прямые количества относятся к текущему каталогу, рекурсивные — ко всему поддереву.
+Выпуск 1.0.0: 32 каталога без корня. Прямые количества относятся к текущему каталогу, рекурсивные — ко всему поддереву.
 
 <table width="100%"><thead><tr><th align="left">Каталог</th><th align="left">Файлов напрямую</th><th align="left">Папок напрямую</th><th align="left">Файлов рекурсивно</th><th align="left">Папок рекурсивно</th></tr></thead><tbody>
-<tr><td><code>.</code></td><td>9</td><td>7</td><td>252</td><td>31</td></tr>
+<tr><td><code>.</code></td><td>9</td><td>7</td><td>261</td><td>32</td></tr>
 <tr><td><code>.github</code></td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
 <tr><td><code>.github/workflows</code></td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
 <tr><td><code>database</code></td><td>3</td><td>0</td><td>3</td><td>0</td></tr>
 <tr><td><code>deploy</code></td><td>4</td><td>1</td><td>12</td><td>1</td></tr>
 <tr><td><code>deploy/error-pages</code></td><td>8</td><td>0</td><td>8</td><td>0</td></tr>
-<tr><td><code>docs</code></td><td>16</td><td>1</td><td>33</td><td>2</td></tr>
-<tr><td><code>docs/assets</code></td><td>5</td><td>1</td><td>17</td><td>1</td></tr>
+<tr><td><code>docs</code></td><td>16</td><td>1</td><td>42</td><td>3</td></tr>
+<tr><td><code>docs/assets</code></td><td>5</td><td>2</td><td>26</td><td>2</td></tr>
 <tr><td><code>docs/assets/technology-logos</code></td><td>12</td><td>0</td><td>12</td><td>0</td></tr>
+<tr><td><code>docs/assets/wdsr</code></td><td>9</td><td>0</td><td>9</td><td>0</td></tr>
 <tr><td><code>screenshots</code></td><td>1</td><td>1</td><td>80</td><td>5</td></tr>
 <tr><td><code>screenshots/1.0.0</code></td><td>0</td><td>4</td><td>79</td><td>4</td></tr>
 <tr><td><code>screenshots/1.0.0/admin</code></td><td>43</td><td>0</td><td>43</td><td>0</td></tr>
