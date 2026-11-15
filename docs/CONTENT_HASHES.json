@@ -166,7 +166,7 @@
     "tools/build-diagrams.py": "14e01ffb6a723b0ba1ae9751cc3c8cd9d871fa8405e1710acdf2d407b41c95db",
     "tools/catalog.py": "76f6ca511941abe2611ca4c6331dad83e64c1f9a32730ae06eb77919c138c3e5",
     "tools/check-configuration.php": "7bdbc9a958c5feb1d2f4829b97972f3e94c4c3258d34588523a655e878b2a9b3",
-    "tools/check-docs.py": "fb3d93999e2f7795e59dd878b21719f828ba63b8f24a200d69603891012e3f00",
+    "tools/check-docs.py": "c86f2d8ec798115f975657f90241d56c4a04629970f598761bf4a1e59e779883",
     "tools/check-environment.php": "2ec66104a27c63d134b8de0d1e569767f1334b8c5db4e9a8e66a61beeabb3ee2",
     "tools/check_publication.py": "e5988189f7c4de8863e581677b648b2ab7ece93733e9aee355c8490f249d3391",
     "tools/import-demo.py": "ecf538ef925761c2ed3ab688f3331d3ecf341bf928ac5c3624023d93a1a5b952",

@@ -25,7 +25,7 @@ for key in keys:check(parser.ids.count(key)==1,'Якорь:'+key)
 menu=readme.split('### Разделы',1)[1].split('</table>',1)[0];check(menu.count('<td ')==12,'Меню должно содержать12ячеек')
 check(all(w=='100%' for w in parser.tables),'Ширина таблиц README')
 check(readme.count('<details>')==readme.count('</details>'),'Парность details')
-check(len([i for i in parser.images if not i.get('src','').startswith('docs/assets/wdsr/')])==10,'Логотип,4экрана и5схем')
+check(len([i for i in parser.images if not i.get('src','').startswith(('docs/assets/wdsr/','docs/assets/menu/'))])==10,'Логотип,4экрана и5схем')
 for image in parser.images:check(bool(image.get('alt')),'Altизображения')
 for path in [ROOT/'README.md',*sorted((ROOT/'docs').glob('*.md'))]:
  text=path.read_text(encoding='utf8');p=Links();p.feed(text);refs=p.refs+re.findall(r'(?<!!)\[[^\]]+\]\(([^)]+)\)',text)
