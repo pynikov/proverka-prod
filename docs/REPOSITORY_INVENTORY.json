@@ -1,6 +1,6 @@
 {
   "release": "1.0.0",
-  "files_count": 280,
+  "files_count": 292,
   "directories_count_excluding_root": 33,
   "files": [
     {
@@ -176,48 +176,96 @@
       "purpose": "Руководство пользователя"
     },
     {
+      "path": "docs/assets/menu/01-mobile.svg",
+      "purpose": "Векторная обзорная схема: 01-mobile.svg"
+    },
+    {
       "path": "docs/assets/menu/01.svg",
       "purpose": "Векторная обзорная схема: 01.svg"
+    },
+    {
+      "path": "docs/assets/menu/02-mobile.svg",
+      "purpose": "Векторная обзорная схема: 02-mobile.svg"
     },
     {
       "path": "docs/assets/menu/02.svg",
       "purpose": "Векторная обзорная схема: 02.svg"
     },
     {
+      "path": "docs/assets/menu/03-mobile.svg",
+      "purpose": "Векторная обзорная схема: 03-mobile.svg"
+    },
+    {
       "path": "docs/assets/menu/03.svg",
       "purpose": "Векторная обзорная схема: 03.svg"
+    },
+    {
+      "path": "docs/assets/menu/04-mobile.svg",
+      "purpose": "Векторная обзорная схема: 04-mobile.svg"
     },
     {
       "path": "docs/assets/menu/04.svg",
       "purpose": "Векторная обзорная схема: 04.svg"
     },
     {
+      "path": "docs/assets/menu/05-mobile.svg",
+      "purpose": "Векторная обзорная схема: 05-mobile.svg"
+    },
+    {
       "path": "docs/assets/menu/05.svg",
       "purpose": "Векторная обзорная схема: 05.svg"
+    },
+    {
+      "path": "docs/assets/menu/06-mobile.svg",
+      "purpose": "Векторная обзорная схема: 06-mobile.svg"
     },
     {
       "path": "docs/assets/menu/06.svg",
       "purpose": "Векторная обзорная схема: 06.svg"
     },
     {
+      "path": "docs/assets/menu/07-mobile.svg",
+      "purpose": "Векторная обзорная схема: 07-mobile.svg"
+    },
+    {
       "path": "docs/assets/menu/07.svg",
       "purpose": "Векторная обзорная схема: 07.svg"
+    },
+    {
+      "path": "docs/assets/menu/08-mobile.svg",
+      "purpose": "Векторная обзорная схема: 08-mobile.svg"
     },
     {
       "path": "docs/assets/menu/08.svg",
       "purpose": "Векторная обзорная схема: 08.svg"
     },
     {
+      "path": "docs/assets/menu/09-mobile.svg",
+      "purpose": "Векторная обзорная схема: 09-mobile.svg"
+    },
+    {
       "path": "docs/assets/menu/09.svg",
       "purpose": "Векторная обзорная схема: 09.svg"
+    },
+    {
+      "path": "docs/assets/menu/10-mobile.svg",
+      "purpose": "Векторная обзорная схема: 10-mobile.svg"
     },
     {
       "path": "docs/assets/menu/10.svg",
       "purpose": "Векторная обзорная схема: 10.svg"
     },
     {
+      "path": "docs/assets/menu/11-mobile.svg",
+      "purpose": "Векторная обзорная схема: 11-mobile.svg"
+    },
+    {
       "path": "docs/assets/menu/11.svg",
       "purpose": "Векторная обзорная схема: 11.svg"
+    },
+    {
+      "path": "docs/assets/menu/12-mobile.svg",
+      "purpose": "Векторная обзорная схема: 12-mobile.svg"
     },
     {
       "path": "docs/assets/menu/12.svg",
@@ -1117,7 +1165,7 @@
       "path": ".",
       "direct_files": 11,
       "direct_directories": 7,
-      "recursive_files": 280,
+      "recursive_files": 292,
       "recursive_directories": 33
     },
     {
@@ -1159,21 +1207,21 @@
       "path": "docs",
       "direct_files": 16,
       "direct_directories": 1,
-      "recursive_files": 54,
+      "recursive_files": 66,
       "recursive_directories": 4
     },
     {
       "path": "docs/assets",
       "direct_files": 5,
       "direct_directories": 3,
-      "recursive_files": 38,
+      "recursive_files": 50,
       "recursive_directories": 3
     },
     {
       "path": "docs/assets/menu",
-      "direct_files": 12,
+      "direct_files": 24,
       "direct_directories": 0,
-      "recursive_files": 12,
+      "recursive_files": 24,
       "recursive_directories": 0
     },
     {

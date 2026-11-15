@@ -1,6 +1,6 @@
 # Полный каталог файлов
 
-Выпуск 1.0.0: 280 файлов.
+Выпуск 1.0.0: 292 файла.
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Единые кодировка, окончания строк и пробелы.</td></tr>
@@ -48,17 +48,29 @@
 <tr><td><a href="../docs/UI_CATALOG.json"><code>docs/UI_CATALOG.json</code></a></td><td>Машинная карта интерфейса</td></tr>
 <tr><td><a href="../docs/UI_MAP.md"><code>docs/UI_MAP.md</code></a></td><td>Карта интерфейса</td></tr>
 <tr><td><a href="../docs/USER_GUIDE.md"><code>docs/USER_GUIDE.md</code></a></td><td>Руководство пользователя</td></tr>
+<tr><td><a href="../docs/assets/menu/01-mobile.svg"><code>docs/assets/menu/01-mobile.svg</code></a></td><td>Векторная обзорная схема: 01-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Векторная обзорная схема: 01.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/02-mobile.svg"><code>docs/assets/menu/02-mobile.svg</code></a></td><td>Векторная обзорная схема: 02-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Векторная обзорная схема: 02.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/03-mobile.svg"><code>docs/assets/menu/03-mobile.svg</code></a></td><td>Векторная обзорная схема: 03-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/03.svg"><code>docs/assets/menu/03.svg</code></a></td><td>Векторная обзорная схема: 03.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/04-mobile.svg"><code>docs/assets/menu/04-mobile.svg</code></a></td><td>Векторная обзорная схема: 04-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Векторная обзорная схема: 04.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/05-mobile.svg"><code>docs/assets/menu/05-mobile.svg</code></a></td><td>Векторная обзорная схема: 05-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/05.svg"><code>docs/assets/menu/05.svg</code></a></td><td>Векторная обзорная схема: 05.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/06-mobile.svg"><code>docs/assets/menu/06-mobile.svg</code></a></td><td>Векторная обзорная схема: 06-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/06.svg"><code>docs/assets/menu/06.svg</code></a></td><td>Векторная обзорная схема: 06.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/07-mobile.svg"><code>docs/assets/menu/07-mobile.svg</code></a></td><td>Векторная обзорная схема: 07-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/07.svg"><code>docs/assets/menu/07.svg</code></a></td><td>Векторная обзорная схема: 07.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/08-mobile.svg"><code>docs/assets/menu/08-mobile.svg</code></a></td><td>Векторная обзорная схема: 08-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/08.svg"><code>docs/assets/menu/08.svg</code></a></td><td>Векторная обзорная схема: 08.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/09-mobile.svg"><code>docs/assets/menu/09-mobile.svg</code></a></td><td>Векторная обзорная схема: 09-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/09.svg"><code>docs/assets/menu/09.svg</code></a></td><td>Векторная обзорная схема: 09.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/10-mobile.svg"><code>docs/assets/menu/10-mobile.svg</code></a></td><td>Векторная обзорная схема: 10-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Векторная обзорная схема: 10.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/11-mobile.svg"><code>docs/assets/menu/11-mobile.svg</code></a></td><td>Векторная обзорная схема: 11-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Векторная обзорная схема: 11.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/12-mobile.svg"><code>docs/assets/menu/12-mobile.svg</code></a></td><td>Векторная обзорная схема: 12-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Векторная обзорная схема: 12.svg</td></tr>
 <tr><td><a href="../docs/assets/readme-er.svg"><code>docs/assets/readme-er.svg</code></a></td><td>Векторная обзорная схема: readme-er.svg</td></tr>
 <tr><td><a href="../docs/assets/readme-platform-architecture.svg"><code>docs/assets/readme-platform-architecture.svg</code></a></td><td>Векторная обзорная схема: readme-platform-architecture.svg</td></tr>
