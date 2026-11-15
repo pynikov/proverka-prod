@@ -3,9 +3,9 @@
 Выпуск 1.0.0: 32 каталога без корня. Прямые количества относятся к текущему каталогу, рекурсивные — ко всему поддереву.
 
 <table width="100%"><thead><tr><th align="left">Каталог</th><th align="left">Файлов напрямую</th><th align="left">Папок напрямую</th><th align="left">Файлов рекурсивно</th><th align="left">Папок рекурсивно</th></tr></thead><tbody>
-<tr><td><code>.</code></td><td>9</td><td>7</td><td>261</td><td>32</td></tr>
-<tr><td><code>.github</code></td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
-<tr><td><code>.github/workflows</code></td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td><code>.</code></td><td>11</td><td>7</td><td>268</td><td>32</td></tr>
+<tr><td><code>.github</code></td><td>0</td><td>1</td><td>3</td><td>1</td></tr>
+<tr><td><code>.github/workflows</code></td><td>3</td><td>0</td><td>3</td><td>0</td></tr>
 <tr><td><code>database</code></td><td>3</td><td>0</td><td>3</td><td>0</td></tr>
 <tr><td><code>deploy</code></td><td>4</td><td>1</td><td>12</td><td>1</td></tr>
 <tr><td><code>deploy/error-pages</code></td><td>8</td><td>0</td><td>8</td><td>0</td></tr>
@@ -19,7 +19,7 @@
 <tr><td><code>screenshots/1.0.0/client</code></td><td>15</td><td>0</td><td>15</td><td>0</td></tr>
 <tr><td><code>screenshots/1.0.0/client-other</code></td><td>3</td><td>0</td><td>3</td><td>0</td></tr>
 <tr><td><code>screenshots/1.0.0/guest</code></td><td>18</td><td>0</td><td>18</td><td>0</td></tr>
-<tr><td><code>tools</code></td><td>7</td><td>0</td><td>7</td><td>0</td></tr>
+<tr><td><code>tools</code></td><td>10</td><td>0</td><td>10</td><td>0</td></tr>
 <tr><td><code>web</code></td><td>46</td><td>6</td><td>107</td><td>15</td></tr>
 <tr><td><code>web/admin</code></td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
 <tr><td><code>web/api</code></td><td>2</td><td>0</td><td>2</td><td>0</td></tr>

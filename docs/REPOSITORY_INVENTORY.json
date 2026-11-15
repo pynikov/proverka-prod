@@ -1,8 +1,12 @@
 {
   "release": "1.0.0",
-  "files_count": 261,
+  "files_count": 268,
   "directories_count_excluding_root": 32,
   "files": [
+    {
+      "path": ".editorconfig",
+      "purpose": "Единые кодировка, окончания строк и пробелы."
+    },
     {
       "path": ".gitattributes",
       "purpose": "Строки LF и бинарные ресурсы"
@@ -10,6 +14,10 @@
     {
       "path": ".github/workflows/checks.yml",
       "purpose": "Автоматические проверки исходников, документов и SQL-импорта"
+    },
+    {
+      "path": ".github/workflows/publication.yml",
+      "purpose": "Проверка всей доступной истории и публикуемых файлов на секреты."
     },
     {
       "path": ".gitignore",
@@ -612,8 +620,16 @@
       "purpose": "Проверка PHP и восстановленной базы"
     },
     {
+      "path": "tools/check_publication.py",
+      "purpose": "Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов."
+    },
+    {
       "path": "tools/import-demo.py",
       "purpose": "Импорт только в пустую базу"
+    },
+    {
+      "path": "tools/security_public_values.json",
+      "purpose": "Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют."
     },
     {
       "path": "tools/smoke.py",
@@ -1051,23 +1067,23 @@
   "directories": [
     {
       "path": ".",
-      "direct_files": 9,
+      "direct_files": 11,
       "direct_directories": 7,
-      "recursive_files": 261,
+      "recursive_files": 268,
       "recursive_directories": 32
     },
     {
       "path": ".github",
       "direct_files": 0,
       "direct_directories": 1,
-      "recursive_files": 1,
+      "recursive_files": 3,
       "recursive_directories": 1
     },
     {
       "path": ".github/workflows",
-      "direct_files": 1,
+      "direct_files": 3,
       "direct_directories": 0,
-      "recursive_files": 1,
+      "recursive_files": 3,
       "recursive_directories": 0
     },
     {
@@ -1163,9 +1179,9 @@
     },
     {
       "path": "tools",
-      "direct_files": 7,
+      "direct_files": 10,
       "direct_directories": 0,
-      "recursive_files": 7,
+      "recursive_files": 10,
       "recursive_directories": 0
     },
     {

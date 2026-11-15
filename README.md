@@ -160,7 +160,7 @@
 ## 📂 Структура проекта
 
 <!-- repository-counts:start -->
-Состав выпуска **1.0.0**: **261 файлов** и **32 каталога** без корня. Полный список соответствует файлам поставки в ветке <code>main</code>.
+Состав выпуска **1.0.0**: **268 файлов** и **32 каталога** без корня. Полный список соответствует файлам поставки в ветке <code>main</code>.
 <!-- repository-counts:end -->
 
 <p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура полного состава выпуска 1.0.0"></a></p>

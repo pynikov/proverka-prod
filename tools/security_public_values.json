@@ -1,0 +1,27 @@
+{
+  "purpose": "Точно проверенные публичные контрольные суммы и идентификаторы, не данные авторизации. Новые хеши текущих файлов проверяются по байтам отдельно.",
+  "reviewed_public_values": [
+    {
+      "file": "docs/CONTENT_HASHES.json",
+      "values": [
+        "0293ea8aa9f3b3ef774783193c2da8e3f89da9d425f4730f94ea540daaa44147",
+        "0a6c94fa7e4b38244abcb95d86209d4ee949751736bcc829302d15e5df1faf08",
+        "18e720e272ddbc5c9f81862a63da001c0f8a9233dc1e54c7a8016c2cd6fde955",
+        "2c288a8e9e3f9c07f51a497ec0a522b1103a34b722917a432741da5de4282583",
+        "8f522f4fed87ced9622b46055a2e739dcf0caa6f5cf98b5ce8e68bb05a619afb",
+        "bac8b2ca1acaf3d658bbcdbf837b755d7b3cea4692955d791ccb5cb7ebcbc620"
+      ]
+    },
+    {
+      "file": "tools/security_public_values.json",
+      "values": [
+        "0293ea8aa9f3b3ef774783193c2da8e3f89da9d425f4730f94ea540daaa44147",
+        "0a6c94fa7e4b38244abcb95d86209d4ee949751736bcc829302d15e5df1faf08",
+        "18e720e272ddbc5c9f81862a63da001c0f8a9233dc1e54c7a8016c2cd6fde955",
+        "2c288a8e9e3f9c07f51a497ec0a522b1103a34b722917a432741da5de4282583",
+        "8f522f4fed87ced9622b46055a2e739dcf0caa6f5cf98b5ce8e68bb05a619afb",
+        "bac8b2ca1acaf3d658bbcdbf837b755d7b3cea4692955d791ccb5cb7ebcbc620"
+      ]
+    }
+  ]
+}

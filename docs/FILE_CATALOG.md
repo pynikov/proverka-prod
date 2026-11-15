@@ -1,11 +1,15 @@
 # Полный каталог файлов
 
-Выпуск 1.0.0: 261 файл.
+Выпуск 1.0.0: 268 файлов.
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead><tbody>
+<tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Единые кодировка, окончания строк и пробелы.</td></tr>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Строки LF и бинарные ресурсы</td></tr>
 <tr><td><a href="../.github/workflows/checks.yml"><code>.github/workflows/checks.yml</code></a></td><td>Автоматические проверки исходников, документов и SQL-импорта</td></tr>
+<tr><td><a href="../.github/workflows/publication.yml"><code>.github/workflows/publication.yml</code></a></td><td>Проверка всей доступной истории и публикуемых файлов на секреты.</td></tr>
+
 <tr><td><a href="../.gitignore"><code>.gitignore</code></a></td><td>Исключение приватных и рабочих данных</td></tr>
+
 <tr><td><a href="../CHANGELOG.md"><code>CHANGELOG.md</code></a></td><td>История подтверждённых выпусков</td></tr>
 <tr><td><a href="../LICENSE"><code>LICENSE</code></a></td><td>WDSR Attribution License</td></tr>
 <tr><td><a href="../NOTICE"><code>NOTICE</code></a></td><td>Сведения правообладателя</td></tr>
@@ -155,7 +159,10 @@
 <tr><td><a href="../tools/check-configuration.php"><code>tools/check-configuration.php</code></a></td><td>Проверка внешней конфигурации</td></tr>
 <tr><td><a href="../tools/check-docs.py"><code>tools/check-docs.py</code></a></td><td>Проверка документации и состава</td></tr>
 <tr><td><a href="../tools/check-environment.php"><code>tools/check-environment.php</code></a></td><td>Проверка PHP и восстановленной базы</td></tr>
+<tr><td><a href="../tools/check_publication.py"><code>tools/check_publication.py</code></a></td><td>Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.</td></tr>
+
 <tr><td><a href="../tools/import-demo.py"><code>tools/import-demo.py</code></a></td><td>Импорт только в пустую базу</td></tr>
+<tr><td><a href="../tools/security_public_values.json"><code>tools/security_public_values.json</code></a></td><td>Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.</td></tr>
 <tr><td><a href="../tools/smoke.py"><code>tools/smoke.py</code></a></td><td>HTTP-проверки ролей, сессии и прав</td></tr>
 <tr><td><a href="../web/.htaccess"><code>web/.htaccess</code></a></td><td>Правила Apache для закрытых служебных путей</td></tr>
 <tr><td><a href="../web/admin-ads.php"><code>web/admin-ads.php</code></a></td><td>Рекламные блоки</td></tr>
