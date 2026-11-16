@@ -19,10 +19,10 @@ class Links(HTMLParser):
   if tag=='table':self.tables.append(a.get('width'))
   if tag=='img':self.images.append(a)
 readme=(ROOT/'README.md').read_text(encoding='utf8');parser=Links();parser.feed(readme)
-check(len(re.findall(r'^## ',readme,re.M))==11,'README должен содержать11основных разделов')
-keys=['overview','screens','architecture','structure','public','workspaces','administration','backend','technologies','database','history']
+check(len(re.findall(r'^## ',readme,re.M))==14,'README должен содержать 14 основных разделов')
+keys=['overview', 'demo', 'install', 'screens', 'architecture', 'structure', 'public', 'accounts', 'admin', 'components', 'stack', 'data', 'history', 'docs']
 for key in keys:check(parser.ids.count(key)==1,'Якорь:'+key)
-menu=readme.split('### Разделы',1)[1].split('</table>',1)[0];check(menu.count('<td ')==12,'Меню должно содержать12ячеек')
+menu=readme.split('### Разделы',1)[1].split('</table>',1)[0];check(menu.count('<td ')==14,'Меню должно содержать 14 ячеек')
 check(all(w=='100%' for w in parser.tables),'Ширина таблиц README')
 check(readme.count('<details>')==readme.count('</details>'),'Парность details')
 check(len([i for i in parser.images if not i.get('src','').startswith(('docs/assets/wdsr/','docs/assets/menu/'))])==10,'Логотип,4экрана и5схем')

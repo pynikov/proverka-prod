@@ -1,6 +1,6 @@
 # Полный каталог файлов
 
-Выпуск 1.0.0: 389 файлов.
+Выпуск 1.0.0: 393 файла.
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Единые кодировка, окончания строк и пробелы.</td></tr>
@@ -70,6 +70,10 @@
 <tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Векторная обзорная схема: 11.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/12-mobile.svg"><code>docs/assets/menu/12-mobile.svg</code></a></td><td>Векторная обзорная схема: 12-mobile.svg</td></tr>
 <tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Векторная обзорная схема: 12.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/demo-mobile.svg"><code>docs/assets/menu/demo-mobile.svg</code></a></td><td>Векторная обзорная схема: demo-mobile.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/demo.svg"><code>docs/assets/menu/demo.svg</code></a></td><td>Векторная обзорная схема: demo.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/install-mobile.svg"><code>docs/assets/menu/install-mobile.svg</code></a></td><td>Векторная обзорная схема: install-mobile.svg</td></tr>
+<tr><td><a href="../docs/assets/menu/install.svg"><code>docs/assets/menu/install.svg</code></a></td><td>Векторная обзорная схема: install.svg</td></tr>
 <tr><td><a href="../docs/assets/readme-er.svg"><code>docs/assets/readme-er.svg</code></a></td><td>Векторная обзорная схема: readme-er.svg</td></tr>
 <tr><td><a href="../docs/assets/readme-platform-architecture.svg"><code>docs/assets/readme-platform-architecture.svg</code></a></td><td>Векторная обзорная схема: readme-platform-architecture.svg</td></tr>
 <tr><td><a href="../docs/assets/readme-server-architecture.svg"><code>docs/assets/readme-server-architecture.svg</code></a></td><td>Векторная обзорная схема: readme-server-architecture.svg</td></tr>

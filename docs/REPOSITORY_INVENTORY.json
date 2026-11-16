@@ -1,6 +1,6 @@
 {
   "release": "1.0.0",
-  "files_count": 389,
+  "files_count": 393,
   "directories_count_excluding_root": 34,
   "files": [
     {
@@ -270,6 +270,22 @@
     {
       "path": "docs/assets/menu/12.svg",
       "purpose": "Векторная обзорная схема: 12.svg"
+    },
+    {
+      "path": "docs/assets/menu/demo-mobile.svg",
+      "purpose": "Векторная обзорная схема: demo-mobile.svg"
+    },
+    {
+      "path": "docs/assets/menu/demo.svg",
+      "purpose": "Векторная обзорная схема: demo.svg"
+    },
+    {
+      "path": "docs/assets/menu/install-mobile.svg",
+      "purpose": "Векторная обзорная схема: install-mobile.svg"
+    },
+    {
+      "path": "docs/assets/menu/install.svg",
+      "purpose": "Векторная обзорная схема: install.svg"
     },
     {
       "path": "docs/assets/readme-er.svg",
@@ -1565,7 +1581,7 @@
       "path": ".",
       "direct_files": 10,
       "direct_directories": 7,
-      "recursive_files": 389,
+      "recursive_files": 393,
       "recursive_directories": 34
     },
     {
@@ -1607,21 +1623,21 @@
       "path": "docs",
       "direct_files": 16,
       "direct_directories": 1,
-      "recursive_files": 66,
+      "recursive_files": 70,
       "recursive_directories": 4
     },
     {
       "path": "docs/assets",
       "direct_files": 5,
       "direct_directories": 3,
-      "recursive_files": 50,
+      "recursive_files": 54,
       "recursive_directories": 3
     },
     {
       "path": "docs/assets/menu",
-      "direct_files": 24,
+      "direct_files": 28,
       "direct_directories": 0,
-      "recursive_files": 24,
+      "recursive_files": 28,
       "recursive_directories": 0
     },
     {

@@ -2,27 +2,47 @@
 
 <h1 align="center">Проверка контрагентов</h1>
 
-<p align="center"><strong>Реквизиты · Отчёты · История запросов · Обращения</strong></p>
+<p align="center">Сервис помогает специалистам искать реквизиты контрагентов и просматривать отчёты о проверках.</p>
 
-<p align="center"><strong>Версия 1.0.0</strong> &nbsp; · &nbsp; Демонстрационная веб-платформа</p>
+<p align="center">Демонстрационная веб-платформа · Версия 1.0.0</p>
 
-<p align="center"><a href="https://proverka.wdsr.ru/"><strong>🚀 Открыть демонстрацию</strong></a> &nbsp; · &nbsp; <a href="docs/INSTALL.md"><strong>🛠️ Установка</strong></a> &nbsp; · &nbsp; <a href="docs/USER_GUIDE.md"><strong>📖 Руководство</strong></a></p>
+<p align="center"><a href="https://proverka.wdsr.ru/"><strong>🚀 Открыть</strong></a> · <a href="#demo"><strong>🔑 Демонстрация</strong></a> · <a href="docs/INSTALL.md"><strong>🛠️ Установка</strong></a> · <a href="docs/INDEX.md"><strong>📚 Документация</strong></a></p>
 
 <a id="sections"></a>
 
 ### Разделы
 
 <table align="center" width="100%">
-<tr><td align="center" width="250"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td><td align="center" width="250"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="💻 Основные экраны"></picture></a></td><td align="center" width="250"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🧭 Архитектура"></picture></a></td><td align="center" width="250"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="📂 Структура"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🌐 Публичная часть"></picture></a></td><td align="center" width="250"><a href="#workspaces"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="👥 Кабинеты"></picture></a></td><td align="center" width="250"><a href="#administration"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🔐 Администрирование"></picture></a></td><td align="center" width="250"><a href="#backend"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="🔧 Серверная часть"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#technologies"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🧰 Технологии"></picture></a></td><td align="center" width="250"><a href="#database"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="💾 База данных"></picture></a></td><td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🕘 История"></picture></a></td><td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="📚 Документация"></picture></a></td></tr>
+<tr>
+<td align="center" width="25%"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td>
+<td align="center" width="25%"><a href="#demo"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/demo-mobile.svg"><img src="docs/assets/menu/demo.svg" width="160" alt="🔑 Демо"></picture></a></td>
+<td align="center" width="25%"><a href="#install"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/install-mobile.svg"><img src="docs/assets/menu/install.svg" width="160" alt="🛠️ Установка"></picture></a></td>
+<td align="center" width="25%"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="💻 Экраны"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
+<td align="center" width="25%"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="📂 Структура"></picture></a></td>
+<td align="center" width="25%"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
+<td align="center" width="25%"><a href="#accounts"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="👥 Кабинеты"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#admin"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🔐 Управление"></picture></a></td>
+<td align="center" width="25%"><a href="#components"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="🔧 Компоненты"></picture></a></td>
+<td align="center" width="25%"><a href="#stack"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🧰 Технологии"></picture></a></td>
+<td align="center" width="25%"><a href="#data"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="💾 Данные"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🕘 История"></picture></a></td>
+<td align="center" width="25%"><a href="#docs"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="📚 Документация"></picture></a></td>
+</tr>
 </table>
 
 ---
 
 <a id="overview"></a>
+<a id="-описание-приложения"></a>
 
-## 📌 Описание приложения
+## 📌 Обзор
 
 **Проверка контрагентов** объединяет готовые сведения о компаниях, отчёты и историю обращений. Посетитель находит пример по названию, ИНН, ОГРН или сайту; клиент возвращается к своим проверкам, а администратор просматривает общий состав сервиса.
 
@@ -36,6 +56,15 @@
 <tr><td>Содержание</td><td>Администратор просматривает страницы, черновики, информационные блоки и шаблоны пяти разделов.</td></tr>
 <tr><td>Реестры и настройки</td><td>Администратор открывает клиентов, отчёты, журналы, метаданные и формы настройки.</td></tr>
 </tbody></table>
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="demo"></a>
+<a id="-демонстрация"></a>
+
+## 🔑 Демонстрация
 
 <details>
 <summary><strong>👥 Роли и доступ · 3 роли</strong></summary>
@@ -56,7 +85,19 @@
 
 ---
 
+<a id="install"></a>
+<a id="-установка"></a>
+
+## 🛠️ Установка
+
+[Подготовка базы, настройка приложения и проверка запуска](docs/INSTALL.md).
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
 <a id="screens"></a>
+<a id="-основные-экраны"></a>
 
 ## 💻 Основные экраны
 
@@ -113,8 +154,9 @@
 ---
 
 <a id="architecture"></a>
+<a id="-архитектура-комплекса"></a>
 
-## 🧭 Архитектура комплекса
+## 🧭 Архитектура
 
 <p align="center"><a href="docs/assets/readme-platform-architecture.svg"><img src="docs/assets/readme-platform-architecture.svg" width="1000" alt="Роли, интерфейсы, модули и данные Проверки контрагентов"></a></p>
 
@@ -156,11 +198,12 @@
 ---
 
 <a id="structure"></a>
+<a id="-структура-проекта"></a>
 
 ## 📂 Структура проекта
 
 <!-- repository-counts:start -->
-Состав выпуска **1.0.0**: **389 файлов** и **34 каталога** без корня. Полный список соответствует файлам поставки в ветке <code>main</code>.
+Состав выпуска **1.0.0**: **393 файлов** и **34 каталога** без корня. Полный список соответствует файлам поставки в ветке <code>main</code>.
 <!-- repository-counts:end -->
 
 <p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура полного состава выпуска 1.0.0"></a></p>
@@ -174,6 +217,7 @@
 ---
 
 <a id="public"></a>
+<a id="-публичная-часть"></a>
 
 ## 🌐 Публичная часть
 
@@ -222,7 +266,9 @@
 
 ---
 
+<a id="accounts"></a>
 <a id="workspaces"></a>
+<a id="-кабинеты-пользователей"></a>
 
 ## 👥 Кабинеты пользователей
 
@@ -249,9 +295,11 @@
 
 ---
 
+<a id="admin"></a>
 <a id="administration"></a>
+<a id="-административный-раздел"></a>
 
-## 🔐 Административный раздел
+## 🔐 Администрирование
 
 Административное меню объединяет обзор, содержание, настройки и журналы.
 
@@ -285,9 +333,11 @@
 
 ---
 
+<a id="components"></a>
 <a id="backend"></a>
+<a id="-серверная-часть"></a>
 
-## 🔧 Серверная часть
+## 🔧 Компоненты
 
 <table width="100%"><thead><tr><th align="left" width="250">Компонент</th><th align="left" width="450">Задача</th><th align="left" width="300">Расположение</th></tr></thead><tbody>
 <tr><td>Внешняя конфигурация</td><td>Подключение и адрес установки без привязки к серверному имени базы.</td><td><a href="web/includes/config.php"><code>web/includes/config.php</code></a></td></tr>
@@ -332,9 +382,11 @@
 
 ---
 
+<a id="stack"></a>
 <a id="technologies"></a>
+<a id="-технологии-разработки"></a>
 
-## 🧰 Технологии разработки
+## 🧰 Технологии
 
 <p align="center"><a href="docs/assets/readme-technologies.svg"><img src="docs/assets/readme-technologies.svg" width="1000" alt="Локальные логотипы основных технологий Проверки контрагентов"></a></p>
 
@@ -366,9 +418,11 @@ Composer и npm для обычных запросов приложения не
 
 ---
 
+<a id="data"></a>
 <a id="database"></a>
+<a id="-база-данных"></a>
 
-## 💾 База данных
+## 💾 Данные и хранение
 
 <p align="center"><a href="docs/assets/readme-er.svg"><img src="docs/assets/readme-er.svg" width="1000" alt="Все 17 таблиц и основные физические и логические связи"></a></p>
 
@@ -406,6 +460,7 @@ Composer и npm для обычных запросов приложения не
 ---
 
 <a id="history"></a>
+<a id="-история-изменений"></a>
 
 ## 🕘 История изменений
 
@@ -427,7 +482,7 @@ Composer и npm для обычных запросов приложения не
 
 Условия использования — [WDSR Attribution License](LICENSE). [Атрибуция](docs/ATTRIBUTION.md) · [Безопасность](SECURITY.md) · [Документация](docs/INDEX.md).
 
-<p align="right"><a href="#sections">↑ К разделам</a></p>
+
 
 ---
 
@@ -459,3 +514,15 @@ Composer и npm для обычных запросов приложения не
 <p align="center"><a href="NOTICE">Сведения о правообладателе</a></p>
 
 <!-- wdsr-attribution:end -->
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="docs"></a>
+
+## 📚 Документация
+
+[Руководство пользователя](docs/USER_GUIDE.md) · [Оглавление руководств](docs/INDEX.md)
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
