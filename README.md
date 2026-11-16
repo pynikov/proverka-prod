@@ -167,7 +167,7 @@
 <details>
 <summary><strong>🧩 Компоненты платформы · 6 компонентов</strong></summary>
 
-<table width="100%"><thead><tr><th width="330" align="left">Компонент</th><th width="670" align="left">Ответственность</th></tr></thead><tbody>
+<table width="100%"><thead><tr><th width="330" align="left">Компонент</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
 <tr><td align="left" valign="top">Посетитель</td><td align="left" valign="top">Публичные страницы и специально опубликованные примеры.</td></tr>
 <tr><td align="left" valign="top">Кабинет клиента</td><td align="left" valign="top">Отчёты, профиль, история оплат и обращения своего пользователя.</td></tr>
 <tr><td align="left" valign="top">Административная панель</td><td align="left" valign="top">Общие реестры, содержание, настройки и журналы.</td></tr>
