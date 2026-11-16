@@ -1,0 +1,102 @@
+# Локальные снимки интерфейса
+
+Экраны приложения от 16 ноября 2026 года. Среда — локальная установка с учебными данными. Для каждого изображения указаны страница, роль, состояние и ширина окна; параметры набора приведены в [манифесте](manifest.json).
+
+- [Проверка контрагентов · 1280 px](guest---1280.png) — guest, обычный просмотр.
+- [Посмотрите проект с разных сторон · 1280 px](guest--login-php-1280.png) — guest, обычный просмотр.
+- [Возможности сервиса · 1280 px](guest--services-php-1280.png) — guest, обычный просмотр.
+- [Как это работает · 1280 px](guest--how-it-works-php-1280.png) — guest, обычный просмотр.
+- [Вопросы и ответы · 1280 px](guest--faq-php-1280.png) — guest, обычный просмотр.
+- [О проекте · 1280 px](guest--page-php-slug-about-1280.png) — guest, обычный просмотр.
+- [Демонстрационные данные · 1280 px](guest--page-php-slug-demo-data-1280.png) — guest, обычный просмотр.
+- [Поддержка в демо · 1280 px](guest--page-php-slug-support-info-1280.png) — guest, обычный просмотр.
+- [Поиск по отчётам · 1280 px](guest--search-php-1280.png) — guest, обычный просмотр.
+- [Поиск по отчётам · 1280 px](guest--search-php-q-7707083893-1280.png) — guest, обычный просмотр.
+- [Поиск по отчётам · 1280 px](guest--search-php-q-8274-1280.png) — guest, обычный просмотр.
+- [Отчёт по открытым сведениям · 1280 px](guest--report-php-id-babe4a87a8d1f7425af25307ae78b81b-1280.png) — guest, обычный просмотр.
+- [Демонстрационный проект · 1280 px](guest--maintenance-php-1280.png) — guest, обычный просмотр.
+- [Страница не найдена · 1280 px](guest--report-php-id-missing-1280.png) — guest, страница не найдена.
+- [Действие недоступно · 1280 px](guest--register-php-1280.png) — guest, отказ доступа.
+- [Проверка контрагентов · 390 px](guest---390.png) — guest, обычный просмотр.
+- [Посмотрите проект с разных сторон · 390 px](guest--login-php-390.png) — guest, обычный просмотр.
+- [Возможности сервиса · 390 px](guest--services-php-390.png) — guest, обычный просмотр.
+- [Как это работает · 390 px](guest--how-it-works-php-390.png) — guest, обычный просмотр.
+- [Вопросы и ответы · 390 px](guest--faq-php-390.png) — guest, обычный просмотр.
+- [О проекте · 390 px](guest--page-php-slug-about-390.png) — guest, обычный просмотр.
+- [Демонстрационные данные · 390 px](guest--page-php-slug-demo-data-390.png) — guest, обычный просмотр.
+- [Поддержка в демо · 390 px](guest--page-php-slug-support-info-390.png) — guest, обычный просмотр.
+- [Поиск по отчётам · 390 px](guest--search-php-390.png) — guest, обычный просмотр.
+- [Поиск по отчётам · 390 px](guest--search-php-q-7707083893-390.png) — guest, обычный просмотр.
+- [Поиск по отчётам · 390 px](guest--search-php-q-8274-390.png) — guest, обычный просмотр.
+- [Отчёт по открытым сведениям · 390 px](guest--report-php-id-babe4a87a8d1f7425af25307ae78b81b-390.png) — guest, обычный просмотр.
+- [Демонстрационный проект · 390 px](guest--maintenance-php-390.png) — guest, обычный просмотр.
+- [Страница не найдена · 390 px](guest--report-php-id-missing-390.png) — guest, страница не найдена.
+- [Действие недоступно · 390 px](guest--register-php-390.png) — guest, отказ доступа.
+- [Личный кабинет · 1280 px](client--user-dashboard-php-1280.png) — client, обычный просмотр.
+- [Личный кабинет · 1280 px](client--user-dashboard-php-page-2-1280.png) — client, обычный просмотр.
+- [Личный кабинет · 1280 px](client--user-dashboard-php-tab-payments-1280.png) — client, обычный просмотр.
+- [Личный кабинет · 1280 px](client--user-dashboard-php-tab-profile-1280.png) — client, обычный просмотр.
+- [Личный кабинет · 1280 px](client--user-dashboard-php-tab-logs-1280.png) — client, обычный просмотр.
+- [Мои обращения · 1280 px](client--support-php-1280.png) — client, обычный просмотр.
+- [Как сохранить отчёт по контрагенту · 1280 px](client--support-php-view-1-1280.png) — client, обычный просмотр.
+- [Отчёт по открытым сведениям · 1280 px](client--report-php-id-43cb914504d5a8206d2fe4ab582adaff-1280.png) — client, обычный просмотр.
+- [Ожидание · 1280 px](client--report-php-id-bd2989914f8c594745ea2ce26d45e718-1280.png) — client, обычный просмотр.
+- [В обработке · 1280 px](client--report-php-id-87709cb1a6cecf46cd02f9a9478bd92a-1280.png) — client, обычный просмотр.
+- [Заморожен · 1280 px](client--report-php-id-9bd272d537c49a2530a4f46f7207ccd2-1280.png) — client, обычный просмотр.
+- [Личный кабинет · 390 px](client--user-dashboard-php-390.png) — client, обычный просмотр.
+- [Личный кабинет · 390 px](client--user-dashboard-php-page-2-390.png) — client, обычный просмотр.
+- [Личный кабинет · 390 px](client--user-dashboard-php-tab-payments-390.png) — client, обычный просмотр.
+- [Личный кабинет · 390 px](client--user-dashboard-php-tab-profile-390.png) — client, обычный просмотр.
+- [Личный кабинет · 390 px](client--user-dashboard-php-tab-logs-390.png) — client, обычный просмотр.
+- [Мои обращения · 390 px](client--support-php-390.png) — client, обычный просмотр.
+- [Как сохранить отчёт по контрагенту · 390 px](client--support-php-view-1-390.png) — client, обычный просмотр.
+- [Отчёт по открытым сведениям · 390 px](client--report-php-id-43cb914504d5a8206d2fe4ab582adaff-390.png) — client, обычный просмотр.
+- [Ожидание · 390 px](client--report-php-id-bd2989914f8c594745ea2ce26d45e718-390.png) — client, обычный просмотр.
+- [В обработке · 390 px](client--report-php-id-87709cb1a6cecf46cd02f9a9478bd92a-390.png) — client, обычный просмотр.
+- [Заморожен · 390 px](client--report-php-id-9bd272d537c49a2530a4f46f7207ccd2-390.png) — client, обычный просмотр.
+- [Личный кабинет · 1280 px](client-other--user-dashboard-php-1280.png) — client-other, обычный просмотр.
+- [Ошибка обработки · 1280 px](client-other--report-php-id-d1dea7b7e880bb8c042872b1205bd19c-1280.png) — client-other, обычный просмотр.
+- [Личный кабинет · 390 px](client-other--user-dashboard-php-390.png) — client-other, обычный просмотр.
+- [Ошибка обработки · 390 px](client-other--report-php-id-d1dea7b7e880bb8c042872b1205bd19c-390.png) — client-other, обычный просмотр.
+- [Панель управления · 1280 px](admin--admin-dashboard-php-1280.png) — admin, обычный просмотр.
+- [Панель управления · 1280 px](admin--admin-dashboard-php-period-year-1280.png) — admin, обычный просмотр.
+- [Управление отчетами · 1280 px](admin--admin-reports-php-1280.png) — admin, обычный просмотр.
+- [Просмотр демонстрационного отчёта · 1280 px](admin--admin-report-view-php-id-43cb914504d5a8206d2fe4ab582adaff-1280.png) — admin, обычный просмотр.
+- [Управление пользователями · 1280 px](admin--admin-users-php-1280.png) — admin, обычный просмотр.
+- [Журнал регистраций · 1280 px](admin--admin-logs-php-1280.png) — admin, обычный просмотр.
+- [SMTP Настройки · 1280 px](admin--admin-smtp-settings-php-1280.png) — admin, обычный просмотр.
+- [Онлайн оплата · 1280 px](admin--admin-payment-php-1280.png) — admin, обычный просмотр.
+- [Поисковые промты · 1280 px](admin--admin-prompts-php-1280.png) — admin, обычный просмотр.
+- [Поисковые промты · 1280 px](admin--admin-prompts-php-edit-1-1280.png) — admin, обычный просмотр.
+- [Управление страницами · 1280 px](admin--admin-pages-php-1280.png) — admin, обычный просмотр.
+- [Управление страницами · 1280 px](admin--admin-pages-php-edit-4-1280.png) — admin, обычный просмотр.
+- [Управление страницами · 1280 px](admin--admin-pages-php-edit-7-1280.png) — admin, обычный просмотр.
+- [Рекламные блоки · 1280 px](admin--admin-ads-php-1280.png) — admin, обычный просмотр.
+- [Антивирус · 1280 px](admin--admin-antivirus-php-1280.png) — admin, обычный просмотр.
+- [Безопасность и журнал запросов · 1280 px](admin--admin-security-php-1280.png) — admin, обычный просмотр.
+- [SEO Настройки · 1280 px](admin--admin-seo-settings-php-1280.png) — admin, обычный просмотр.
+- [Обращения в поддержку · 1280 px](admin--admin-tickets-php-1280.png) — admin, обычный просмотр.
+- [Как сохранить отчёт по контрагенту · 1280 px](admin--admin-tickets-php-view-1-1280.png) — admin, обычный просмотр.
+- [Карта публичных страниц · 1280 px](admin--admin-sitemap-php-1280.png) — admin, обычный просмотр.
+- [Технические работы · 1280 px](admin--admin-maintenance-php-1280.png) — admin, обычный просмотр.
+- [Панель управления · 390 px](admin--admin-dashboard-php-390.png) — admin, обычный просмотр.
+- [Панель управления · 390 px](admin--admin-dashboard-php-period-year-390.png) — admin, обычный просмотр.
+- [Управление отчетами · 390 px](admin--admin-reports-php-390.png) — admin, обычный просмотр.
+- [Просмотр демонстрационного отчёта · 390 px](admin--admin-report-view-php-id-43cb914504d5a8206d2fe4ab582adaff-390.png) — admin, обычный просмотр.
+- [Управление пользователями · 390 px](admin--admin-users-php-390.png) — admin, обычный просмотр.
+- [Журнал регистраций · 390 px](admin--admin-logs-php-390.png) — admin, обычный просмотр.
+- [SMTP Настройки · 390 px](admin--admin-smtp-settings-php-390.png) — admin, обычный просмотр.
+- [Онлайн оплата · 390 px](admin--admin-payment-php-390.png) — admin, обычный просмотр.
+- [Поисковые промты · 390 px](admin--admin-prompts-php-390.png) — admin, обычный просмотр.
+- [Поисковые промты · 390 px](admin--admin-prompts-php-edit-1-390.png) — admin, обычный просмотр.
+- [Управление страницами · 390 px](admin--admin-pages-php-390.png) — admin, обычный просмотр.
+- [Управление страницами · 390 px](admin--admin-pages-php-edit-4-390.png) — admin, обычный просмотр.
+- [Управление страницами · 390 px](admin--admin-pages-php-edit-7-390.png) — admin, обычный просмотр.
+- [Рекламные блоки · 390 px](admin--admin-ads-php-390.png) — admin, обычный просмотр.
+- [Антивирус · 390 px](admin--admin-antivirus-php-390.png) — admin, обычный просмотр.
+- [Безопасность и журнал запросов · 390 px](admin--admin-security-php-390.png) — admin, обычный просмотр.
+- [SEO Настройки · 390 px](admin--admin-seo-settings-php-390.png) — admin, обычный просмотр.
+- [Обращения в поддержку · 390 px](admin--admin-tickets-php-390.png) — admin, обычный просмотр.
+- [Как сохранить отчёт по контрагенту · 390 px](admin--admin-tickets-php-view-1-390.png) — admin, обычный просмотр.
+- [Карта публичных страниц · 390 px](admin--admin-sitemap-php-390.png) — admin, обычный просмотр.
+- [Технические работы · 390 px](admin--admin-maintenance-php-390.png) — admin, обычный просмотр.

@@ -39,7 +39,10 @@ include_names={'config.php':'Внешняя конфигурация и подк
 tool_names={'catalog.py':'Полный состав, каталоги и контрольные суммы','build-diagrams.py':'Построение пяти SVG-схем','check-docs.py':'Проверка документации и состава','check-environment.php':'Проверка PHP и восстановленной базы','check-configuration.php':'Проверка внешней конфигурации','import-demo.py':'Импорт только в пустую базу','smoke.py':'HTTP-проверки ролей, сессии и прав'}
 legacy={'register.php','search-init.php','process.php','process-payment.php','payment-process.php','payment-result.php','payment-choice.php','payment-guest.php','payment-success.php','payment-fail.php','maintenance-preview.php'}
 def purpose(path):
- additional={'.editorconfig': 'Единые кодировка, окончания строк и пробелы.',  '.github/workflows/publication.yml': 'Проверка всей доступной истории и публикуемых файлов на секреты.',  'tools/check_publication.py': 'Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.',  'tools/security_public_values.json': 'Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.'}
+ if path.startswith('screenshots/local-runtime-20261116/'):
+  return {'INDEX.md':'Каталог снимков локального интерфейса','manifest.json':'Страницы, роли, размеры и происхождение снимков','expected-pages.json':'Исходный перечень страниц и общих шаблонов'}.get(Path(path).name,'Снимок локального интерфейса: '+Path(path).stem.replace('-',' '))
+
+ additional={'.editorconfig': 'Единые кодировка, окончания строк и пробелы.', '.github/workflows/publication.yml': 'Проверка всей доступной истории и публикуемых файлов на секреты.', 'tools/check_publication.py': 'Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.', 'tools/security_public_values.json': 'Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.'}
  if path in additional:return additional[path]
  p=Path(path);name=p.name
  if path in screen_names:return 'Снимок: '+screen_names[path]
