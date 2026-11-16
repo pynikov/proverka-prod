@@ -48,13 +48,13 @@
 
 **Рабочий путь:** поиск компании → готовый отчёт → пять разделов → история клиента → обращение в поддержку.
 
-<table width="100%"><thead><tr><th align="left" width="330">Направление</th><th align="left" width="670">Что делает пользователь</th></tr></thead><tbody>
-<tr><td>Реквизиты и поиск</td><td>Находит сохранённый отчёт по компании, ИНН, ОГРН или адресу сайта.</td></tr>
-<tr><td>Пять разделов отчёта</td><td>Изучает открытые реквизиты и источники, контекст запроса, вопросы для сверки, документы и дальнейшие действия.</td></tr>
-<tr><td>История клиента</td><td>Открывает свои отчёты, следующую страницу подборки, операции оплаты и историю входов.</td></tr>
-<tr><td>Обращения</td><td>Читает карточку обращения, приоритет, статус и сообщения участников.</td></tr>
-<tr><td>Содержание</td><td>Администратор просматривает страницы, черновики, информационные блоки и шаблоны пяти разделов.</td></tr>
-<tr><td>Реестры и настройки</td><td>Администратор открывает клиентов, отчёты, журналы, метаданные и формы настройки.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Направление</th><th width="670" align="left">Что делает пользователь</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Реквизиты и поиск</td><td align="left" valign="top">Находит сохранённый отчёт по компании, ИНН, ОГРН или адресу сайта.</td></tr>
+<tr><td align="left" valign="top">Пять разделов отчёта</td><td align="left" valign="top">Изучает открытые реквизиты и источники, контекст запроса, вопросы для сверки, документы и дальнейшие действия.</td></tr>
+<tr><td align="left" valign="top">История клиента</td><td align="left" valign="top">Открывает свои отчёты, следующую страницу подборки, операции оплаты и историю входов.</td></tr>
+<tr><td align="left" valign="top">Обращения</td><td align="left" valign="top">Читает карточку обращения, приоритет, статус и сообщения участников.</td></tr>
+<tr><td align="left" valign="top">Содержание</td><td align="left" valign="top">Администратор просматривает страницы, черновики, информационные блоки и шаблоны пяти разделов.</td></tr>
+<tr><td align="left" valign="top">Реестры и настройки</td><td align="left" valign="top">Администратор открывает клиентов, отчёты, журналы, метаданные и формы настройки.</td></tr>
 </tbody></table>
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -66,13 +66,15 @@
 
 ## 🔑 Демонстрация
 
+Выберите роль на странице входа, чтобы посмотреть доступные ей экраны и действия.
+
 <details>
 <summary><strong>👥 Роли и доступ · 3 роли</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="250">Роль</th><th align="left" width="450">Рабочее пространство</th><th align="left" width="300">Вход</th></tr></thead><tbody>
-<tr><td>Посетитель</td><td>Публичные страницы, поиск и два общедоступных отчёта.</td><td>Без входа</td></tr>
-<tr><td>Клиент</td><td>Собственные отчёты, история оплат, профиль и обращения. Два профиля имеют раздельные данные.</td><td>Кнопки «Кабинет клиента» и «Другой клиент»</td></tr>
-<tr><td>Администратор</td><td>Общая панель, все отчёты, клиенты, содержание и настройки.</td><td>Кнопка «Администратор»</td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Роль</th><th width="250" align="left">Рабочее пространство</th><th width="500" align="left">Вход</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Посетитель</td><td align="left" valign="top">Публичные страницы, поиск и два общедоступных отчёта.</td><td align="left" valign="top">Без входа</td></tr>
+<tr><td align="left" valign="top">Клиент</td><td align="left" valign="top">Собственные отчёты, история оплат, профиль и обращения. Два профиля имеют раздельные данные.</td><td align="left" valign="top">Кнопки «Кабинет клиента» и «Другой клиент»</td></tr>
+<tr><td align="left" valign="top">Администратор</td><td align="left" valign="top">Общая панель, все отчёты, клиенты, содержание и настройки.</td><td align="left" valign="top">Кнопка «Администратор»</td></tr>
 </tbody></table>
 
 Кабинеты этой поставки работают для просмотра. Поиск, фильтры, вкладки и окна доступны; создание, сохранение и удаление общих записей, генерация новых проверок, оплата и внешние отправки не выполняются. Пароль для выбора кабинета не нужен.
@@ -158,18 +160,20 @@
 
 ## 🧭 Архитектура
 
+Публичный поиск, клиентские отчёты и рабочие страницы администратора используют серверное приложение и учебную базу компаний.
+
 <p align="center"><a href="docs/assets/readme-platform-architecture.svg"><img src="docs/assets/readme-platform-architecture.svg" width="1000" alt="Роли, интерфейсы, модули и данные Проверки контрагентов"></a></p>
 
 <details>
 <summary><strong>🧩 Компоненты платформы · 6 компонентов</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="330">Компонент</th><th align="left" width="670">Ответственность</th></tr></thead><tbody>
-<tr><td>Посетитель</td><td>Публичные страницы и специально опубликованные примеры.</td></tr>
-<tr><td>Кабинет клиента</td><td>Отчёты, профиль, история оплат и обращения своего пользователя.</td></tr>
-<tr><td>Административная панель</td><td>Общие реестры, содержание, настройки и журналы.</td></tr>
-<tr><td>Защита доступа</td><td>Сессия, роль, владелец отчёта, защитный код и источник формы.</td></tr>
-<tr><td>Серверные представления</td><td>PHP формирует HTML и ограниченные JSON-ответы; браузер отвечает за вкладки, таблицы и графики.</td></tr>
-<tr><td>Хранилище</td><td>MySQL содержит 17 таблиц; внешний файл хранит подключение, отдельный каталог — сессии.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Компонент</th><th width="670" align="left">Ответственность</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Посетитель</td><td align="left" valign="top">Публичные страницы и специально опубликованные примеры.</td></tr>
+<tr><td align="left" valign="top">Кабинет клиента</td><td align="left" valign="top">Отчёты, профиль, история оплат и обращения своего пользователя.</td></tr>
+<tr><td align="left" valign="top">Административная панель</td><td align="left" valign="top">Общие реестры, содержание, настройки и журналы.</td></tr>
+<tr><td align="left" valign="top">Защита доступа</td><td align="left" valign="top">Сессия, роль, владелец отчёта, защитный код и источник формы.</td></tr>
+<tr><td align="left" valign="top">Серверные представления</td><td align="left" valign="top">PHP формирует HTML и ограниченные JSON-ответы; браузер отвечает за вкладки, таблицы и графики.</td></tr>
+<tr><td align="left" valign="top">Хранилище</td><td align="left" valign="top">MySQL содержит 17 таблиц; внешний файл хранит подключение, отдельный каталог — сессии.</td></tr>
 </tbody></table>
 
 </details>
@@ -179,14 +183,14 @@
 <details>
 <summary><strong>🔧 Серверные потоки · 7 потоков</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="330">Поток</th><th align="left" width="670">Результат</th></tr></thead><tbody>
-<tr><td>Браузер → Nginx</td><td>HTTPS, статика и русские страницы ошибок.</td></tr>
-<tr><td>Nginx → PHP-FPM</td><td>Разрешённый PHP-обработчик получает запрос; служебные пути закрыты.</td></tr>
-<tr><td>Конфигурация → приложение</td><td>Внешний файл задаёт подключение, базовый URL и каталог сессий.</td></tr>
-<tr><td>Запрос → сессия и доступ</td><td>Проверяются роль и принадлежность данных; вход и выход защищены кодом формы.</td></tr>
-<tr><td>PHP → MySQL</td><td>Параметризованные запросы читают демонстрационные сведения.</td></tr>
-<tr><td>PHP → браузер</td><td>HTML интерфейса или JSON состояния отчёта.</td></tr>
-<tr><td>Оператор → пустая база</td><td>Отдельный CLI-импорт создаёт исходный демонстрационный набор.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поток</th><th width="670" align="left">Результат</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Браузер → Nginx</td><td align="left" valign="top">HTTPS, статика и русские страницы ошибок.</td></tr>
+<tr><td align="left" valign="top">Nginx → PHP-FPM</td><td align="left" valign="top">Разрешённый PHP-обработчик получает запрос; служебные пути закрыты.</td></tr>
+<tr><td align="left" valign="top">Конфигурация → приложение</td><td align="left" valign="top">Внешний файл задаёт подключение, базовый URL и каталог сессий.</td></tr>
+<tr><td align="left" valign="top">Запрос → сессия и доступ</td><td align="left" valign="top">Проверяются роль и принадлежность данных; вход и выход защищены кодом формы.</td></tr>
+<tr><td align="left" valign="top">PHP → MySQL</td><td align="left" valign="top">Параметризованные запросы читают демонстрационные сведения.</td></tr>
+<tr><td align="left" valign="top">PHP → браузер</td><td align="left" valign="top">HTML интерфейса или JSON состояния отчёта.</td></tr>
+<tr><td align="left" valign="top">Оператор → пустая база</td><td align="left" valign="top">Отдельный CLI-импорт создаёт исходный демонстрационный набор.</td></tr>
 </tbody></table>
 
 </details>
@@ -202,8 +206,10 @@
 
 ## 📂 Структура проекта
 
+Главные точки входа и каталоги показывают, где искать код приложения, конфигурацию и документацию.
+
 <!-- repository-counts:start -->
-Состав выпуска **1.0.0**: **393 файлов** и **34 каталога** без корня. Полный список соответствует файлам поставки в ветке <code>main</code>.
+Состав выпуска **1.0.0**: **395 файлов** и **34 каталога** без корня. Полный список соответствует файлам поставки в ветке <code>main</code>.
 <!-- repository-counts:end -->
 
 <p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура полного состава выпуска 1.0.0"></a></p>
@@ -221,21 +227,23 @@
 
 ## 🌐 Публичная часть
 
+На публичных страницах можно найти компанию и открыть пример отчёта по контрагенту.
+
 <details>
 <summary><strong>🌐 Публичные страницы и ресурсы · 11 записей</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="250">Модуль</th><th align="left" width="450">Назначение</th><th align="left" width="300">Исходник</th></tr></thead><tbody>
-<tr><td>Главная</td><td>Поиск, примеры, направления проверки, показатели и порядок работы.</td><td><a href="web/index.php"><code>index.php</code></a></td></tr>
-<tr><td>Поиск отчётов</td><td>Компания, ИНН, ОГРН или сайт; карточки результатов и пустая выдача.</td><td><a href="web/search.php"><code>search.php</code></a></td></tr>
-<tr><td>Два публичных отчёта</td><td>Открытые примеры Сбербанка и Яндекса с пятью разделами.</td><td><a href="web/report.php"><code>report.php</code></a></td></tr>
-<tr><td>Возможности</td><td>Карточки возможностей и переходы к примерам и кабинету.</td><td><a href="web/services.php"><code>services.php</code></a></td></tr>
-<tr><td>Как это работает</td><td>Три шага: поиск, отчёт и история.</td><td><a href="web/how-it-works.php"><code>how-it-works.php</code></a></td></tr>
-<tr><td>Вопросы и ответы</td><td>Семь раскрывающихся ответов.</td><td><a href="web/faq.php"><code>faq.php</code></a></td></tr>
-<tr><td>Публикуемые материалы</td><td>О проекте, демонстрационные данные и поддержка; черновик закрыт.</td><td><a href="web/page.php"><code>page.php</code></a></td></tr>
-<tr><td>Вход</td><td>Выбор двух клиентских профилей и администратора.</td><td><a href="web/login.php"><code>login.php</code></a></td></tr>
-<tr><td>Обслуживание</td><td>Отдельный экран с параметрами из базы.</td><td><a href="web/maintenance.php"><code>maintenance.php</code></a></td></tr>
-<tr><td>Индексация</td><td>Правила для публичных страниц и закрытых разделов.</td><td><a href="web/robots.txt"><code>robots.txt</code></a></td></tr>
-<tr><td>Карта сайта</td><td>Список основных индексируемых адресов.</td><td><a href="web/sitemap.xml"><code>sitemap.xml</code></a></td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Модуль</th><th width="250" align="left">Назначение</th><th width="500" align="left">Исходник</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Главная</td><td align="left" valign="top">Поиск, примеры, направления проверки, показатели и порядок работы.</td><td align="left" valign="top"><a href="web/index.php"><code>index.php</code></a></td></tr>
+<tr><td align="left" valign="top">Поиск отчётов</td><td align="left" valign="top">Компания, ИНН, ОГРН или сайт; карточки результатов и пустая выдача.</td><td align="left" valign="top"><a href="web/search.php"><code>search.php</code></a></td></tr>
+<tr><td align="left" valign="top">Два публичных отчёта</td><td align="left" valign="top">Открытые примеры Сбербанка и Яндекса с пятью разделами.</td><td align="left" valign="top"><a href="web/report.php"><code>report.php</code></a></td></tr>
+<tr><td align="left" valign="top">Возможности</td><td align="left" valign="top">Карточки возможностей и переходы к примерам и кабинету.</td><td align="left" valign="top"><a href="web/services.php"><code>services.php</code></a></td></tr>
+<tr><td align="left" valign="top">Как это работает</td><td align="left" valign="top">Три шага: поиск, отчёт и история.</td><td align="left" valign="top"><a href="web/how-it-works.php"><code>how-it-works.php</code></a></td></tr>
+<tr><td align="left" valign="top">Вопросы и ответы</td><td align="left" valign="top">Семь раскрывающихся ответов.</td><td align="left" valign="top"><a href="web/faq.php"><code>faq.php</code></a></td></tr>
+<tr><td align="left" valign="top">Публикуемые материалы</td><td align="left" valign="top">О проекте, демонстрационные данные и поддержка; черновик закрыт.</td><td align="left" valign="top"><a href="web/page.php"><code>page.php</code></a></td></tr>
+<tr><td align="left" valign="top">Вход</td><td align="left" valign="top">Выбор двух клиентских профилей и администратора.</td><td align="left" valign="top"><a href="web/login.php"><code>login.php</code></a></td></tr>
+<tr><td align="left" valign="top">Обслуживание</td><td align="left" valign="top">Отдельный экран с параметрами из базы.</td><td align="left" valign="top"><a href="web/maintenance.php"><code>maintenance.php</code></a></td></tr>
+<tr><td align="left" valign="top">Индексация</td><td align="left" valign="top">Правила для публичных страниц и закрытых разделов.</td><td align="left" valign="top"><a href="web/robots.txt"><code>robots.txt</code></a></td></tr>
+<tr><td align="left" valign="top">Карта сайта</td><td align="left" valign="top">Список основных индексируемых адресов.</td><td align="left" valign="top"><a href="web/sitemap.xml"><code>sitemap.xml</code></a></td></tr>
 </tbody></table>
 
 </details>
@@ -243,19 +251,19 @@
 <details>
 <summary><strong>🗂️ Сохранённые адреса завершённых потоков · 12 обработчиков</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Текущее поведение</th></tr></thead><tbody>
-<tr><td><a href="web/register.php"><code>register.php</code></a></td><td>Ответ 403; прикладная операция не запускается.</td></tr>
-<tr><td><a href="web/search-init.php"><code>search-init.php</code></a></td><td>Ответ 403; прикладная операция не запускается.</td></tr>
-<tr><td><a href="web/process.php"><code>process.php</code></a></td><td>Ответ 403; прикладная операция не запускается.</td></tr>
-<tr><td><a href="web/process-payment.php"><code>process-payment.php</code></a></td><td>Ответ 403; прикладная операция не запускается.</td></tr>
-<tr><td><a href="web/payment-process.php"><code>payment-process.php</code></a></td><td>Ответ 403; прикладная операция не запускается.</td></tr>
-<tr><td><a href="web/payment-result.php"><code>payment-result.php</code></a></td><td>Ответ 403; прикладная операция не запускается.</td></tr>
-<tr><td><a href="web/payment-choice.php"><code>payment-choice.php</code></a></td><td>Ответ 403; прикладная операция не запускается.</td></tr>
-<tr><td><a href="web/payment-guest.php"><code>payment-guest.php</code></a></td><td>Ответ 403; прикладная операция не запускается.</td></tr>
-<tr><td><a href="web/payment-success.php"><code>payment-success.php</code></a></td><td>Ответ 403; прикладная операция не запускается.</td></tr>
-<tr><td><a href="web/payment-fail.php"><code>payment-fail.php</code></a></td><td>Ответ 403; прикладная операция не запускается.</td></tr>
-<tr><td><a href="web/maintenance-preview.php"><code>maintenance-preview.php</code></a></td><td>Ответ 403; прикладная операция не запускается.</td></tr>
-<tr><td><a href="web/api/process-prompts.php"><code>api/process-prompts.php</code></a></td><td>Ответ 403; прикладная операция не запускается.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Файл</th><th width="670" align="left">Текущее поведение</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><a href="web/register.php"><code>register.php</code></a></td><td align="left" valign="top">Ответ 403; прикладная операция не запускается.</td></tr>
+<tr><td align="left" valign="top"><a href="web/search-init.php"><code>search-init.php</code></a></td><td align="left" valign="top">Ответ 403; прикладная операция не запускается.</td></tr>
+<tr><td align="left" valign="top"><a href="web/process.php"><code>process.php</code></a></td><td align="left" valign="top">Ответ 403; прикладная операция не запускается.</td></tr>
+<tr><td align="left" valign="top"><a href="web/process-payment.php"><code>process-payment.php</code></a></td><td align="left" valign="top">Ответ 403; прикладная операция не запускается.</td></tr>
+<tr><td align="left" valign="top"><a href="web/payment-process.php"><code>payment-process.php</code></a></td><td align="left" valign="top">Ответ 403; прикладная операция не запускается.</td></tr>
+<tr><td align="left" valign="top"><a href="web/payment-result.php"><code>payment-result.php</code></a></td><td align="left" valign="top">Ответ 403; прикладная операция не запускается.</td></tr>
+<tr><td align="left" valign="top"><a href="web/payment-choice.php"><code>payment-choice.php</code></a></td><td align="left" valign="top">Ответ 403; прикладная операция не запускается.</td></tr>
+<tr><td align="left" valign="top"><a href="web/payment-guest.php"><code>payment-guest.php</code></a></td><td align="left" valign="top">Ответ 403; прикладная операция не запускается.</td></tr>
+<tr><td align="left" valign="top"><a href="web/payment-success.php"><code>payment-success.php</code></a></td><td align="left" valign="top">Ответ 403; прикладная операция не запускается.</td></tr>
+<tr><td align="left" valign="top"><a href="web/payment-fail.php"><code>payment-fail.php</code></a></td><td align="left" valign="top">Ответ 403; прикладная операция не запускается.</td></tr>
+<tr><td align="left" valign="top"><a href="web/maintenance-preview.php"><code>maintenance-preview.php</code></a></td><td align="left" valign="top">Ответ 403; прикладная операция не запускается.</td></tr>
+<tr><td align="left" valign="top"><a href="web/api/process-prompts.php"><code>api/process-prompts.php</code></a></td><td align="left" valign="top">Ответ 403; прикладная операция не запускается.</td></tr>
 </tbody></table>
 
 </details>
@@ -277,14 +285,14 @@
 <details>
 <summary><strong>👥 Рабочие инструменты клиента · 7 модулей</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="250">Модуль</th><th align="left" width="450">Что доступно</th><th align="left" width="300">Исходник</th></tr></thead><tbody>
-<tr><td>Отчёты</td><td>Собственные карточки, статусы, количество и постраничный просмотр.</td><td><a href="web/user-dashboard.php"><code>user-dashboard.php</code></a></td></tr>
-<tr><td>История оплат</td><td>Суммы, даты, статусы и связанные проверки.</td><td><a href="web/user-dashboard-payments.php"><code>user-dashboard-payments.php</code></a></td></tr>
-<tr><td>Профиль</td><td>Контакты, пароль и отдельное окно удаления аккаунта.</td><td><a href="web/user-dashboard-profile.php"><code>user-dashboard-profile.php</code></a></td></tr>
-<tr><td>История входов</td><td>Дата, действие, IP и сведения об устройстве.</td><td><a href="web/user-dashboard-logs.php"><code>user-dashboard-logs.php</code></a></td></tr>
-<tr><td>Поддержка</td><td>Список обращений, карточка, приоритет, сообщения и форма ответа.</td><td><a href="web/support.php"><code>support.php</code></a></td></tr>
-<tr><td>Карточка отчёта</td><td>Пять разделов, источники, дата и состояния готовности.</td><td><a href="web/report.php"><code>report.php</code></a></td></tr>
-<tr><td>Выход</td><td>Подтверждение, сохранение сессии при <code>GET</code> и завершение через <code>POST</code>.</td><td><a href="web/logout.php"><code>logout.php</code></a></td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Модуль</th><th width="250" align="left">Что доступно</th><th width="500" align="left">Исходник</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Отчёты</td><td align="left" valign="top">Собственные карточки, статусы, количество и постраничный просмотр.</td><td align="left" valign="top"><a href="web/user-dashboard.php"><code>user-dashboard.php</code></a></td></tr>
+<tr><td align="left" valign="top">История оплат</td><td align="left" valign="top">Суммы, даты, статусы и связанные проверки.</td><td align="left" valign="top"><a href="web/user-dashboard-payments.php"><code>user-dashboard-payments.php</code></a></td></tr>
+<tr><td align="left" valign="top">Профиль</td><td align="left" valign="top">Контакты, пароль и отдельное окно удаления аккаунта.</td><td align="left" valign="top"><a href="web/user-dashboard-profile.php"><code>user-dashboard-profile.php</code></a></td></tr>
+<tr><td align="left" valign="top">История входов</td><td align="left" valign="top">Дата, действие, IP и сведения об устройстве.</td><td align="left" valign="top"><a href="web/user-dashboard-logs.php"><code>user-dashboard-logs.php</code></a></td></tr>
+<tr><td align="left" valign="top">Поддержка</td><td align="left" valign="top">Список обращений, карточка, приоритет, сообщения и форма ответа.</td><td align="left" valign="top"><a href="web/support.php"><code>support.php</code></a></td></tr>
+<tr><td align="left" valign="top">Карточка отчёта</td><td align="left" valign="top">Пять разделов, источники, дата и состояния готовности.</td><td align="left" valign="top"><a href="web/report.php"><code>report.php</code></a></td></tr>
+<tr><td align="left" valign="top">Выход</td><td align="left" valign="top">Подтверждение, сохранение сессии при <code>GET</code> и завершение через <code>POST</code>.</td><td align="left" valign="top"><a href="web/logout.php"><code>logout.php</code></a></td></tr>
 </tbody></table>
 
 </details>
@@ -306,23 +314,23 @@
 <details>
 <summary><strong>🔐 Все административные модули · 16 записей</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="250">Раздел</th><th align="left" width="450">Назначение</th><th align="left" width="300">Исходник</th></tr></thead><tbody>
-<tr><td>Обзор</td><td>Периоды день/неделя/месяц/квартал/год, показатели, графики и заметки.</td><td><a href="web/admin-dashboard.php"><code>admin-dashboard.php</code></a></td></tr>
-<tr><td>Отчёты</td><td>Поиск, статус, даты, список, карточка и действия строк.</td><td><a href="web/admin-reports.php"><code>admin-reports.php</code></a></td></tr>
-<tr><td>Редактор отчёта</td><td>Исходный запрос и пять отдельных результатов.</td><td><a href="web/admin-report-view.php"><code>admin-report-view.php</code></a></td></tr>
-<tr><td>Клиенты</td><td>Таблица, поиск, формы аккаунта и окно просмотра.</td><td><a href="web/admin-users.php"><code>admin-users.php</code></a></td></tr>
-<tr><td>Регистрации</td><td>Все записи, сегодня, неделя и месяц.</td><td><a href="web/admin-logs.php"><code>admin-logs.php</code></a></td></tr>
-<tr><td>Страницы</td><td>Список, форма, адрес, метаданные и статус публикации.</td><td><a href="web/admin-pages.php"><code>admin-pages.php</code></a></td></tr>
-<tr><td>Шаблоны</td><td>Наборы из пяти полей, список и форма.</td><td><a href="web/admin-prompts.php"><code>admin-prompts.php</code></a></td></tr>
-<tr><td>Информационные блоки</td><td>Четыре позиции, содержимое, активность и предпросмотр.</td><td><a href="web/admin-ads.php"><code>admin-ads.php</code></a></td></tr>
-<tr><td>Почта</td><td>Основная форма параметров отправителя и отдельная тестовая форма.</td><td><a href="web/admin-smtp-settings.php"><code>admin-smtp-settings.php</code></a></td></tr>
-<tr><td>Расчёты</td><td>Форма параметров и таблица истории транзакций.</td><td><a href="web/admin-payment.php"><code>admin-payment.php</code></a></td></tr>
-<tr><td>Метаданные</td><td>Вкладки метаданных, robots.txt и .htaccess.</td><td><a href="web/admin-seo-settings.php"><code>admin-seo-settings.php</code></a></td></tr>
-<tr><td>Карта сайта</td><td>Обзор включённых публичных адресов и XML.</td><td><a href="web/admin-sitemap.php"><code>admin-sitemap.php</code></a></td></tr>
-<tr><td>Обслуживание</td><td>Параметры текста, времени и видимости страницы.</td><td><a href="web/admin-maintenance.php"><code>admin-maintenance.php</code></a></td></tr>
-<tr><td>Запросы</td><td>Период, поиск, тип, детали записи и сводные показатели.</td><td><a href="web/admin-security.php"><code>admin-security.php</code></a></td></tr>
-<tr><td>Контроль файлов</td><td>Сохранённые метаданные снимков и формы сравнения/очистки.</td><td><a href="web/admin-antivirus.php"><code>admin-antivirus.php</code></a></td></tr>
-<tr><td>Обращения</td><td>Список, фильтры, карточка, статус, приоритет и переписка.</td><td><a href="web/admin-tickets.php"><code>admin-tickets.php</code></a></td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Раздел</th><th width="250" align="left">Назначение</th><th width="500" align="left">Исходник</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Обзор</td><td align="left" valign="top">Периоды день/неделя/месяц/квартал/год, показатели, графики и заметки.</td><td align="left" valign="top"><a href="web/admin-dashboard.php"><code>admin-dashboard.php</code></a></td></tr>
+<tr><td align="left" valign="top">Отчёты</td><td align="left" valign="top">Поиск, статус, даты, список, карточка и действия строк.</td><td align="left" valign="top"><a href="web/admin-reports.php"><code>admin-reports.php</code></a></td></tr>
+<tr><td align="left" valign="top">Редактор отчёта</td><td align="left" valign="top">Исходный запрос и пять отдельных результатов.</td><td align="left" valign="top"><a href="web/admin-report-view.php"><code>admin-report-view.php</code></a></td></tr>
+<tr><td align="left" valign="top">Клиенты</td><td align="left" valign="top">Таблица, поиск, формы аккаунта и окно просмотра.</td><td align="left" valign="top"><a href="web/admin-users.php"><code>admin-users.php</code></a></td></tr>
+<tr><td align="left" valign="top">Регистрации</td><td align="left" valign="top">Все записи, сегодня, неделя и месяц.</td><td align="left" valign="top"><a href="web/admin-logs.php"><code>admin-logs.php</code></a></td></tr>
+<tr><td align="left" valign="top">Страницы</td><td align="left" valign="top">Список, форма, адрес, метаданные и статус публикации.</td><td align="left" valign="top"><a href="web/admin-pages.php"><code>admin-pages.php</code></a></td></tr>
+<tr><td align="left" valign="top">Шаблоны</td><td align="left" valign="top">Наборы из пяти полей, список и форма.</td><td align="left" valign="top"><a href="web/admin-prompts.php"><code>admin-prompts.php</code></a></td></tr>
+<tr><td align="left" valign="top">Информационные блоки</td><td align="left" valign="top">Четыре позиции, содержимое, активность и предпросмотр.</td><td align="left" valign="top"><a href="web/admin-ads.php"><code>admin-ads.php</code></a></td></tr>
+<tr><td align="left" valign="top">Почта</td><td align="left" valign="top">Основная форма параметров отправителя и отдельная тестовая форма.</td><td align="left" valign="top"><a href="web/admin-smtp-settings.php"><code>admin-smtp-settings.php</code></a></td></tr>
+<tr><td align="left" valign="top">Расчёты</td><td align="left" valign="top">Форма параметров и таблица истории транзакций.</td><td align="left" valign="top"><a href="web/admin-payment.php"><code>admin-payment.php</code></a></td></tr>
+<tr><td align="left" valign="top">Метаданные</td><td align="left" valign="top">Вкладки метаданных, robots.txt и .htaccess.</td><td align="left" valign="top"><a href="web/admin-seo-settings.php"><code>admin-seo-settings.php</code></a></td></tr>
+<tr><td align="left" valign="top">Карта сайта</td><td align="left" valign="top">Обзор включённых публичных адресов и XML.</td><td align="left" valign="top"><a href="web/admin-sitemap.php"><code>admin-sitemap.php</code></a></td></tr>
+<tr><td align="left" valign="top">Обслуживание</td><td align="left" valign="top">Параметры текста, времени и видимости страницы.</td><td align="left" valign="top"><a href="web/admin-maintenance.php"><code>admin-maintenance.php</code></a></td></tr>
+<tr><td align="left" valign="top">Запросы</td><td align="left" valign="top">Период, поиск, тип, детали записи и сводные показатели.</td><td align="left" valign="top"><a href="web/admin-security.php"><code>admin-security.php</code></a></td></tr>
+<tr><td align="left" valign="top">Контроль файлов</td><td align="left" valign="top">Сохранённые метаданные снимков и формы сравнения/очистки.</td><td align="left" valign="top"><a href="web/admin-antivirus.php"><code>admin-antivirus.php</code></a></td></tr>
+<tr><td align="left" valign="top">Обращения</td><td align="left" valign="top">Список, фильтры, карточка, статус, приоритет и переписка.</td><td align="left" valign="top"><a href="web/admin-tickets.php"><code>admin-tickets.php</code></a></td></tr>
 </tbody></table>
 
 </details>
@@ -339,22 +347,24 @@
 
 ## 🔧 Компоненты
 
-<table width="100%"><thead><tr><th align="left" width="250">Компонент</th><th align="left" width="450">Задача</th><th align="left" width="300">Расположение</th></tr></thead><tbody>
-<tr><td>Внешняя конфигурация</td><td>Подключение и адрес установки без привязки к серверному имени базы.</td><td><a href="web/includes/config.php"><code>web/includes/config.php</code></a></td></tr>
-<tr><td>Общие ограничения</td><td>Сессия, роль, принадлежность, CSRF, заголовки и разрешённый HTML.</td><td><a href="web/includes/portfolio.php"><code>web/includes/portfolio.php</code></a></td></tr>
-<tr><td>Общие представления</td><td>Шапки, меню, подвал, панель администратора и блок разработчика.</td><td><a href="web/includes/"><code>web/includes/</code></a></td></tr>
-<tr><td>JSON-состояние</td><td>Статус, текущий шаг и сообщение состояния доступного отчёта.</td><td><a href="web/api/check-progress.php"><code>web/api/check-progress.php</code></a></td></tr>
-<tr><td>Клиентский JavaScript</td><td>Вкладки, графики, выбор роли, поиск в таблицах и окна.</td><td><a href="web/js/"><code>web/js/</code></a></td></tr>
-<tr><td>Локальные библиотеки</td><td>Bootstrap, Chart.js, Font Awesome и шрифты.</td><td><a href="web/assets/vendor/"><code>web/assets/vendor/</code></a></td></tr>
-<tr><td>Установка и сопровождение</td><td>Импорт, проверка окружения, HTTP-контракты и каталоги.</td><td><a href="tools/"><code>tools/</code></a></td></tr>
+PHP-обработчики формируют отчёты, обслуживают запросы кабинета и проверяют права пользователя.
+
+<table width="100%"><thead><tr><th width="250" align="left">Компонент</th><th width="250" align="left">Задача</th><th width="500" align="left">Расположение</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Внешняя конфигурация</td><td align="left" valign="top">Подключение и адрес установки без привязки к серверному имени базы.</td><td align="left" valign="top"><a href="web/includes/config.php"><code>web/includes/config.php</code></a></td></tr>
+<tr><td align="left" valign="top">Общие ограничения</td><td align="left" valign="top">Сессия, роль, принадлежность, CSRF, заголовки и разрешённый HTML.</td><td align="left" valign="top"><a href="web/includes/portfolio.php"><code>web/includes/portfolio.php</code></a></td></tr>
+<tr><td align="left" valign="top">Общие представления</td><td align="left" valign="top">Шапки, меню, подвал, панель администратора и блок разработчика.</td><td align="left" valign="top"><a href="web/includes/"><code>web/includes/</code></a></td></tr>
+<tr><td align="left" valign="top">JSON-состояние</td><td align="left" valign="top">Статус, текущий шаг и сообщение состояния доступного отчёта.</td><td align="left" valign="top"><a href="web/api/check-progress.php"><code>web/api/check-progress.php</code></a></td></tr>
+<tr><td align="left" valign="top">Клиентский JavaScript</td><td align="left" valign="top">Вкладки, графики, выбор роли, поиск в таблицах и окна.</td><td align="left" valign="top"><a href="web/js/"><code>web/js/</code></a></td></tr>
+<tr><td align="left" valign="top">Локальные библиотеки</td><td align="left" valign="top">Bootstrap, Chart.js, Font Awesome и шрифты.</td><td align="left" valign="top"><a href="web/assets/vendor/"><code>web/assets/vendor/</code></a></td></tr>
+<tr><td align="left" valign="top">Установка и сопровождение</td><td align="left" valign="top">Импорт, проверка окружения, HTTP-контракты и каталоги.</td><td align="left" valign="top"><a href="tools/"><code>tools/</code></a></td></tr>
 </tbody></table>
 
 <details>
 <summary><strong>🌐 Все JSON-обработчики · 2 записи</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="250">Обработчик</th><th align="left" width="450">Вход и доступ</th><th align="left" width="300">Ответ</th></tr></thead><tbody>
-<tr><td>GET <code>/api/check-progress.php?id=…</code></td><td>32-значный идентификатор; сессия и доступ к отчёту.</td><td>JSON: <code>status</code>, <code>current_step</code>, <code>error</code>;401/403/404 при отказе.</td></tr>
-<tr><td>POST <code>/api/process-prompts.php</code></td><td>Сохранённый адрес генерации.</td><td>JSON 403; внешний вызов не выполняется.</td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Обработчик</th><th width="250" align="left">Вход и доступ</th><th width="500" align="left">Ответ</th></tr></thead><tbody>
+<tr><td align="left" valign="top">GET <code>/api/check-progress.php?id=…</code></td><td align="left" valign="top">32-значный идентификатор; сессия и доступ к отчёту.</td><td align="left" valign="top">JSON: <code>status</code>, <code>current_step</code>, <code>error</code>;401/403/404 при отказе.</td></tr>
+<tr><td align="left" valign="top">POST <code>/api/process-prompts.php</code></td><td align="left" valign="top">Сохранённый адрес генерации.</td><td align="left" valign="top">JSON 403; внешний вызов не выполняется.</td></tr>
 </tbody></table>
 
 </details>
@@ -362,14 +372,14 @@
 <details>
 <summary><strong>🧰 Инструменты сопровождения</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="330">Инструмент</th><th align="left" width="670">Результат</th></tr></thead><tbody>
-<tr><td><a href="tools/import-demo.py"><code>tools/import-demo.py</code></a></td><td>Проверка пустой базы и полный импорт 17 таблиц с контролем записей.</td></tr>
-<tr><td><a href="tools/check-environment.php"><code>tools/check-environment.php</code></a></td><td>Расширения PHP, чтение структуры и количества записей.</td></tr>
-<tr><td><a href="tools/check-configuration.php"><code>tools/check-configuration.php</code></a></td><td>Допустимые и ошибочные внешние конфиги без обращения к базе.</td></tr>
-<tr><td><a href="tools/smoke.py"><code>tools/smoke.py</code></a></td><td>Публичные страницы, роли, принадлежность, формы входа/выхода и закрытые пути.</td></tr>
-<tr><td><a href="tools/catalog.py"><code>tools/catalog.py</code></a></td><td>Полный состав, каталоги и контрольные суммы выпуска.</td></tr>
-<tr><td><a href="tools/build-diagrams.py"><code>tools/build-diagrams.py</code></a></td><td>Пять локальных SVG-схем.</td></tr>
-<tr><td><a href="tools/check-docs.py"><code>tools/check-docs.py</code></a></td><td>Ссылки, изображения, разделы, инвентаризация и контрольные суммы.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Инструмент</th><th width="670" align="left">Результат</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><a href="tools/import-demo.py"><code>tools/import-demo.py</code></a></td><td align="left" valign="top">Проверка пустой базы и полный импорт 17 таблиц с контролем записей.</td></tr>
+<tr><td align="left" valign="top"><a href="tools/check-environment.php"><code>tools/check-environment.php</code></a></td><td align="left" valign="top">Расширения PHP, чтение структуры и количества записей.</td></tr>
+<tr><td align="left" valign="top"><a href="tools/check-configuration.php"><code>tools/check-configuration.php</code></a></td><td align="left" valign="top">Допустимые и ошибочные внешние конфиги без обращения к базе.</td></tr>
+<tr><td align="left" valign="top"><a href="tools/smoke.py"><code>tools/smoke.py</code></a></td><td align="left" valign="top">Публичные страницы, роли, принадлежность, формы входа/выхода и закрытые пути.</td></tr>
+<tr><td align="left" valign="top"><a href="tools/catalog.py"><code>tools/catalog.py</code></a></td><td align="left" valign="top">Полный состав, каталоги и контрольные суммы выпуска.</td></tr>
+<tr><td align="left" valign="top"><a href="tools/build-diagrams.py"><code>tools/build-diagrams.py</code></a></td><td align="left" valign="top">Пять локальных SVG-схем.</td></tr>
+<tr><td align="left" valign="top"><a href="tools/check-docs.py"><code>tools/check-docs.py</code></a></td><td align="left" valign="top">Ссылки, изображения, разделы, инвентаризация и контрольные суммы.</td></tr>
 </tbody></table>
 
 </details>
@@ -388,31 +398,38 @@
 
 ## 🧰 Технологии
 
-<p align="center"><a href="docs/assets/readme-technologies.svg"><img src="docs/assets/readme-technologies.svg" width="1000" alt="Локальные логотипы основных технологий Проверки контрагентов"></a></p>
+PHP читает данные компаний из MySQL и формирует отчёты. Браузерные компоненты отображают формы, вкладки и графики.
+
+<p align="center"><picture>
+  <source media="(max-width:600px)" srcset="docs/assets/technologies-mobile.svg">
+  <img src="docs/assets/technologies.svg" width="1028" alt="Технологии проекта">
+</picture></p>
 
 <details>
-<summary><strong>🧰 Полный стек и применение · 14 записей</strong></summary>
+<summary>Технологии и их применение</summary>
 
-<table width="100%"><thead><tr><th align="left" width="250">Технология</th><th align="left" width="450">Версия</th><th align="left" width="300">Применение</th></tr></thead><tbody>
-<tr><td>PHP</td><td>8.3 · проверено 8.3.6</td><td>Серверное приложение и CLI.</td></tr>
-<tr><td>MySQL</td><td>8.0 · проверено 8.0.46</td><td>17 таблиц, InnoDB, utf8mb4 и подготовленные запросы.</td></tr>
-<tr><td>mysqli / mysqlnd</td><td>Расширение PHP</td><td>Запросы и получение результатов.</td></tr>
-<tr><td>DOM / mbstring</td><td>Расширения PHP</td><td>Ограничение HTML и работа с UTF-8.</td></tr>
-<tr><td>session / JSON / filter / hash</td><td>Расширения PHP</td><td>Сессии, форматы и контрольные суммы.</td></tr>
-<tr><td>Nginx / PHP-FPM</td><td>Nginx 1.30.6 в исходной установке</td><td>Статика, закрытые пути и выполнение PHP.</td></tr>
-<tr><td>HTML5 / CSS3 / JavaScript</td><td>Браузер</td><td>Адаптивные страницы, формы, вкладки и окна.</td></tr>
-<tr><td>Bootstrap</td><td>5.3.8</td><td>Стили и браузерные компоненты.</td></tr>
-<tr><td>Chart.js</td><td>4.5.1</td><td>Графики административной панели.</td></tr>
-<tr><td>Font Awesome Free</td><td>6.7.2</td><td>Локальные иконки и шрифты.</td></tr>
-<tr><td>Linux</td><td>Серверное окружение</td><td>Права файлов и службы PHP-FPM.</td></tr>
-<tr><td>Python</td><td>3.12 для инструментов</td><td>Импорт, каталогизация и проверка документации.</td></tr>
-<tr><td>Node.js</td><td>24 для проверок</td><td>Синтаксис JavaScript.</td></tr>
-<tr><td>Git / GitHub Actions</td><td>Исходники и автоматические проверки</td><td>PHP, документы и импорт SQL в изолированную MySQL.</td></tr>
+<table width="100%">
+<thead><tr><th width="330" align="left">Технология</th><th width="670" align="left">Применение</th></tr></thead>
+<tbody>
+<tr><td align="left" valign="top">PHP</td><td align="left" valign="top">8.3 · проверено 8.3.6. Серверное приложение и CLI.</td></tr>
+<tr><td align="left" valign="top">MySQL</td><td align="left" valign="top">8.0 · проверено 8.0.46. 17 таблиц, InnoDB, utf8mb4 и подготовленные запросы.</td></tr>
+<tr><td align="left" valign="top">mysqli / mysqlnd</td><td align="left" valign="top">Расширение PHP. Запросы и получение результатов.</td></tr>
+<tr><td align="left" valign="top">DOM / mbstring</td><td align="left" valign="top">Расширения PHP. Ограничение HTML и работа с UTF-8.</td></tr>
+<tr><td align="left" valign="top">session / JSON / filter / hash</td><td align="left" valign="top">Расширения PHP. Сессии, форматы и контрольные суммы.</td></tr>
+<tr><td align="left" valign="top">Nginx / PHP-FPM</td><td align="left" valign="top">Nginx 1.30.6 в исходной установке. Статика, закрытые пути и выполнение PHP.</td></tr>
+<tr><td align="left" valign="top">HTML5 / CSS3 / JavaScript</td><td align="left" valign="top">Браузер. Адаптивные страницы, формы, вкладки и окна.</td></tr>
+<tr><td align="left" valign="top">Bootstrap</td><td align="left" valign="top">5.3.8. Стили и браузерные компоненты.</td></tr>
+<tr><td align="left" valign="top">Chart.js</td><td align="left" valign="top">4.5.1. Графики административной панели.</td></tr>
+<tr><td align="left" valign="top">Font Awesome Free</td><td align="left" valign="top">6.7.2. Локальные иконки и шрифты.</td></tr>
+<tr><td align="left" valign="top">Linux</td><td align="left" valign="top">Серверное окружение. Права файлов и службы PHP-FPM.</td></tr>
+<tr><td align="left" valign="top">Python</td><td align="left" valign="top">3.12 для инструментов. Импорт, каталогизация и проверка документации.</td></tr>
+<tr><td align="left" valign="top">Node.js</td><td align="left" valign="top">24 для проверок. Синтаксис JavaScript.</td></tr>
+<tr><td align="left" valign="top">Git / GitHub Actions</td><td align="left" valign="top">Исходники и автоматические проверки. PHP, документы и импорт SQL в изолированную MySQL.</td></tr>
 </tbody></table>
 
-</details>
+Библиотеки интерфейса включены в поставку. [Уведомления сторонних компонентов](THIRD_PARTY_NOTICES.md).
 
-Composer и npm для обычных запросов приложения не нужны. Все библиотеки интерфейса включены локально. Логотипы Devicon: [исходные SVG и источники](docs/assets/technology-logos), редакция `54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08`, [MIT](docs/assets/technology-logos/LICENSE). [Уведомления сторонних компонентов](THIRD_PARTY_NOTICES.md).
+</details>
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
@@ -424,6 +441,8 @@ Composer и npm для обычных запросов приложения не
 
 ## 💾 Данные и хранение
 
+В базе хранятся отчёты о компаниях, сведения о запросах и данные учебных кабинетов.
+
 <p align="center"><a href="docs/assets/readme-er.svg"><img src="docs/assets/readme-er.svg" width="1000" alt="Все 17 таблиц и основные физические и логические связи"></a></p>
 
 Схема содержит **17 таблиц, 165 столбцов и 4 внешних ключа SQL**. Полный демонстрационный набор — **271 запись**. Сплошные связи показывают FOREIGN KEY, пунктирные — связи приложения.
@@ -431,24 +450,24 @@ Composer и npm для обычных запросов приложения не
 <details>
 <summary><strong>💾 Все таблицы базы · 17 таблиц</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="250">Таблица</th><th align="left" width="450">Столбцов / записей</th><th align="left" width="300">Назначение</th></tr></thead><tbody>
-<tr><td><code>ad_blocks</code></td><td>6 / 4</td><td>Информационные блоки</td></tr>
-<tr><td><code>admin_notes</code></td><td>6 / 6</td><td>Заметки администратора</td></tr>
-<tr><td><code>auth_logs</code></td><td>6 / 36</td><td>История входов</td></tr>
-<tr><td><code>file_snapshots</code></td><td>6 / 12</td><td>Метаданные снимков</td></tr>
-<tr><td><code>maintenance_settings</code></td><td>9 / 1</td><td>Обслуживание</td></tr>
-<tr><td><code>meta_settings</code></td><td>7 / 1</td><td>Метаданные главной</td></tr>
-<tr><td><code>pages</code></td><td>10 / 4</td><td>Страницы и черновик</td></tr>
-<tr><td><code>payment_settings</code></td><td>12 / 1</td><td>Параметры расчётов</td></tr>
-<tr><td><code>payment_transactions</code></td><td>15 / 36</td><td>История оплат</td></tr>
-<tr><td><code>prompts</code></td><td>10 / 3</td><td>Шаблоны пяти разделов</td></tr>
-<tr><td><code>reports</code></td><td>22 / 38</td><td>Отчёты и реквизиты</td></tr>
-<tr><td><code>request_logs</code></td><td>10 / 72</td><td>История запросов</td></tr>
-<tr><td><code>smtp_settings</code></td><td>9 / 1</td><td>Параметры почты</td></tr>
-<tr><td><code>ticket_replies</code></td><td>6 / 32</td><td>Сообщения обращений</td></tr>
-<tr><td><code>tickets</code></td><td>13 / 12</td><td>Обращения</td></tr>
-<tr><td><code>user_activity</code></td><td>7 / 0</td><td>Структура активности</td></tr>
-<tr><td><code>users</code></td><td>11 / 12</td><td>Пользователи</td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Таблица</th><th width="250" align="left">Столбцов / записей</th><th width="500" align="left">Назначение</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>ad_blocks</code></td><td align="left" valign="top">6 / 4</td><td align="left" valign="top">Информационные блоки</td></tr>
+<tr><td align="left" valign="top"><code>admin_notes</code></td><td align="left" valign="top">6 / 6</td><td align="left" valign="top">Заметки администратора</td></tr>
+<tr><td align="left" valign="top"><code>auth_logs</code></td><td align="left" valign="top">6 / 36</td><td align="left" valign="top">История входов</td></tr>
+<tr><td align="left" valign="top"><code>file_snapshots</code></td><td align="left" valign="top">6 / 12</td><td align="left" valign="top">Метаданные снимков</td></tr>
+<tr><td align="left" valign="top"><code>maintenance_settings</code></td><td align="left" valign="top">9 / 1</td><td align="left" valign="top">Обслуживание</td></tr>
+<tr><td align="left" valign="top"><code>meta_settings</code></td><td align="left" valign="top">7 / 1</td><td align="left" valign="top">Метаданные главной</td></tr>
+<tr><td align="left" valign="top"><code>pages</code></td><td align="left" valign="top">10 / 4</td><td align="left" valign="top">Страницы и черновик</td></tr>
+<tr><td align="left" valign="top"><code>payment_settings</code></td><td align="left" valign="top">12 / 1</td><td align="left" valign="top">Параметры расчётов</td></tr>
+<tr><td align="left" valign="top"><code>payment_transactions</code></td><td align="left" valign="top">15 / 36</td><td align="left" valign="top">История оплат</td></tr>
+<tr><td align="left" valign="top"><code>prompts</code></td><td align="left" valign="top">10 / 3</td><td align="left" valign="top">Шаблоны пяти разделов</td></tr>
+<tr><td align="left" valign="top"><code>reports</code></td><td align="left" valign="top">22 / 38</td><td align="left" valign="top">Отчёты и реквизиты</td></tr>
+<tr><td align="left" valign="top"><code>request_logs</code></td><td align="left" valign="top">10 / 72</td><td align="left" valign="top">История запросов</td></tr>
+<tr><td align="left" valign="top"><code>smtp_settings</code></td><td align="left" valign="top">9 / 1</td><td align="left" valign="top">Параметры почты</td></tr>
+<tr><td align="left" valign="top"><code>ticket_replies</code></td><td align="left" valign="top">6 / 32</td><td align="left" valign="top">Сообщения обращений</td></tr>
+<tr><td align="left" valign="top"><code>tickets</code></td><td align="left" valign="top">13 / 12</td><td align="left" valign="top">Обращения</td></tr>
+<tr><td align="left" valign="top"><code>user_activity</code></td><td align="left" valign="top">7 / 0</td><td align="left" valign="top">Структура активности</td></tr>
+<tr><td align="left" valign="top"><code>users</code></td><td align="left" valign="top">11 / 12</td><td align="left" valign="top">Пользователи</td></tr>
 </tbody></table>
 
 </details>
@@ -463,6 +482,8 @@ Composer и npm для обычных запросов приложения не
 <a id="-история-изменений"></a>
 
 ## 🕘 История изменений
+
+Изменения сгруппированы по выпускам. Для каждого указаны затронутые функции.
 
 <details>
 <summary><strong>📦 1.0.0 · 08.11.2026</strong></summary>
@@ -522,6 +543,8 @@ Composer и npm для обычных запросов приложения не
 <a id="docs"></a>
 
 ## 📚 Документация
+
+Начните с руководства пользователя для повседневных задач. Остальные инструкции собраны в оглавлении.
 
 [Руководство пользователя](docs/USER_GUIDE.md) · [Оглавление руководств](docs/INDEX.md)
 

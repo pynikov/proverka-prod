@@ -3,39 +3,39 @@
 Выпуск 1.0.0: 34 каталога без корня. Прямые количества относятся к текущему каталогу, рекурсивные — ко всему поддереву.
 
 <table width="100%"><thead><tr><th align="left">Каталог</th><th align="left">Файлов напрямую</th><th align="left">Папок напрямую</th><th align="left">Файлов рекурсивно</th><th align="left">Папок рекурсивно</th></tr></thead><tbody>
-<tr><td><code>.</code></td><td>10</td><td>7</td><td>393</td><td>34</td></tr>
-<tr><td><code>.github</code></td><td>0</td><td>1</td><td>2</td><td>1</td></tr>
-<tr><td><code>.github/workflows</code></td><td>2</td><td>0</td><td>2</td><td>0</td></tr>
-<tr><td><code>database</code></td><td>3</td><td>0</td><td>3</td><td>0</td></tr>
-<tr><td><code>deploy</code></td><td>4</td><td>1</td><td>12</td><td>1</td></tr>
-<tr><td><code>deploy/error-pages</code></td><td>8</td><td>0</td><td>8</td><td>0</td></tr>
-<tr><td><code>docs</code></td><td>16</td><td>1</td><td>70</td><td>4</td></tr>
-<tr><td><code>docs/assets</code></td><td>5</td><td>3</td><td>54</td><td>3</td></tr>
-<tr><td><code>docs/assets/menu</code></td><td>28</td><td>0</td><td>28</td><td>0</td></tr>
-<tr><td><code>docs/assets/technology-logos</code></td><td>12</td><td>0</td><td>12</td><td>0</td></tr>
-<tr><td><code>docs/assets/wdsr</code></td><td>9</td><td>0</td><td>9</td><td>0</td></tr>
-<tr><td><code>screenshots</code></td><td>1</td><td>2</td><td>180</td><td>6</td></tr>
-<tr><td><code>screenshots/1.0.0</code></td><td>0</td><td>4</td><td>79</td><td>4</td></tr>
-<tr><td><code>screenshots/1.0.0/admin</code></td><td>43</td><td>0</td><td>43</td><td>0</td></tr>
-<tr><td><code>screenshots/1.0.0/client</code></td><td>15</td><td>0</td><td>15</td><td>0</td></tr>
-<tr><td><code>screenshots/1.0.0/client-other</code></td><td>3</td><td>0</td><td>3</td><td>0</td></tr>
-<tr><td><code>screenshots/1.0.0/guest</code></td><td>18</td><td>0</td><td>18</td><td>0</td></tr>
-<tr><td><code>screenshots/local-runtime-20261116</code></td><td>100</td><td>0</td><td>100</td><td>0</td></tr>
-<tr><td><code>tools</code></td><td>9</td><td>0</td><td>9</td><td>0</td></tr>
-<tr><td><code>web</code></td><td>46</td><td>6</td><td>107</td><td>15</td></tr>
-<tr><td><code>web/admin</code></td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
-<tr><td><code>web/api</code></td><td>2</td><td>0</td><td>2</td><td>0</td></tr>
-<tr><td><code>web/assets</code></td><td>1</td><td>1</td><td>12</td><td>4</td></tr>
-<tr><td><code>web/assets/vendor</code></td><td>5</td><td>1</td><td>11</td><td>3</td></tr>
-<tr><td><code>web/assets/vendor/fontawesome</code></td><td>1</td><td>2</td><td>6</td><td>2</td></tr>
-<tr><td><code>web/assets/vendor/fontawesome/css</code></td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
-<tr><td><code>web/assets/vendor/fontawesome/webfonts</code></td><td>4</td><td>0</td><td>4</td><td>0</td></tr>
-<tr><td><code>web/css</code></td><td>13</td><td>0</td><td>13</td><td>0</td></tr>
-<tr><td><code>web/includes</code></td><td>18</td><td>1</td><td>26</td><td>5</td></tr>
-<tr><td><code>web/includes/robokassa</code></td><td>1</td><td>4</td><td>8</td><td>4</td></tr>
-<tr><td><code>web/includes/robokassa/Client</code></td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
-<tr><td><code>web/includes/robokassa/Exception</code></td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
-<tr><td><code>web/includes/robokassa/Service</code></td><td>4</td><td>0</td><td>4</td><td>0</td></tr>
-<tr><td><code>web/includes/robokassa/Signature</code></td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
-<tr><td><code>web/js</code></td><td>7</td><td>0</td><td>7</td><td>0</td></tr>
+<tr><td align="left" valign="top"><code>.</code></td><td align="right" valign="top">10</td><td align="right" valign="top">7</td><td align="right" valign="top">395</td><td align="right" valign="top">34</td></tr>
+<tr><td align="left" valign="top"><code>.github</code></td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">2</td><td align="right" valign="top">1</td></tr>
+<tr><td align="left" valign="top"><code>.github/workflows</code></td><td align="right" valign="top">2</td><td align="right" valign="top">0</td><td align="right" valign="top">2</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>database</code></td><td align="right" valign="top">3</td><td align="right" valign="top">0</td><td align="right" valign="top">3</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>deploy</code></td><td align="right" valign="top">4</td><td align="right" valign="top">1</td><td align="right" valign="top">12</td><td align="right" valign="top">1</td></tr>
+<tr><td align="left" valign="top"><code>deploy/error-pages</code></td><td align="right" valign="top">8</td><td align="right" valign="top">0</td><td align="right" valign="top">8</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>docs</code></td><td align="right" valign="top">16</td><td align="right" valign="top">1</td><td align="right" valign="top">72</td><td align="right" valign="top">4</td></tr>
+<tr><td align="left" valign="top"><code>docs/assets</code></td><td align="right" valign="top">7</td><td align="right" valign="top">3</td><td align="right" valign="top">56</td><td align="right" valign="top">3</td></tr>
+<tr><td align="left" valign="top"><code>docs/assets/menu</code></td><td align="right" valign="top">28</td><td align="right" valign="top">0</td><td align="right" valign="top">28</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>docs/assets/technology-logos</code></td><td align="right" valign="top">12</td><td align="right" valign="top">0</td><td align="right" valign="top">12</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>docs/assets/wdsr</code></td><td align="right" valign="top">9</td><td align="right" valign="top">0</td><td align="right" valign="top">9</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>screenshots</code></td><td align="right" valign="top">1</td><td align="right" valign="top">2</td><td align="right" valign="top">180</td><td align="right" valign="top">6</td></tr>
+<tr><td align="left" valign="top"><code>screenshots/1.0.0</code></td><td align="right" valign="top">0</td><td align="right" valign="top">4</td><td align="right" valign="top">79</td><td align="right" valign="top">4</td></tr>
+<tr><td align="left" valign="top"><code>screenshots/1.0.0/admin</code></td><td align="right" valign="top">43</td><td align="right" valign="top">0</td><td align="right" valign="top">43</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>screenshots/1.0.0/client</code></td><td align="right" valign="top">15</td><td align="right" valign="top">0</td><td align="right" valign="top">15</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>screenshots/1.0.0/client-other</code></td><td align="right" valign="top">3</td><td align="right" valign="top">0</td><td align="right" valign="top">3</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>screenshots/1.0.0/guest</code></td><td align="right" valign="top">18</td><td align="right" valign="top">0</td><td align="right" valign="top">18</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>screenshots/local-runtime-20261116</code></td><td align="right" valign="top">100</td><td align="right" valign="top">0</td><td align="right" valign="top">100</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>tools</code></td><td align="right" valign="top">9</td><td align="right" valign="top">0</td><td align="right" valign="top">9</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>web</code></td><td align="right" valign="top">46</td><td align="right" valign="top">6</td><td align="right" valign="top">107</td><td align="right" valign="top">15</td></tr>
+<tr><td align="left" valign="top"><code>web/admin</code></td><td align="right" valign="top">1</td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>web/api</code></td><td align="right" valign="top">2</td><td align="right" valign="top">0</td><td align="right" valign="top">2</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>web/assets</code></td><td align="right" valign="top">1</td><td align="right" valign="top">1</td><td align="right" valign="top">12</td><td align="right" valign="top">4</td></tr>
+<tr><td align="left" valign="top"><code>web/assets/vendor</code></td><td align="right" valign="top">5</td><td align="right" valign="top">1</td><td align="right" valign="top">11</td><td align="right" valign="top">3</td></tr>
+<tr><td align="left" valign="top"><code>web/assets/vendor/fontawesome</code></td><td align="right" valign="top">1</td><td align="right" valign="top">2</td><td align="right" valign="top">6</td><td align="right" valign="top">2</td></tr>
+<tr><td align="left" valign="top"><code>web/assets/vendor/fontawesome/css</code></td><td align="right" valign="top">1</td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>web/assets/vendor/fontawesome/webfonts</code></td><td align="right" valign="top">4</td><td align="right" valign="top">0</td><td align="right" valign="top">4</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>web/css</code></td><td align="right" valign="top">13</td><td align="right" valign="top">0</td><td align="right" valign="top">13</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>web/includes</code></td><td align="right" valign="top">18</td><td align="right" valign="top">1</td><td align="right" valign="top">26</td><td align="right" valign="top">5</td></tr>
+<tr><td align="left" valign="top"><code>web/includes/robokassa</code></td><td align="right" valign="top">1</td><td align="right" valign="top">4</td><td align="right" valign="top">8</td><td align="right" valign="top">4</td></tr>
+<tr><td align="left" valign="top"><code>web/includes/robokassa/Client</code></td><td align="right" valign="top">1</td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>web/includes/robokassa/Exception</code></td><td align="right" valign="top">1</td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>web/includes/robokassa/Service</code></td><td align="right" valign="top">4</td><td align="right" valign="top">0</td><td align="right" valign="top">4</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>web/includes/robokassa/Signature</code></td><td align="right" valign="top">1</td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>web/js</code></td><td align="right" valign="top">7</td><td align="right" valign="top">0</td><td align="right" valign="top">7</td><td align="right" valign="top">0</td></tr>
 </tbody></table>

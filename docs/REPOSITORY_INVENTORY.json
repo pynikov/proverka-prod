@@ -1,6 +1,6 @@
 {
   "release": "1.0.0",
-  "files_count": 393,
+  "files_count": 395,
   "directories_count_excluding_root": 34,
   "files": [
     {
@@ -306,6 +306,14 @@
     {
       "path": "docs/assets/readme-technologies.svg",
       "purpose": "Векторная обзорная схема: readme-technologies.svg"
+    },
+    {
+      "path": "docs/assets/technologies-mobile.svg",
+      "purpose": "Векторная обзорная схема: technologies-mobile.svg"
+    },
+    {
+      "path": "docs/assets/technologies.svg",
+      "purpose": "Векторная обзорная схема: technologies.svg"
     },
     {
       "path": "docs/assets/technology-logos/LICENSE",
@@ -1581,7 +1589,7 @@
       "path": ".",
       "direct_files": 10,
       "direct_directories": 7,
-      "recursive_files": 393,
+      "recursive_files": 395,
       "recursive_directories": 34
     },
     {
@@ -1623,14 +1631,14 @@
       "path": "docs",
       "direct_files": 16,
       "direct_directories": 1,
-      "recursive_files": 70,
+      "recursive_files": 72,
       "recursive_directories": 4
     },
     {
       "path": "docs/assets",
-      "direct_files": 5,
+      "direct_files": 7,
       "direct_directories": 3,
-      "recursive_files": 54,
+      "recursive_files": 56,
       "recursive_directories": 3
     },
     {

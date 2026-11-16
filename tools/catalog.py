@@ -91,25 +91,43 @@ for directory in sorted(directories,key=lambda p:(p!='.',p)):
  rows.append({'path':directory,'direct_files':direct,'direct_directories':children,'recursive_files':sum(p.startswith(prefix) for p in data),'recursive_directories':descendants})
 inventory={'release':'1.0.0','files_count':len(data),'directories_count_excluding_root':len(directories)-1,'files':[{'path':p,'purpose':purpose(p)} for p in data],'directories':rows}
 put('docs/REPOSITORY_INVENTORY.json',json.dumps(inventory,ensure_ascii=False,indent=2)+'\n')
-def table(headers,body):
- return '<table width="100%"><thead><tr>'+''.join('<th align="left">'+html.escape(x)+'</th>' for x in headers)+'</tr></thead><tbody>\n'+''.join('<tr>'+''.join('<td>'+x+'</td>' for x in row)+'</tr>\n' for row in body)+'</tbody></table>\n'
+def table(headers,rows,widths=None):
+    import html
+    if len(headers)==2:
+        widths=[330,670]
+    elif len(headers)==3:
+        widths=[250,250,500]
+    else:
+        widths=widths or [None]*len(headers)
+    if headers in (['Файл','Назначение'],['Каталог','Назначение']):
+        headers=['Путь','Назначение']
+    cells=[]
+    for label,width in zip(headers,widths):
+        size=f' width="{width}"' if width else ''
+        cells.append(f'<th{size} align="left">{html.escape(label)}</th>')
+    lines=['<table width="100%"><thead><tr>'+''.join(cells)+'</tr></thead><tbody>']
+    for row in rows:
+        cells=[]
+        for value in row:
+            alignment='right' if value.strip().isdecimal() else 'left'
+            cells.append(f'<td align="{alignment}" valign="top">{value}</td>')
+        lines.append('<tr>'+''.join(cells)+'</tr>')
+    lines.append('</tbody></table>')
+    return '\n'.join(lines)+'\n'
 
-def ui_table(headers,rows):
- widths=[330,670] if len(headers)==2 else [250,450,300]
- return '<table width="100%"><thead><tr>'+''.join(f'<th align="left" width="{w}">{html.escape(h)}</th>' for h,w in zip(headers,widths))+'</tr></thead><tbody>\n'+''.join('<tr>'+''.join('<td>'+v+'</td>' for v in row)+'</tr>\n' for row in rows)+'</tbody></table>\n'
 
 roles={'guest':'Посетитель','client':'Клиент','client-other':'Клиент — другой профиль','admin':'Администратор'}
 code=lambda s:'<code>'+html.escape(str(s))+'</code>'
 ui=['# Карта интерфейса\n\nВерсия 1.0.0. Перечень включает публичные страницы, два клиентских профиля и администратора, вложенные вкладки, формы и колонки таблиц. Общие формы входа/выхода и повторяющиеся действия строк сгруппированы; значения паролей и полей записей здесь не публикуются.\n']
 for page in pages:
  body=f'Роль: **{roles[page["role"]]}** · адрес `{page["path"]}`.\n\n'
- if page['tabs']:body+=ui_table(['Вкладка','Идентификатор'],[[html.escape(t['title']),code(t['id'])] for t in page['tabs']])
+ if page['tabs']:body+=table(['Вкладка','Идентификатор'],[[html.escape(t['title']),code(t['id'])] for t in page['tabs']])
  unique={}
  for form in page['forms']:
   signature=json.dumps(form,sort_keys=True,ensure_ascii=False);unique.setdefault(signature,{'form':form,'instances':0})['instances']+=1
  for i,item in enumerate(unique.values(),1):
   form=item['form'];count=item['instances'];body+=f'**Форма {i}: `{form["method"].upper()} {form["action"]}`**'+(f' · {count} '+plural(count,'повторение','повторения','повторений')+' в строках' if count>1 else '')+'\n\n'
-  body+=ui_table(['Поле или действие','Тип','Подпись / варианты'],[[code(f['name'] or 'button'),html.escape(f['type']),html.escape(f['label'])+(' · '+html.escape(', '.join(f['options'])) if f.get('options') else '')] for f in form['fields']])
+  body+=table(['Поле или действие','Тип','Подпись / варианты'],[[code(f['name'] or 'button'),html.escape(f['type']),html.escape(f['label'])+(' · '+html.escape(', '.join(f['options'])) if f.get('options') else '')] for f in form['fields']])
  for i,t in enumerate(page['tables'],1):body+=f'**Таблица {i}:** '+', '.join('`'+h+'`' for h in t['headers'])+'.\n\n'
  ui.append('<details>\n<summary><strong>'+html.escape(page['title'])+' · '+roles[page['role']]+'</strong></summary>\n\n'+body+'\n</details>\n')
 put('docs/UI_MAP.md','\n'.join(ui).rstrip()+'\n')
