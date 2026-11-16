@@ -11,7 +11,7 @@ def put(path,text):
  if p.suffix=='.md':
   text=re.sub(r'(?<=[0-9])(?=[А-Яа-яЁё])|(?<=[А-Яа-яЁё])(?=[0-9])',' ',text)
   text=re.sub(r'(?m)^(.*</(?:details|table)>[ \t]*)\n(?=[ \t]*\S)',r'\1\n\n',text)
- p.write_bytes((responsive_tables(text) if p.suffix=='.md' else text).encode('utf8'))
+ p.write_bytes((responsive_tables(text,p) if p.suffix=='.md' else text).encode('utf8'))
 
 def typography(text):
  text=text.replace('внешнихключа','внешних ключа')
@@ -42,7 +42,7 @@ legacy={'register.php','search-init.php','process.php','process-payment.php','pa
 def purpose(path):
  if path=='tools/table_layout.py':return 'Ширина столбцов и перенос идентификаторов в справочных таблицах.'
  if path.startswith('screenshots/local-runtime-20261116/'):
-  return {'INDEX.md':'Каталог снимков локального интерфейса','manifest.json':'Страницы, роли, размеры и происхождение снимков','expected-pages.json':'Исходный перечень страниц и общих шаблонов'}.get(Path(path).name,'Снимок локального интерфейса: '+Path(path).stem.replace('-',' '))
+  return {'INDEX.md':'Каталог снимков локального интерфейса','manifest.json':'Страницы, роли, размеры и происхождение снимков','expected-pages.json':'Исходный перечень страниц и общих шаблонов'}.get(Path(path).name,'Снимок локального интерфейса: '+re.sub(r'\b[0-9a-f]{24,}\b','',Path(path).stem.replace('-',' ')).strip())
 
  additional={'.editorconfig': 'Единые кодировка, окончания строк и пробелы.', '.github/workflows/publication.yml': 'Проверка всей доступной истории и публикуемых файлов на секреты.', 'tools/check_publication.py': 'Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.', 'tools/security_public_values.json': 'Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.'}
  if path in additional:return additional[path]
@@ -74,7 +74,7 @@ def purpose(path):
   if rel.startswith('css/'):return 'Стили интерфейса: '+p.stem
   if rel.startswith('js/'):return 'Браузерный сценарий: '+p.stem
   if 'fontawesome' in rel:return 'Локальный компонент Font Awesome: '+name
-  if rel.startswith('assets/vendor/'):return 'Локальная библиотека интерфейса или лицензия: '+name
+  if rel.startswith('assets/vendor/'):return 'Локальная библиотека интерфейса или её лицензия'
   if rel=='assets/favicon.svg':return 'Фирменный знак приложения'
   return {'user-dashboard-reports.php':'Карточки отчётов клиента','user-dashboard-profile.php':'Поля профиля и окно удаления','user-dashboard-payments.php':'История оплат клиента','user-dashboard-logs.php':'История входов клиента','robots.txt':'Правила индексирования','sitemap.xml':'Карта публичных адресов'}[rel]
  return {'README.md':'Обзор и навигация','LICENSE':'WDSR Attribution License','NOTICE':'Сведения правообладателя','VERSION':'Версия выпуска','CHANGELOG.md':'История подтверждённых выпусков','SECURITY.md':'Безопасность','THIRD_PARTY_NOTICES.md':'Лицензии сторонних компонентов','.gitignore':'Исключение приватных и рабочих данных','.gitattributes':'Строки LF и бинарные ресурсы'}[path]

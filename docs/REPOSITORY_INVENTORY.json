@@ -821,11 +821,11 @@
     },
     {
       "path": "screenshots/local-runtime-20261116/admin--admin-report-view-php-id-43cb914504d5a8206d2fe4ab582adaff-1280.png",
-      "purpose": "Снимок локального интерфейса: admin  admin report view php id 43cb914504d5a8206d2fe4ab582adaff 1280"
+      "purpose": "Снимок локального интерфейса: admin  admin report view php id  1280"
     },
     {
       "path": "screenshots/local-runtime-20261116/admin--admin-report-view-php-id-43cb914504d5a8206d2fe4ab582adaff-390.png",
-      "purpose": "Снимок локального интерфейса: admin  admin report view php id 43cb914504d5a8206d2fe4ab582adaff 390"
+      "purpose": "Снимок локального интерфейса: admin  admin report view php id  390"
     },
     {
       "path": "screenshots/local-runtime-20261116/admin--admin-reports-php-1280.png",
@@ -893,35 +893,35 @@
     },
     {
       "path": "screenshots/local-runtime-20261116/client--report-php-id-43cb914504d5a8206d2fe4ab582adaff-1280.png",
-      "purpose": "Снимок локального интерфейса: client  report php id 43cb914504d5a8206d2fe4ab582adaff 1280"
+      "purpose": "Снимок локального интерфейса: client  report php id  1280"
     },
     {
       "path": "screenshots/local-runtime-20261116/client--report-php-id-43cb914504d5a8206d2fe4ab582adaff-390.png",
-      "purpose": "Снимок локального интерфейса: client  report php id 43cb914504d5a8206d2fe4ab582adaff 390"
+      "purpose": "Снимок локального интерфейса: client  report php id  390"
     },
     {
       "path": "screenshots/local-runtime-20261116/client--report-php-id-87709cb1a6cecf46cd02f9a9478bd92a-1280.png",
-      "purpose": "Снимок локального интерфейса: client  report php id 87709cb1a6cecf46cd02f9a9478bd92a 1280"
+      "purpose": "Снимок локального интерфейса: client  report php id  1280"
     },
     {
       "path": "screenshots/local-runtime-20261116/client--report-php-id-87709cb1a6cecf46cd02f9a9478bd92a-390.png",
-      "purpose": "Снимок локального интерфейса: client  report php id 87709cb1a6cecf46cd02f9a9478bd92a 390"
+      "purpose": "Снимок локального интерфейса: client  report php id  390"
     },
     {
       "path": "screenshots/local-runtime-20261116/client--report-php-id-9bd272d537c49a2530a4f46f7207ccd2-1280.png",
-      "purpose": "Снимок локального интерфейса: client  report php id 9bd272d537c49a2530a4f46f7207ccd2 1280"
+      "purpose": "Снимок локального интерфейса: client  report php id  1280"
     },
     {
       "path": "screenshots/local-runtime-20261116/client--report-php-id-9bd272d537c49a2530a4f46f7207ccd2-390.png",
-      "purpose": "Снимок локального интерфейса: client  report php id 9bd272d537c49a2530a4f46f7207ccd2 390"
+      "purpose": "Снимок локального интерфейса: client  report php id  390"
     },
     {
       "path": "screenshots/local-runtime-20261116/client--report-php-id-bd2989914f8c594745ea2ce26d45e718-1280.png",
-      "purpose": "Снимок локального интерфейса: client  report php id bd2989914f8c594745ea2ce26d45e718 1280"
+      "purpose": "Снимок локального интерфейса: client  report php id  1280"
     },
     {
       "path": "screenshots/local-runtime-20261116/client--report-php-id-bd2989914f8c594745ea2ce26d45e718-390.png",
-      "purpose": "Снимок локального интерфейса: client  report php id bd2989914f8c594745ea2ce26d45e718 390"
+      "purpose": "Снимок локального интерфейса: client  report php id  390"
     },
     {
       "path": "screenshots/local-runtime-20261116/client--support-php-1280.png",
@@ -981,11 +981,11 @@
     },
     {
       "path": "screenshots/local-runtime-20261116/client-other--report-php-id-d1dea7b7e880bb8c042872b1205bd19c-1280.png",
-      "purpose": "Снимок локального интерфейса: client other  report php id d1dea7b7e880bb8c042872b1205bd19c 1280"
+      "purpose": "Снимок локального интерфейса: client other  report php id  1280"
     },
     {
       "path": "screenshots/local-runtime-20261116/client-other--report-php-id-d1dea7b7e880bb8c042872b1205bd19c-390.png",
-      "purpose": "Снимок локального интерфейса: client other  report php id d1dea7b7e880bb8c042872b1205bd19c 390"
+      "purpose": "Снимок локального интерфейса: client other  report php id  390"
     },
     {
       "path": "screenshots/local-runtime-20261116/client-other--user-dashboard-php-1280.png",
@@ -1069,11 +1069,11 @@
     },
     {
       "path": "screenshots/local-runtime-20261116/guest--report-php-id-babe4a87a8d1f7425af25307ae78b81b-1280.png",
-      "purpose": "Снимок локального интерфейса: guest  report php id babe4a87a8d1f7425af25307ae78b81b 1280"
+      "purpose": "Снимок локального интерфейса: guest  report php id  1280"
     },
     {
       "path": "screenshots/local-runtime-20261116/guest--report-php-id-babe4a87a8d1f7425af25307ae78b81b-390.png",
-      "purpose": "Снимок локального интерфейса: guest  report php id babe4a87a8d1f7425af25307ae78b81b 390"
+      "purpose": "Снимок локального интерфейса: guest  report php id  390"
     },
     {
       "path": "screenshots/local-runtime-20261116/guest--report-php-id-missing-1280.png",
@@ -1245,23 +1245,23 @@
     },
     {
       "path": "web/assets/vendor/LICENSE-bootstrap.txt",
-      "purpose": "Локальная библиотека интерфейса или лицензия: LICENSE-bootstrap.txt"
+      "purpose": "Локальная библиотека интерфейса или её лицензия"
     },
     {
       "path": "web/assets/vendor/LICENSE-chartjs.txt",
-      "purpose": "Локальная библиотека интерфейса или лицензия: LICENSE-chartjs.txt"
+      "purpose": "Локальная библиотека интерфейса или её лицензия"
     },
     {
       "path": "web/assets/vendor/bootstrap.bundle.min.js",
-      "purpose": "Локальная библиотека интерфейса или лицензия: bootstrap.bundle.min.js"
+      "purpose": "Локальная библиотека интерфейса или её лицензия"
     },
     {
       "path": "web/assets/vendor/bootstrap.min.css",
-      "purpose": "Локальная библиотека интерфейса или лицензия: bootstrap.min.css"
+      "purpose": "Локальная библиотека интерфейса или её лицензия"
     },
     {
       "path": "web/assets/vendor/chart.umd.min.js",
-      "purpose": "Локальная библиотека интерфейса или лицензия: chart.umd.min.js"
+      "purpose": "Локальная библиотека интерфейса или её лицензия"
     },
     {
       "path": "web/assets/vendor/fontawesome/LICENSE.txt",

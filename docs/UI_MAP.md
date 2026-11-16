@@ -9,12 +9,12 @@
 
 **Форма 1: `GET /search.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>q</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Компа<wbr>ния или рекви<wbr>зиты</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%">Очи<wbr>стить поиск</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Найти отчёт</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>search_<wbr>type</code></td><td align="left" valign="top" width="25%">radio</td><td align="left" valign="top" width="50%">ИНН/ОГРН</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>search_<wbr>type</code></td><td align="left" valign="top" width="25%">radio</td><td align="left" valign="top" width="50%">Сайт компа<wbr>нии</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>q</code></td><td align="left" valign="top" width="67%">text · Компа&shy;ния или рекви&shy;зиты</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · Очи&shy;стить поиск</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Найти отчёт</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>search_type</code></td><td align="left" valign="top" width="67%">radio · ИНН/ОГРН</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>search_type</code></td><td align="left" valign="top" width="67%">radio · Сайт компа&shy;нии</td></tr>
 </tbody></table>
 
 </details>
@@ -26,10 +26,10 @@
 
 **Форма 1: `POST /login.php`** · 3 повторения в строках
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>demo_<wbr>role</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">demo_<wbr>role</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Открыть демо</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>demo_role</code></td><td align="left" valign="top" width="67%">hidden · demo_role</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Открыть демо</td></tr>
 </tbody></table>
 
 </details>
@@ -89,9 +89,9 @@
 
 **Форма 1: `GET /search.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>q</code></td><td align="left" valign="top" width="25%">search</td><td align="left" valign="top" width="50%">Компа<wbr>ния или рекви<wbr>зиты</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Найти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>q</code></td><td align="left" valign="top" width="67%">search · Компа&shy;ния или рекви&shy;зиты</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Найти</td></tr>
 </tbody></table>
 
 </details>
@@ -103,9 +103,9 @@
 
 **Форма 1: `GET /search.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>q</code></td><td align="left" valign="top" width="25%">search</td><td align="left" valign="top" width="50%">Компа<wbr>ния или рекви<wbr>зиты</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Найти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>q</code></td><td align="left" valign="top" width="67%">search · Компа&shy;ния или рекви&shy;зиты</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Найти</td></tr>
 </tbody></table>
 
 </details>
@@ -117,9 +117,9 @@
 
 **Форма 1: `GET /search.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>q</code></td><td align="left" valign="top" width="25%">search</td><td align="left" valign="top" width="50%">Компа<wbr>ния или рекви<wbr>зиты</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Найти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>q</code></td><td align="left" valign="top" width="67%">search · Компа&shy;ния или рекви&shy;зиты</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Найти</td></tr>
 </tbody></table>
 
 </details>
@@ -163,9 +163,9 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>
@@ -177,9 +177,9 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>
@@ -191,9 +191,9 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>
@@ -205,37 +205,37 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST ?tab=profile`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>action</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">action</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>email</code></td><td align="left" valign="top" width="25%">email</td><td align="left" valign="top" width="50%">Эле<wbr>ктро<wbr>нная почта</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Сохра<wbr>нить изме<wbr>нения</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>action</code></td><td align="left" valign="top" width="67%">hidden · action</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>email</code></td><td align="left" valign="top" width="67%">email · Эле&shy;ктро&shy;нная почта</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Сохра&shy;нить изме&shy;нения</td></tr>
 </tbody></table>
 
 **Форма 3: `POST ?tab=profile`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>action</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">action</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>curre<wbr>nt_<wbr>passw<wbr>ord</code></td><td align="left" valign="top" width="25%">passw<wbr>ord</td><td align="left" valign="top" width="50%">Текущий пароль</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>new_<wbr>passw<wbr>ord</code></td><td align="left" valign="top" width="25%">passw<wbr>ord</td><td align="left" valign="top" width="50%">Новый пароль</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>confi<wbr>rm_<wbr>passw<wbr>ord</code></td><td align="left" valign="top" width="25%">passw<wbr>ord</td><td align="left" valign="top" width="50%">Подтве<wbr>рдите новый пароль</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Изме<wbr>нить пароль</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>action</code></td><td align="left" valign="top" width="67%">hidden · action</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>current_password</code></td><td align="left" valign="top" width="67%">password · Текущий пароль</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>new_password</code></td><td align="left" valign="top" width="67%">password · Новый пароль</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>confirm_password</code></td><td align="left" valign="top" width="67%">password · Подтве&shy;рдите новый пароль</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Изме&shy;нить пароль</td></tr>
 </tbody></table>
 
 **Форма 4: `POST ?tab=profile`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>action</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">action</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>confi<wbr>rm_<wbr>delete</code></td><td align="left" valign="top" width="25%">check<wbr>box</td><td align="left" valign="top" width="50%">Я понимаю после<wbr>дствия и хочу удалить профиль</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>delete_<wbr>passw<wbr>ord</code></td><td align="left" valign="top" width="25%">passw<wbr>ord</td><td align="left" valign="top" width="50%">Введите пароль для подтве<wbr>рждения:</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%">Отмена</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Удалить профиль</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>action</code></td><td align="left" valign="top" width="67%">hidden · action</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>confirm_delete</code></td><td align="left" valign="top" width="67%">checkbox · Я понимаю после&shy;дствия и хочу удалить профиль</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>delete_password</code></td><td align="left" valign="top" width="67%">password · Введите пароль для подтве&shy;рждения:</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · Отмена</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Удалить профиль</td></tr>
 </tbody></table>
 
 </details>
@@ -247,9 +247,9 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Таблица 1:** `Дата и время`, `Действие`, `IP адрес`, `Браузер`, `ОС`, `Устройство`.
@@ -264,18 +264,18 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /support.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>categ<wbr>ory</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">categ<wbr>ory · Общие вопросы,<wbr> Техни<wbr>ческая про<wbr>блема,<wbr> Вопрос по оплате,<wbr> Ошибка на сайте</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>subject</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Кратко опишите про<wbr>блему</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>message</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Опишите вашу про<wbr>блему или вопрос подро<wbr>бно...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>create_<wbr>ticket</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">create_<wbr>ticket</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>category</code></td><td align="left" valign="top" width="67%">select-one · category · Общие вопросы, Техни&shy;ческая про&shy;блема, Вопрос по оплате, Ошибка на сайте</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>subject</code></td><td align="left" valign="top" width="67%">text · Кратко опишите про&shy;блему</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>message</code></td><td align="left" valign="top" width="67%">textarea · Опишите вашу про&shy;блему или вопрос подро&shy;бно...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>create_ticket</code></td><td align="left" valign="top" width="67%">submit · create_ticket</td></tr>
 </tbody></table>
 
 </details>
@@ -287,9 +287,9 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>
@@ -301,9 +301,9 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>
@@ -315,9 +315,9 @@
 
 **Форма 1: `POST /logout.php`** · 2 повторения в строках
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>
@@ -329,9 +329,9 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>
@@ -343,9 +343,9 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>
@@ -357,9 +357,9 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>
@@ -371,9 +371,9 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>
@@ -385,9 +385,9 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>
@@ -399,30 +399,30 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-dashboard.php`** · 6 повторений в строках
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>note_<wbr>id</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">note_<wbr>id</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>toggle_<wbr>note</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Изме<wbr>нить статус заметки</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>note_id</code></td><td align="left" valign="top" width="67%">hidden · note_id</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>toggle_note</code></td><td align="left" valign="top" width="67%">submit · Изме&shy;нить статус заметки</td></tr>
 </tbody></table>
 
 **Форма 3: `POST /admin-dashboard.php`** · 6 повторений в строках
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>note_<wbr>id</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">note_<wbr>id</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>delete_<wbr>note</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Удалить заметку</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>note_id</code></td><td align="left" valign="top" width="67%">hidden · note_id</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>delete_note</code></td><td align="left" valign="top" width="67%">submit · Удалить заметку</td></tr>
 </tbody></table>
 
 **Форма 4: `POST /admin-dashboard.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>note_<wbr>text</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Новая заметка...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>add_<wbr>note</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">add_<wbr>note</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>note_text</code></td><td align="left" valign="top" width="67%">text · Новая заметка...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>add_note</code></td><td align="left" valign="top" width="67%">submit · add_note</td></tr>
 </tbody></table>
 
 </details>
@@ -434,30 +434,30 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-dashboard.php`** · 6 повторений в строках
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>note_<wbr>id</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">note_<wbr>id</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>toggle_<wbr>note</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Изме<wbr>нить статус заметки</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>note_id</code></td><td align="left" valign="top" width="67%">hidden · note_id</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>toggle_note</code></td><td align="left" valign="top" width="67%">submit · Изме&shy;нить статус заметки</td></tr>
 </tbody></table>
 
 **Форма 3: `POST /admin-dashboard.php`** · 6 повторений в строках
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>note_<wbr>id</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">note_<wbr>id</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>delete_<wbr>note</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Удалить заметку</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>note_id</code></td><td align="left" valign="top" width="67%">hidden · note_id</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>delete_note</code></td><td align="left" valign="top" width="67%">submit · Удалить заметку</td></tr>
 </tbody></table>
 
 **Форма 4: `POST /admin-dashboard.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>note_<wbr>text</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Новая заметка...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>add_<wbr>note</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">add_<wbr>note</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>note_text</code></td><td align="left" valign="top" width="67%">text · Новая заметка...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>add_note</code></td><td align="left" valign="top" width="67%">submit · add_note</td></tr>
 </tbody></table>
 
 </details>
@@ -469,26 +469,26 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `GET /admin-reports.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>status</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">status · Все статусы,<wbr> Ожи<wbr>дание,<wbr> Обра<wbr>ботка,<wbr> Заве<wbr>ршено,<wbr> Ошибка</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>frozen</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">frozen · Все,<wbr> Акти<wbr>вные,<wbr> Замо<wbr>роже<wbr>нные</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>search</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">ИНН,<wbr> сайт или ID отчета</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Найти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%">select-one · status · Все статусы, Ожи&shy;дание, Обра&shy;ботка, Заве&shy;ршено, Ошибка</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>frozen</code></td><td align="left" valign="top" width="67%">select-one · frozen · Все, Акти&shy;вные, Замо&shy;роже&shy;нные</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>search</code></td><td align="left" valign="top" width="67%">text · ИНН, сайт или ID отчета</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Найти</td></tr>
 </tbody></table>
 
 **Форма 3: `POST /admin-reports.php`** · 25 повторений в строках
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>report_<wbr>id</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">report_<wbr>id</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>action</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">action</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>action</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">action</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>report_id</code></td><td align="left" valign="top" width="67%">hidden · report_id</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>action</code></td><td align="left" valign="top" width="67%">submit · action</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>action</code></td><td align="left" valign="top" width="67%">submit · action</td></tr>
 </tbody></table>
 
 **Таблица 1:** `ID`, `Входные данные`, `Тип`, `Статус`, `Дата создания`, `Время`, `Ссылка`, `Действия`.
@@ -503,26 +503,26 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-report-view.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>input_<wbr>value</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">input_<wbr>value</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%">Раздел 1</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%">Раздел 2</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%">Раздел 3</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%">Раздел 4</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%">Раздел 5</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>result_<wbr>1</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">result_<wbr>1</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>result_<wbr>2</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">result_<wbr>2</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>result_<wbr>3</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">result_<wbr>3</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>result_<wbr>4</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">result_<wbr>4</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>result_<wbr>5</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">result_<wbr>5</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>report</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>report</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>input_value</code></td><td align="left" valign="top" width="67%">text · input_value</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · Раздел 1</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · Раздел 2</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · Раздел 3</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · Раздел 4</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · Раздел 5</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>result_1</code></td><td align="left" valign="top" width="67%">textarea · result_1</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>result_2</code></td><td align="left" valign="top" width="67%">textarea · result_2</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>result_3</code></td><td align="left" valign="top" width="67%">textarea · result_3</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>result_4</code></td><td align="left" valign="top" width="67%">textarea · result_4</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>result_5</code></td><td align="left" valign="top" width="67%">textarea · result_5</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_report</code></td><td align="left" valign="top" width="67%">submit · save_report</td></tr>
 </tbody></table>
 
 </details>
@@ -534,30 +534,30 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-users.php`** · 24 повторения в строках
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>action</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">action</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>user_<wbr>id</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">user_<wbr>id</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%"></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>action</code></td><td align="left" valign="top" width="67%">hidden · action</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_id</code></td><td align="left" valign="top" width="67%">hidden · user_id</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · </td></tr>
 </tbody></table>
 
 **Форма 3: `POST /admin-users.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>action</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">action</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>user_<wbr>id</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">user_<wbr>id</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>email</code></td><td align="left" valign="top" width="25%">email</td><td align="left" valign="top" width="50%">email</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>passw<wbr>ord</code></td><td align="left" valign="top" width="25%">passw<wbr>ord</td><td align="left" valign="top" width="50%">Оста<wbr>вьте пустым,<wbr> чтобы не менять</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>role</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">role · Поль<wbr>зова<wbr>тель,<wbr> Адми<wbr>нистра<wbr>тор</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>status</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">status · Активен,<wbr> Забло<wbr>кирован</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%">Закрыть</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Сохра<wbr>нить изме<wbr>нения</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>action</code></td><td align="left" valign="top" width="67%">hidden · action</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_id</code></td><td align="left" valign="top" width="67%">hidden · user_id</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>email</code></td><td align="left" valign="top" width="67%">email · email</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>password</code></td><td align="left" valign="top" width="67%">password · Оста&shy;вьте пустым, чтобы не менять</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>role</code></td><td align="left" valign="top" width="67%">select-one · role · Поль&shy;зова&shy;тель, Адми&shy;нистра&shy;тор</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%">select-one · status · Активен, Забло&shy;кирован</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · Закрыть</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Сохра&shy;нить изме&shy;нения</td></tr>
 </tbody></table>
 
 **Таблица 1:** `ID`, `Email`, `Роль`, `Статус`, `Отчетов`, `Входов`, `Последний вход`, `Регистрация`, `Действия`.
@@ -570,18 +570,18 @@
 
 Роль: **Администратор** · адрес `/admin-logs.php`.
 
-<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде<wbr>нти<wbr>фикатор</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="33%">Все реги<wbr>страции</td><td align="left" valign="top" width="67%"><code>tab-<wbr>all</code></td></tr>
-<tr><td align="left" valign="top" width="33%">Сегодня</td><td align="left" valign="top" width="67%"><code>tab-<wbr>today</code></td></tr>
-<tr><td align="left" valign="top" width="33%">Неделя</td><td align="left" valign="top" width="67%"><code>tab-<wbr>week</code></td></tr>
-<tr><td align="left" valign="top" width="33%">Месяц</td><td align="left" valign="top" width="67%"><code>tab-<wbr>month</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде&shy;нти&shy;фикатор</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Все реги&shy;страции</td><td align="left" valign="top" width="67%"><code>tab-all</code></td></tr>
+<tr><td align="left" valign="top" width="33%">Сегодня</td><td align="left" valign="top" width="67%"><code>tab-today</code></td></tr>
+<tr><td align="left" valign="top" width="33%">Неделя</td><td align="left" valign="top" width="67%"><code>tab-week</code></td></tr>
+<tr><td align="left" valign="top" width="33%">Месяц</td><td align="left" valign="top" width="67%"><code>tab-month</code></td></tr>
 </tbody></table>
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Таблица 1:** `ID`, `Email`, `Роль`, `Статус`, `Дата регистрации`.
@@ -602,29 +602,29 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-smtp-settings.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>smtp_<wbr>host</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">SMTP Сервер</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>smtp_<wbr>port</code></td><td align="left" valign="top" width="25%">number</td><td align="left" valign="top" width="50%">SMTP Порт</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>smtp_<wbr>secure</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">Тип шифро<wbr>вания · TLS,<wbr> SSL</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>smtp_<wbr>usern<wbr>ame</code></td><td align="left" valign="top" width="25%">email</td><td align="left" valign="top" width="50%">SMTP Логин <wbr>(<wbr>Email)</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>smtp_<wbr>passw<wbr>ord</code></td><td align="left" valign="top" width="25%">passw<wbr>ord</td><td align="left" valign="top" width="50%">SMTP Пароль</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>admin_<wbr>email</code></td><td align="left" valign="top" width="25%">email</td><td align="left" valign="top" width="50%">Email адми<wbr>нистра<wbr>тора</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>from_<wbr>name</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Имя отпра<wbr>вителя</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>smtp</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>smtp</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>smtp_host</code></td><td align="left" valign="top" width="67%">text · SMTP Сервер</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>smtp_port</code></td><td align="left" valign="top" width="67%">number · SMTP Порт</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>smtp_secure</code></td><td align="left" valign="top" width="67%">select-one · Тип шифро&shy;вания · TLS, SSL</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>smtp_username</code></td><td align="left" valign="top" width="67%">email · SMTP Логин (Email)</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>smtp_password</code></td><td align="left" valign="top" width="67%">password · SMTP Пароль</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>admin_email</code></td><td align="left" valign="top" width="67%">email · Email адми&shy;нистра&shy;тора</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>from_name</code></td><td align="left" valign="top" width="67%">text · Имя отпра&shy;вителя</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_smtp</code></td><td align="left" valign="top" width="67%">submit · save_smtp</td></tr>
 </tbody></table>
 
 **Форма 3: `POST /admin-smtp-settings.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>test_<wbr>email</code></td><td align="left" valign="top" width="25%">email</td><td align="left" valign="top" width="50%">Email полу<wbr>чателя</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>test_<wbr>smtp</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">test_<wbr>smtp</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>test_email</code></td><td align="left" valign="top" width="67%">email · Email полу&shy;чателя</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>test_smtp</code></td><td align="left" valign="top" width="67%">submit · test_smtp</td></tr>
 </tbody></table>
 
 </details>
@@ -636,24 +636,24 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-payment.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>merch<wbr>ant_<wbr>login</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">merch<wbr>ant_<wbr>login</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>passw<wbr>ord1</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">passw<wbr>ord1</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>passw<wbr>ord2</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">passw<wbr>ord2</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>result_<wbr>url</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">/payme<wbr>nt-<wbr>result.<wbr>php</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>succe<wbr>ss_<wbr>url</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">/payme<wbr>nt-<wbr>succe<wbr>ss.<wbr>php</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>fail_<wbr>url</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">/payme<wbr>nt-<wbr>fail.<wbr>php</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>report_<wbr>price</code></td><td align="left" valign="top" width="25%">number</td><td align="left" valign="top" width="50%">report_<wbr>price</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>test_<wbr>mode</code></td><td align="left" valign="top" width="25%">check<wbr>box</td><td align="left" valign="top" width="50%">test_<wbr>mode</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>active</code></td><td align="left" valign="top" width="25%">check<wbr>box</td><td align="left" valign="top" width="50%">is_<wbr>active</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>setti<wbr>ngs</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>setti<wbr>ngs</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>merchant_login</code></td><td align="left" valign="top" width="67%">text · merchant_login</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>password1</code></td><td align="left" valign="top" width="67%">text · password1</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>password2</code></td><td align="left" valign="top" width="67%">text · password2</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>result_url</code></td><td align="left" valign="top" width="67%">text · /payment-result.php</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>success_url</code></td><td align="left" valign="top" width="67%">text · /payment-success.php</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>fail_url</code></td><td align="left" valign="top" width="67%">text · /payment-fail.php</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>report_price</code></td><td align="left" valign="top" width="67%">number · report_price</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>test_mode</code></td><td align="left" valign="top" width="67%">checkbox · test_mode</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_active</code></td><td align="left" valign="top" width="67%">checkbox · is_active</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_settings</code></td><td align="left" valign="top" width="67%">submit · save_settings</td></tr>
 </tbody></table>
 
 **Таблица 1:** `ID заказа`, `Сумма`, `Email`, `Статус`, `Дата создания`, `Дата оплаты`.
@@ -666,29 +666,29 @@
 
 Роль: **Администратор** · адрес `/admin-prompts.php`.
 
-<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде<wbr>нти<wbr>фикатор</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="33%">Все наборы промтов</td><td align="left" valign="top" width="67%"><code>tab-<wbr>list</code></td></tr>
-<tr><td align="left" valign="top" width="33%">Создать набор</td><td align="left" valign="top" width="67%"><code>tab-<wbr>create</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде&shy;нти&shy;фикатор</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Все наборы промтов</td><td align="left" valign="top" width="67%"><code>tab-list</code></td></tr>
+<tr><td align="left" valign="top" width="33%">Создать набор</td><td align="left" valign="top" width="67%"><code>tab-create</code></td></tr>
 </tbody></table>
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-prompts.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>name</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Напри<wbr>мер: Анализ компа<wbr>нии по ИНН</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prompt_<wbr>1</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Введите первый промт для анализа...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prompt_<wbr>2</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Введите второй промт <wbr>(<wbr>нео<wbr>бяза<wbr>тельно)...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prompt_<wbr>3</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Введите третий промт <wbr>(<wbr>нео<wbr>бяза<wbr>тельно)...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prompt_<wbr>4</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Введите четве<wbr>ртый промт <wbr>(<wbr>нео<wbr>бяза<wbr>тельно)...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prompt_<wbr>5</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Введите пятый промт <wbr>(<wbr>нео<wbr>бяза<wbr>тельно)...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>active</code></td><td align="left" valign="top" width="25%">check<wbr>box</td><td align="left" valign="top" width="50%">Акти<wbr>вный набор</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>prompts</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>prompts</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>name</code></td><td align="left" valign="top" width="67%">text · Напри&shy;мер: Анализ компа&shy;нии по ИНН</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_1</code></td><td align="left" valign="top" width="67%">textarea · Введите первый промт для анализа...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_2</code></td><td align="left" valign="top" width="67%">textarea · Введите второй промт (нео&shy;бяза&shy;тельно)...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_3</code></td><td align="left" valign="top" width="67%">textarea · Введите третий промт (нео&shy;бяза&shy;тельно)...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_4</code></td><td align="left" valign="top" width="67%">textarea · Введите четве&shy;ртый промт (нео&shy;бяза&shy;тельно)...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_5</code></td><td align="left" valign="top" width="67%">textarea · Введите пятый промт (нео&shy;бяза&shy;тельно)...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_active</code></td><td align="left" valign="top" width="67%">checkbox · Акти&shy;вный набор</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_prompts</code></td><td align="left" valign="top" width="67%">submit · save_prompts</td></tr>
 </tbody></table>
 
 **Таблица 1:** `ID`, `Название`, `Количество промтов`, `Статус`, `Дата создания`, `Действия`.
@@ -701,30 +701,30 @@
 
 Роль: **Администратор** · адрес `/admin-prompts.php?edit=1`.
 
-<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде<wbr>нти<wbr>фикатор</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="33%">Все наборы промтов</td><td align="left" valign="top" width="67%"><code>tab-<wbr>list</code></td></tr>
-<tr><td align="left" valign="top" width="33%">Реда<wbr>кти<wbr>ровать</td><td align="left" valign="top" width="67%"><code>tab-<wbr>create</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде&shy;нти&shy;фикатор</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Все наборы промтов</td><td align="left" valign="top" width="67%"><code>tab-list</code></td></tr>
+<tr><td align="left" valign="top" width="33%">Реда&shy;кти&shy;ровать</td><td align="left" valign="top" width="67%"><code>tab-create</code></td></tr>
 </tbody></table>
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-prompts.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>prompt_<wbr>id</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">prompt_<wbr>id</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>name</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Напри<wbr>мер: Анализ компа<wbr>нии по ИНН</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prompt_<wbr>1</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Введите первый промт для анализа...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prompt_<wbr>2</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Введите второй промт <wbr>(<wbr>нео<wbr>бяза<wbr>тельно)...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prompt_<wbr>3</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Введите третий промт <wbr>(<wbr>нео<wbr>бяза<wbr>тельно)...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prompt_<wbr>4</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Введите четве<wbr>ртый промт <wbr>(<wbr>нео<wbr>бяза<wbr>тельно)...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prompt_<wbr>5</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Введите пятый промт <wbr>(<wbr>нео<wbr>бяза<wbr>тельно)...</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>active</code></td><td align="left" valign="top" width="25%">check<wbr>box</td><td align="left" valign="top" width="50%">Акти<wbr>вный набор</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>prompts</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>prompts</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>prompt_id</code></td><td align="left" valign="top" width="67%">hidden · prompt_id</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>name</code></td><td align="left" valign="top" width="67%">text · Напри&shy;мер: Анализ компа&shy;нии по ИНН</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_1</code></td><td align="left" valign="top" width="67%">textarea · Введите первый промт для анализа...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_2</code></td><td align="left" valign="top" width="67%">textarea · Введите второй промт (нео&shy;бяза&shy;тельно)...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_3</code></td><td align="left" valign="top" width="67%">textarea · Введите третий промт (нео&shy;бяза&shy;тельно)...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_4</code></td><td align="left" valign="top" width="67%">textarea · Введите четве&shy;ртый промт (нео&shy;бяза&shy;тельно)...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_5</code></td><td align="left" valign="top" width="67%">textarea · Введите пятый промт (нео&shy;бяза&shy;тельно)...</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_active</code></td><td align="left" valign="top" width="67%">checkbox · Акти&shy;вный набор</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_prompts</code></td><td align="left" valign="top" width="67%">submit · save_prompts</td></tr>
 </tbody></table>
 
 **Таблица 1:** `ID`, `Название`, `Количество промтов`, `Статус`, `Дата создания`, `Действия`.
@@ -737,29 +737,29 @@
 
 Роль: **Администратор** · адрес `/admin-pages.php`.
 
-<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде<wbr>нти<wbr>фикатор</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="33%">Все стра<wbr>ницы</td><td align="left" valign="top" width="67%"><code>tab-<wbr>list</code></td></tr>
-<tr><td align="left" valign="top" width="33%">Создать стра<wbr>ницу</td><td align="left" valign="top" width="67%"><code>tab-<wbr>create</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде&shy;нти&shy;фикатор</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Все стра&shy;ницы</td><td align="left" valign="top" width="67%"><code>tab-list</code></td></tr>
+<tr><td align="left" valign="top" width="33%">Создать стра&shy;ницу</td><td align="left" valign="top" width="67%"><code>tab-create</code></td></tr>
 </tbody></table>
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-pages.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>title</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Введите заго<wbr>ловок</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>slug</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">url-<wbr>stran<wbr>itsy</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>content</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">content</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>status</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">status · Черно<wbr>вик,<wbr> Опу<wbr>бли<wbr>ковано</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>title</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">SEO заго<wbr>ловок</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">SEO опи<wbr>сание</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>keywo<wbr>rds</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">ключ 1,<wbr> ключ 2</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>page</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>page</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>title</code></td><td align="left" valign="top" width="67%">text · Введите заго&shy;ловок</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>slug</code></td><td align="left" valign="top" width="67%">text · url-stranitsy</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>content</code></td><td align="left" valign="top" width="67%">textarea · content</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%">select-one · status · Черно&shy;вик, Опу&shy;бли&shy;ковано</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_title</code></td><td align="left" valign="top" width="67%">text · SEO заго&shy;ловок</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_description</code></td><td align="left" valign="top" width="67%">textarea · SEO опи&shy;сание</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_keywords</code></td><td align="left" valign="top" width="67%">text · ключ 1, ключ 2</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_page</code></td><td align="left" valign="top" width="67%">submit · save_page</td></tr>
 </tbody></table>
 
 **Таблица 1:** `ID`, `Заголовок`, `Адрес страницы`, `Статус`, `Дата создания`, `Действия`.
@@ -772,30 +772,30 @@
 
 Роль: **Администратор** · адрес `/admin-pages.php?edit=4`.
 
-<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде<wbr>нти<wbr>фикатор</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="33%">Все стра<wbr>ницы</td><td align="left" valign="top" width="67%"><code>tab-<wbr>list</code></td></tr>
-<tr><td align="left" valign="top" width="33%">Реда<wbr>кти<wbr>ровать</td><td align="left" valign="top" width="67%"><code>tab-<wbr>create</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде&shy;нти&shy;фикатор</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Все стра&shy;ницы</td><td align="left" valign="top" width="67%"><code>tab-list</code></td></tr>
+<tr><td align="left" valign="top" width="33%">Реда&shy;кти&shy;ровать</td><td align="left" valign="top" width="67%"><code>tab-create</code></td></tr>
 </tbody></table>
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-pages.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>page_<wbr>id</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">page_<wbr>id</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>title</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Введите заго<wbr>ловок</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>slug</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">url-<wbr>stran<wbr>itsy</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>content</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">content</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>status</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">status · Черно<wbr>вик,<wbr> Опу<wbr>бли<wbr>ковано</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>title</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">SEO заго<wbr>ловок</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">SEO опи<wbr>сание</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>keywo<wbr>rds</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">ключ 1,<wbr> ключ 2</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>page</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>page</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>page_id</code></td><td align="left" valign="top" width="67%">hidden · page_id</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>title</code></td><td align="left" valign="top" width="67%">text · Введите заго&shy;ловок</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>slug</code></td><td align="left" valign="top" width="67%">text · url-stranitsy</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>content</code></td><td align="left" valign="top" width="67%">textarea · content</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%">select-one · status · Черно&shy;вик, Опу&shy;бли&shy;ковано</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_title</code></td><td align="left" valign="top" width="67%">text · SEO заго&shy;ловок</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_description</code></td><td align="left" valign="top" width="67%">textarea · SEO опи&shy;сание</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_keywords</code></td><td align="left" valign="top" width="67%">text · ключ 1, ключ 2</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_page</code></td><td align="left" valign="top" width="67%">submit · save_page</td></tr>
 </tbody></table>
 
 **Таблица 1:** `ID`, `Заголовок`, `Адрес страницы`, `Статус`, `Дата создания`, `Действия`.
@@ -808,30 +808,30 @@
 
 Роль: **Администратор** · адрес `/admin-pages.php?edit=7`.
 
-<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде<wbr>нти<wbr>фикатор</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="33%">Все стра<wbr>ницы</td><td align="left" valign="top" width="67%"><code>tab-<wbr>list</code></td></tr>
-<tr><td align="left" valign="top" width="33%">Реда<wbr>кти<wbr>ровать</td><td align="left" valign="top" width="67%"><code>tab-<wbr>create</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде&shy;нти&shy;фикатор</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Все стра&shy;ницы</td><td align="left" valign="top" width="67%"><code>tab-list</code></td></tr>
+<tr><td align="left" valign="top" width="33%">Реда&shy;кти&shy;ровать</td><td align="left" valign="top" width="67%"><code>tab-create</code></td></tr>
 </tbody></table>
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-pages.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>page_<wbr>id</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">page_<wbr>id</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>title</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Введите заго<wbr>ловок</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>slug</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">url-<wbr>stran<wbr>itsy</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>content</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">content</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>status</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">status · Черно<wbr>вик,<wbr> Опу<wbr>бли<wbr>ковано</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>title</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">SEO заго<wbr>ловок</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">SEO опи<wbr>сание</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>keywo<wbr>rds</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">ключ 1,<wbr> ключ 2</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>page</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>page</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>page_id</code></td><td align="left" valign="top" width="67%">hidden · page_id</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>title</code></td><td align="left" valign="top" width="67%">text · Введите заго&shy;ловок</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>slug</code></td><td align="left" valign="top" width="67%">text · url-stranitsy</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>content</code></td><td align="left" valign="top" width="67%">textarea · content</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%">select-one · status · Черно&shy;вик, Опу&shy;бли&shy;ковано</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_title</code></td><td align="left" valign="top" width="67%">text · SEO заго&shy;ловок</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_description</code></td><td align="left" valign="top" width="67%">textarea · SEO опи&shy;сание</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_keywords</code></td><td align="left" valign="top" width="67%">text · ключ 1, ключ 2</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_page</code></td><td align="left" valign="top" width="67%">submit · save_page</td></tr>
 </tbody></table>
 
 **Таблица 1:** `ID`, `Заголовок`, `Адрес страницы`, `Статус`, `Дата создания`, `Действия`.
@@ -846,40 +846,25 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-ads.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>active_<wbr>1</code></td><td align="left" valign="top" width="25%">check<wbr>box</td><td align="left" valign="top" width="50%"></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>ad_<wbr>code_<wbr>1</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Вста<wbr>вьте сюда код рекла<wbr>много блока <wbr>(<wbr>HTML,<wbr> Java<wbr>Script,<wbr> iframe и т.д.)
-
-Напри<wbr>мер:
-&lt;img src=<wbr>&#x27;https:<wbr>/<wbr>/<wbr>gifte<wbr>rzz.<wbr>com/<wbr>wp-<wbr>conte<wbr>nt/<wbr>uploa<wbr>ds/<wbr>2021/<wbr>01/<wbr>Cloth<wbr>ing-<wbr>Woman-<wbr>Cate-<wbr>Banner.<wbr>jpg&#x27; style=<wbr>&#x27;width: 100%; max-<wbr>width: 1270px; height: auto;&#x27;&gt;</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>active_<wbr>2</code></td><td align="left" valign="top" width="25%">check<wbr>box</td><td align="left" valign="top" width="50%"></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>ad_<wbr>code_<wbr>2</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Вста<wbr>вьте сюда код рекла<wbr>много блока <wbr>(<wbr>HTML,<wbr> Java<wbr>Script,<wbr> iframe и т.д.)
-
-Напри<wbr>мер:
-&lt;img src=<wbr>&#x27;https:<wbr>/<wbr>/<wbr>gifte<wbr>rzz.<wbr>com/<wbr>wp-<wbr>conte<wbr>nt/<wbr>uploa<wbr>ds/<wbr>2021/<wbr>01/<wbr>Cloth<wbr>ing-<wbr>Woman-<wbr>Cate-<wbr>Banner.<wbr>jpg&#x27; style=<wbr>&#x27;width: 100%; max-<wbr>width: 1270px; height: auto;&#x27;&gt;</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>active_<wbr>3</code></td><td align="left" valign="top" width="25%">check<wbr>box</td><td align="left" valign="top" width="50%"></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>ad_<wbr>code_<wbr>3</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Вста<wbr>вьте сюда код рекла<wbr>много блока <wbr>(<wbr>HTML,<wbr> Java<wbr>Script,<wbr> iframe и т.д.)
-
-Напри<wbr>мер:
-&lt;img src=<wbr>&#x27;https:<wbr>/<wbr>/<wbr>gifte<wbr>rzz.<wbr>com/<wbr>wp-<wbr>conte<wbr>nt/<wbr>uploa<wbr>ds/<wbr>2021/<wbr>01/<wbr>Cloth<wbr>ing-<wbr>Woman-<wbr>Cate-<wbr>Banner.<wbr>jpg&#x27; style=<wbr>&#x27;width: 100%; max-<wbr>width: 1270px; height: auto;&#x27;&gt;</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>active_<wbr>4</code></td><td align="left" valign="top" width="25%">check<wbr>box</td><td align="left" valign="top" width="50%"></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>ad_<wbr>code_<wbr>4</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Вста<wbr>вьте сюда код рекла<wbr>много блока <wbr>(<wbr>HTML,<wbr> Java<wbr>Script,<wbr> iframe и т.д.)
-
-Напри<wbr>мер:
-&lt;img src=<wbr>&#x27;https:<wbr>/<wbr>/<wbr>gifte<wbr>rzz.<wbr>com/<wbr>wp-<wbr>conte<wbr>nt/<wbr>uploa<wbr>ds/<wbr>2021/<wbr>01/<wbr>Cloth<wbr>ing-<wbr>Woman-<wbr>Cate-<wbr>Banner.<wbr>jpg&#x27; style=<wbr>&#x27;width: 100%; max-<wbr>width: 1270px; height: auto;&#x27;&gt;</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>active_<wbr>5</code></td><td align="left" valign="top" width="25%">check<wbr>box</td><td align="left" valign="top" width="50%"></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>ad_<wbr>code_<wbr>5</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Вста<wbr>вьте сюда код рекла<wbr>много блока <wbr>(<wbr>HTML,<wbr> Java<wbr>Script,<wbr> iframe и т.д.)
-
-Напри<wbr>мер:
-&lt;img src=<wbr>&#x27;https:<wbr>/<wbr>/<wbr>gifte<wbr>rzz.<wbr>com/<wbr>wp-<wbr>conte<wbr>nt/<wbr>uploa<wbr>ds/<wbr>2021/<wbr>01/<wbr>Cloth<wbr>ing-<wbr>Woman-<wbr>Cate-<wbr>Banner.<wbr>jpg&#x27; style=<wbr>&#x27;width: 100%; max-<wbr>width: 1270px; height: auto;&#x27;&gt;</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>ads</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>ads</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>is_active_1</code></td><td align="left" valign="top" width="67%">checkbox · </td></tr>
+<tr><td align="left" valign="top" width="33%"><code>ad_code_1</code></td><td align="left" valign="top" width="67%">textarea · HTML, JavaScript или iframe рекла&shy;много блока. <a href="UI_CATALOG.json">Полный пример</a></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_active_2</code></td><td align="left" valign="top" width="67%">checkbox · </td></tr>
+<tr><td align="left" valign="top" width="33%"><code>ad_code_2</code></td><td align="left" valign="top" width="67%">textarea · HTML, JavaScript или iframe рекла&shy;много блока. <a href="UI_CATALOG.json">Полный пример</a></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_active_3</code></td><td align="left" valign="top" width="67%">checkbox · </td></tr>
+<tr><td align="left" valign="top" width="33%"><code>ad_code_3</code></td><td align="left" valign="top" width="67%">textarea · HTML, JavaScript или iframe рекла&shy;много блока. <a href="UI_CATALOG.json">Полный пример</a></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_active_4</code></td><td align="left" valign="top" width="67%">checkbox · </td></tr>
+<tr><td align="left" valign="top" width="33%"><code>ad_code_4</code></td><td align="left" valign="top" width="67%">textarea · HTML, JavaScript или iframe рекла&shy;много блока. <a href="UI_CATALOG.json">Полный пример</a></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_active_5</code></td><td align="left" valign="top" width="67%">checkbox · </td></tr>
+<tr><td align="left" valign="top" width="33%"><code>ad_code_5</code></td><td align="left" valign="top" width="67%">textarea · HTML, JavaScript или iframe рекла&shy;много блока. <a href="UI_CATALOG.json">Полный пример</a></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_ads</code></td><td align="left" valign="top" width="67%">submit · save_ads</td></tr>
 </tbody></table>
 
 </details>
@@ -891,27 +876,27 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-antivirus.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>create_<wbr>snaps<wbr>hot</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">create_<wbr>snaps<wbr>hot</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>create_snapshot</code></td><td align="left" valign="top" width="67%">submit · create_snapshot</td></tr>
 </tbody></table>
 
 **Форма 3: `POST /admin-antivirus.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>check_<wbr>changes</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">check_<wbr>changes</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>check_changes</code></td><td align="left" valign="top" width="67%">submit · check_changes</td></tr>
 </tbody></table>
 
 **Форма 4: `POST /admin-antivirus.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>clear_<wbr>snaps<wbr>hots</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">clear_<wbr>snaps<wbr>hots</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>clear_snapshots</code></td><td align="left" valign="top" width="67%">submit · clear_snapshots</td></tr>
 </tbody></table>
 
 **Таблица 1:** `Дата создания`, `Файлов`, `Общий размер`.
@@ -926,34 +911,34 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `GET /admin-security.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>date_<wbr>from</code></td><td align="left" valign="top" width="25%">date</td><td align="left" valign="top" width="50%">date_<wbr>from</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>date_<wbr>to</code></td><td align="left" valign="top" width="25%">date</td><td align="left" valign="top" width="50%">date_<wbr>to</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>ip</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">192.<wbr>168.<wbr>1.<wbr>1</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>user</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Email или ID</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>type</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">type · Все типы,<wbr> Поиск,<wbr> Созда<wbr>ние отчета,<wbr> Про<wbr>смотр отчета,<wbr> Ини<wbr>циация оплаты,<wbr> Успе<wbr>шная оплата,<wbr> Авто<wbr>ризация,<wbr> Реги<wbr>страция</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Фильтр</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>date_from</code></td><td align="left" valign="top" width="67%">date · date_from</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>date_to</code></td><td align="left" valign="top" width="67%">date · date_to</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>ip</code></td><td align="left" valign="top" width="67%">text · 192.168.1.1</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user</code></td><td align="left" valign="top" width="67%">text · Email или ID</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>type</code></td><td align="left" valign="top" width="67%">select-one · type · Все типы, Поиск, Созда&shy;ние отчета, Про&shy;смотр отчета, Ини&shy;циация оплаты, Успе&shy;шная оплата, Авто&shy;ризация, Реги&shy;страция</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Фильтр</td></tr>
 </tbody></table>
 
 **Форма 3: `POST /admin-security.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%"></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>clear_<wbr>period</code></td><td align="left" valign="top" width="25%">radio</td><td align="left" valign="top" width="50%">Очи<wbr>стить всю историю</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>clear_<wbr>period</code></td><td align="left" valign="top" width="25%">radio</td><td align="left" valign="top" width="50%">Удалить записи старше</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>days</code></td><td align="left" valign="top" width="25%">number</td><td align="left" valign="top" width="50%">days</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>clear_<wbr>period</code></td><td align="left" valign="top" width="25%">radio</td><td align="left" valign="top" width="50%">Удалить за период</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>clear_<wbr>date_<wbr>from</code></td><td align="left" valign="top" width="25%">date</td><td align="left" valign="top" width="50%">С</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>clear_<wbr>date_<wbr>to</code></td><td align="left" valign="top" width="25%">date</td><td align="left" valign="top" width="50%">По</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%">Отмена</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>clear_<wbr>history</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">clear_<wbr>history</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · </td></tr>
+<tr><td align="left" valign="top" width="33%"><code>clear_period</code></td><td align="left" valign="top" width="67%">radio · Очи&shy;стить всю историю</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>clear_period</code></td><td align="left" valign="top" width="67%">radio · Удалить записи старше</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>days</code></td><td align="left" valign="top" width="67%">number · days</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>clear_period</code></td><td align="left" valign="top" width="67%">radio · Удалить за период</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>clear_date_from</code></td><td align="left" valign="top" width="67%">date · С</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>clear_date_to</code></td><td align="left" valign="top" width="67%">date · По</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · Отмена</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>clear_history</code></td><td align="left" valign="top" width="67%">submit · clear_history</td></tr>
 </tbody></table>
 
 </details>
@@ -963,40 +948,40 @@
 
 Роль: **Администратор** · адрес `/admin-seo-settings.php`.
 
-<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде<wbr>нти<wbr>фикатор</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="33%">Мета-теги</td><td align="left" valign="top" width="67%"><code>tab-<wbr>meta</code></td></tr>
-<tr><td align="left" valign="top" width="33%">robots.<wbr>txt</td><td align="left" valign="top" width="67%"><code>tab-<wbr>robots</code></td></tr>
-<tr><td align="left" valign="top" width="33%">.htacc<wbr>ess</td><td align="left" valign="top" width="67%"><code>tab-<wbr>htacc<wbr>ess</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Вкладка</th><th width="670" align="left">Иде&shy;нти&shy;фикатор</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Мета-теги</td><td align="left" valign="top" width="67%"><code>tab-meta</code></td></tr>
+<tr><td align="left" valign="top" width="33%">robots.txt</td><td align="left" valign="top" width="67%"><code>tab-robots</code></td></tr>
+<tr><td align="left" valign="top" width="33%">.htaccess</td><td align="left" valign="top" width="67%"><code>tab-htaccess</code></td></tr>
 </tbody></table>
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-seo-settings.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>title</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Заго<wbr>ловок стра<wbr>ницы для пои<wbr>сковых систем</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">Опи<wbr>сание стра<wbr>ницы для пои<wbr>сковых систем</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>keywo<wbr>rds</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">Клю<wbr>чевые слова через запятую</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>meta</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>meta</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>meta_title</code></td><td align="left" valign="top" width="67%">text · Заго&shy;ловок стра&shy;ницы для пои&shy;сковых систем</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_description</code></td><td align="left" valign="top" width="67%">textarea · Опи&shy;сание стра&shy;ницы для пои&shy;сковых систем</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_keywords</code></td><td align="left" valign="top" width="67%">text · Клю&shy;чевые слова через запятую</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_meta</code></td><td align="left" valign="top" width="67%">submit · save_meta</td></tr>
 </tbody></table>
 
 **Форма 3: `POST /admin-seo-settings.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>robots_<wbr>content</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">robots_<wbr>content</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>robots</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>robots</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>robots_content</code></td><td align="left" valign="top" width="67%">textarea · robots_content</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_robots</code></td><td align="left" valign="top" width="67%">submit · save_robots</td></tr>
 </tbody></table>
 
 **Форма 4: `POST /admin-seo-settings.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>htacc<wbr>ess_<wbr>content</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">htacc<wbr>ess_<wbr>content</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>htacc<wbr>ess</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>htacc<wbr>ess</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>htaccess_content</code></td><td align="left" valign="top" width="67%">textarea · htaccess_content</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_htaccess</code></td><td align="left" valign="top" width="67%">submit · save_htaccess</td></tr>
 </tbody></table>
 
 </details>
@@ -1008,32 +993,32 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `GET /admin-tickets.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>status</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">status · Все,<wbr> Откры<wbr>тые,<wbr> Отве<wbr>ченные,<wbr> Закры<wbr>тые</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prior<wbr>ity</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">prior<wbr>ity · Все,<wbr> Срочные,<wbr> Высокие,<wbr> Обычные,<wbr> Низкие</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>categ<wbr>ory</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">categ<wbr>ory · Все,<wbr> Общие вопросы,<wbr> Техни<wbr>ческие,<wbr> Оплата,<wbr> Ошибки</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>per_<wbr>page</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">per_<wbr>page · 25,<wbr> 50,<wbr> 100,<wbr> 200</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%">select-one · status · Все, Откры&shy;тые, Отве&shy;ченные, Закры&shy;тые</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>priority</code></td><td align="left" valign="top" width="67%">select-one · priority · Все, Срочные, Высокие, Обычные, Низкие</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>category</code></td><td align="left" valign="top" width="67%">select-one · category · Все, Общие вопросы, Техни&shy;ческие, Оплата, Ошибки</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>per_page</code></td><td align="left" valign="top" width="67%">select-one · per_page · 25, 50, 100, 200</td></tr>
 </tbody></table>
 
 **Форма 3: `POST /admin-tickets.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%"></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>delete_<wbr>type</code></td><td align="left" valign="top" width="25%">radio</td><td align="left" valign="top" width="50%">Удалить ВСЕ тикеты
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · </td></tr>
+<tr><td align="left" valign="top" width="33%"><code>delete_type</code></td><td align="left" valign="top" width="67%">radio · Удалить ВСЕ тикеты
                                 Будут удалены все тикеты и все ответы</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>delete_<wbr>type</code></td><td align="left" valign="top" width="25%">radio</td><td align="left" valign="top" width="50%">Удалить только закры<wbr>тые тикеты
-                                Будут удалены тикеты со ста<wbr>тусом &quot;Закрыт&quot;</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>delete_<wbr>type</code></td><td align="left" valign="top" width="25%">radio</td><td align="left" valign="top" width="50%">Удалить тикеты старше N дней</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>days</code></td><td align="left" valign="top" width="25%">number</td><td align="left" valign="top" width="50%">days</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%">Отмена</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>delete_<wbr>all_<wbr>tickets</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">delete_<wbr>all_<wbr>tickets</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>delete_type</code></td><td align="left" valign="top" width="67%">radio · Удалить только закры&shy;тые тикеты
+                                Будут удалены тикеты со ста&shy;тусом &quot;Закрыт&quot;</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>delete_type</code></td><td align="left" valign="top" width="67%">radio · Удалить тикеты старше N дней</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>days</code></td><td align="left" valign="top" width="67%">number · days</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · Отмена</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="UI_CATALOG.json" title="delete_all_tickets">Удалить все</a></td><td align="left" valign="top" width="67%">submit · Уда&shy;ление всех обра&shy;щений</td></tr>
 </tbody></table>
 
 </details>
@@ -1045,31 +1030,31 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-tickets.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>ticket_<wbr>id</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">ticket_<wbr>id</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>prior<wbr>ity</code></td><td align="left" valign="top" width="25%">select-<wbr>one</td><td align="left" valign="top" width="50%">prior<wbr>ity · Низкий,<wbr> Обычный,<wbr> Высокий,<wbr> Срочный</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>change_<wbr>prior<wbr>ity</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">change_<wbr>prior<wbr>ity</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>ticket_id</code></td><td align="left" valign="top" width="67%">hidden · ticket_id</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>priority</code></td><td align="left" valign="top" width="67%">select-one · priority · Низкий, Обычный, Высокий, Срочный</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>change_priority</code></td><td align="left" valign="top" width="67%">hidden · change_priority</td></tr>
 </tbody></table>
 
 **Форма 3: `POST /admin-tickets.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%"></td></tr>
-<tr><td align="left" valign="top" width="25%"><code>delete_<wbr>type</code></td><td align="left" valign="top" width="25%">radio</td><td align="left" valign="top" width="50%">Удалить ВСЕ тикеты
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · </td></tr>
+<tr><td align="left" valign="top" width="33%"><code>delete_type</code></td><td align="left" valign="top" width="67%">radio · Удалить ВСЕ тикеты
                                 Будут удалены все тикеты и все ответы</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>delete_<wbr>type</code></td><td align="left" valign="top" width="25%">radio</td><td align="left" valign="top" width="50%">Удалить только закры<wbr>тые тикеты
-                                Будут удалены тикеты со ста<wbr>тусом &quot;Закрыт&quot;</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>delete_<wbr>type</code></td><td align="left" valign="top" width="25%">radio</td><td align="left" valign="top" width="50%">Удалить тикеты старше N дней</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>days</code></td><td align="left" valign="top" width="25%">number</td><td align="left" valign="top" width="50%">days</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">button</td><td align="left" valign="top" width="50%">Отмена</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>delete_<wbr>all_<wbr>tickets</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">delete_<wbr>all_<wbr>tickets</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>delete_type</code></td><td align="left" valign="top" width="67%">radio · Удалить только закры&shy;тые тикеты
+                                Будут удалены тикеты со ста&shy;тусом &quot;Закрыт&quot;</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>delete_type</code></td><td align="left" valign="top" width="67%">radio · Удалить тикеты старше N дней</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>days</code></td><td align="left" valign="top" width="67%">number · days</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">button · Отмена</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="UI_CATALOG.json" title="delete_all_tickets">Удалить все</a></td><td align="left" valign="top" width="67%">submit · Уда&shy;ление всех обра&shy;щений</td></tr>
 </tbody></table>
 
 </details>
@@ -1081,9 +1066,9 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>
@@ -1095,23 +1080,23 @@
 
 **Форма 1: `POST /logout.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 **Форма 2: `POST /admin-maintenance.php`**
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>is_<wbr>enabled</code></td><td align="left" valign="top" width="25%">check<wbr>box</td><td align="left" valign="top" width="50%">Вклю<wbr>чить режим обслу<wbr>живания
-                                При вклю<wbr>чении сайт будет недо<wbr>ступен для посе<wbr>тителей</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>title</code></td><td align="left" valign="top" width="25%">text</td><td align="left" valign="top" width="50%">title</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>message</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">message</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>meta_<wbr>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="25%">texta<wbr>rea</td><td align="left" valign="top" width="50%">meta_<wbr>descr<wbr>iptio<wbr>n</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>estim<wbr>ated_<wbr>time</code></td><td align="left" valign="top" width="25%">datet<wbr>ime-<wbr>local</td><td align="left" valign="top" width="50%">estim<wbr>ated_<wbr>time</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>allow_<wbr>admin</code></td><td align="left" valign="top" width="25%">check<wbr>box</td><td align="left" valign="top" width="50%">Разре<wbr>шить доступ адми<wbr>нистра<wbr>торам
-                                Адми<wbr>нистра<wbr>торы смогут рабо<wbr>тать с сайтом в режиме обслу<wbr>живания</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>save_<wbr>setti<wbr>ngs</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">save_<wbr>setti<wbr>ngs</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>is_enabled</code></td><td align="left" valign="top" width="67%">checkbox · Вклю&shy;чить режим обслу&shy;живания
+                                При вклю&shy;чении сайт будет недо&shy;ступен для посе&shy;тителей</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>title</code></td><td align="left" valign="top" width="67%">text · title</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>message</code></td><td align="left" valign="top" width="67%">textarea · message</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_description</code></td><td align="left" valign="top" width="67%">textarea · meta_description</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>estimated_time</code></td><td align="left" valign="top" width="67%">datetime-local · estimated_time</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>allow_admin</code></td><td align="left" valign="top" width="67%">checkbox · Разре&shy;шить доступ адми&shy;нистра&shy;торам
+                                Адми&shy;нистра&shy;торы смогут рабо&shy;тать с сайтом в режиме обслу&shy;живания</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>save_settings</code></td><td align="left" valign="top" width="67%">submit · save_settings</td></tr>
 </tbody></table>
 
 </details>
@@ -1123,9 +1108,9 @@
 
 **Форма 1: `POST /logout.php`** · 2 повторения в строках
 
-<table width="100%"><thead><tr><th width="250" align="left">Поле или дей<wbr>ствие</th><th width="250" align="left">Тип</th><th width="500" align="left">Подпись / вари<wbr>анты</th></tr></thead><tbody>
-<tr><td align="left" valign="top" width="25%"><code>csrf</code></td><td align="left" valign="top" width="25%">hidden</td><td align="left" valign="top" width="50%">csrf</td></tr>
-<tr><td align="left" valign="top" width="25%"><code>button</code></td><td align="left" valign="top" width="25%">submit</td><td align="left" valign="top" width="50%">Выйти</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Поле или дей&shy;ствие</th><th width="670" align="left">Тип и вари&shy;анты</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>csrf</code></td><td align="left" valign="top" width="67%">hidden · csrf</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>button</code></td><td align="left" valign="top" width="67%">submit · Выйти</td></tr>
 </tbody></table>
 
 </details>

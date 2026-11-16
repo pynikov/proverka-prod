@@ -51,14 +51,14 @@
 
 ## Дополнительные адреса
 
-<table width="100%"><thead><tr><th width="330" align="left">Адрес</th><th width="670" align="left">Пове<wbr>дение</th></tr></thead><tbody>
+<table width="100%"><thead><tr><th width="330" align="left">Адрес</th><th width="670" align="left">Пове&shy;дение</th></tr></thead><tbody>
 <tr><td align="left" valign="top" width="33%"><code>/</code></td><td align="left" valign="top" width="67%">Главная</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>/logout</code></td><td align="left" valign="top" width="67%">Совме<wbr>стимый адрес logout.<wbr>php с сохра<wbr>нением метода <code>POST</code></td></tr>
-<tr><td align="left" valign="top" width="33%"><code>/admin/</code></td><td align="left" valign="top" width="67%">Пере<wbr>напра<wbr>вление в адми<wbr>нистра<wbr>тивную панель после про<wbr>верки входа</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>/api/<wbr>check-<wbr>progr<wbr>ess.<wbr>php?<wbr>id=<wbr>…</code></td><td align="left" valign="top" width="67%">JSON состо<wbr>яния досту<wbr>пного отчёта</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>/api/<wbr>proce<wbr>ss-<wbr>promp<wbr>ts.<wbr>php</code></td><td align="left" valign="top" width="67%">JSON 403</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>/page.<wbr>php?<wbr>slug=<wbr>…</code></td><td align="left" valign="top" width="67%">Только опу<wbr>бли<wbr>кова<wbr>нные стра<wbr>ницы</td></tr>
-<tr><td align="left" valign="top" width="33%"><code>/user-<wbr>dashb<wbr>oard.<wbr>php?<wbr>tab=<wbr>…</code></td><td align="left" valign="top" width="67%">reports / payme<wbr>nts / profile / logs</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>/logout</code></td><td align="left" valign="top" width="67%">Совме&shy;стимый адрес logout.php с сохра&shy;нением метода <code>POST</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>/admin/</code></td><td align="left" valign="top" width="67%">Пере&shy;напра&shy;вление в адми&shy;нистра&shy;тивную панель после про&shy;верки входа</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>/api/check-progress.php?id=…</code></td><td align="left" valign="top" width="67%">JSON состо&shy;яния досту&shy;пного отчёта</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../web/api/process-prompts.php" title="/api/process-prompts.php">proce…ts</a></td><td align="left" valign="top" width="67%">JSON 403</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>/page.php?slug=…</code></td><td align="left" valign="top" width="67%">Только опу&shy;бли&shy;кова&shy;нные стра&shy;ницы</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>/user-dashboard.php?tab=…</code></td><td align="left" valign="top" width="67%">reports / payments / profile / logs</td></tr>
 </tbody></table>
 
 ## Вложенные вкладки и формы
