@@ -3,7 +3,7 @@
 Выпуск 1.0.0: 34 каталога без корня. Прямые количества относятся к текущему каталогу, рекурсивные — ко всему поддереву.
 
 <table width="100%"><thead><tr><th align="left">Каталог</th><th align="left">Файлов напрямую</th><th align="left">Папок напрямую</th><th align="left">Файлов рекурсивно</th><th align="left">Папок рекурсивно</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>.</code></td><td align="right" valign="top">10</td><td align="right" valign="top">7</td><td align="right" valign="top">395</td><td align="right" valign="top">34</td></tr>
+<tr><td align="left" valign="top"><code>.</code></td><td align="right" valign="top">10</td><td align="right" valign="top">7</td><td align="right" valign="top">396</td><td align="right" valign="top">34</td></tr>
 <tr><td align="left" valign="top"><code>.github</code></td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">2</td><td align="right" valign="top">1</td></tr>
 <tr><td align="left" valign="top"><code>.github/workflows</code></td><td align="right" valign="top">2</td><td align="right" valign="top">0</td><td align="right" valign="top">2</td><td align="right" valign="top">0</td></tr>
 <tr><td align="left" valign="top"><code>database</code></td><td align="right" valign="top">3</td><td align="right" valign="top">0</td><td align="right" valign="top">3</td><td align="right" valign="top">0</td></tr>
@@ -21,7 +21,7 @@
 <tr><td align="left" valign="top"><code>screenshots/1.0.0/client-other</code></td><td align="right" valign="top">3</td><td align="right" valign="top">0</td><td align="right" valign="top">3</td><td align="right" valign="top">0</td></tr>
 <tr><td align="left" valign="top"><code>screenshots/1.0.0/guest</code></td><td align="right" valign="top">18</td><td align="right" valign="top">0</td><td align="right" valign="top">18</td><td align="right" valign="top">0</td></tr>
 <tr><td align="left" valign="top"><code>screenshots/local-runtime-20261116</code></td><td align="right" valign="top">100</td><td align="right" valign="top">0</td><td align="right" valign="top">100</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><code>tools</code></td><td align="right" valign="top">9</td><td align="right" valign="top">0</td><td align="right" valign="top">9</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>tools</code></td><td align="right" valign="top">10</td><td align="right" valign="top">0</td><td align="right" valign="top">10</td><td align="right" valign="top">0</td></tr>
 <tr><td align="left" valign="top"><code>web</code></td><td align="right" valign="top">46</td><td align="right" valign="top">6</td><td align="right" valign="top">107</td><td align="right" valign="top">15</td></tr>
 <tr><td align="left" valign="top"><code>web/admin</code></td><td align="right" valign="top">1</td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">0</td></tr>
 <tr><td align="left" valign="top"><code>web/api</code></td><td align="right" valign="top">2</td><td align="right" valign="top">0</td><td align="right" valign="top">2</td><td align="right" valign="top">0</td></tr>

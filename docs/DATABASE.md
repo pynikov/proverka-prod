@@ -8,13 +8,13 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Информационные и рекламные блоки страниц.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>block_number</code></td><td align="left" valign="top"><code>int NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>ad_code</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>is_active</code></td><td align="left" valign="top"><code>tinyint(1) DEFAULT &#x27;1&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>block_<wbr>number</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>ad_<wbr>code</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_<wbr>active</code></td><td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) DEFAULT &#x27;1&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 </details>
@@ -24,13 +24,13 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Заметки и задачи администратора.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>admin_id</code></td><td align="left" valign="top"><code>int NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>note_text</code></td><td align="left" valign="top"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>is_completed</code></td><td align="left" valign="top"><code>tinyint(1) DEFAULT &#x27;0&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>admin_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>note_<wbr>text</code></td><td align="left" valign="top" width="67%"><code>text CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_<wbr>compl<wbr>eted</code></td><td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) DEFAULT &#x27;0&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 </details>
@@ -40,13 +40,13 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 История входов и выходов пользователей.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>login_time</code></td><td align="left" valign="top"><code>datetime NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>ip_address</code></td><td align="left" valign="top"><code>varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>user_agent</code></td><td align="left" valign="top"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td></tr>
-<tr><td align="left" valign="top"><code>action</code></td><td align="left" valign="top"><code>varchar(20) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT &#x27;login&#x27;</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>login_<wbr>time</code></td><td align="left" valign="top" width="67%"><code>datet<wbr>ime NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>ip_<wbr>address</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>45) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_<wbr>agent</code></td><td align="left" valign="top" width="67%"><code>text CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>action</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>20) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci DEFAULT &#x27;login&#x27;</code></td></tr>
 </tbody></table>
 
 Физические связи:
@@ -62,13 +62,13 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Метаданные сохранённых снимков кода.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>file_path</code></td><td align="left" valign="top"><code>varchar(500) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>file_hash</code></td><td align="left" valign="top"><code>varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>file_size</code></td><td align="left" valign="top"><code>bigint NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>snapshot_date</code></td><td align="left" valign="top"><code>datetime NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>is_deleted</code></td><td align="left" valign="top"><code>tinyint(1) DEFAULT &#x27;0&#x27;</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>file_<wbr>path</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>500) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>gener<wbr>al_<wbr>ci NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>file_<wbr>hash</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>64) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>gener<wbr>al_<wbr>ci NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>file_<wbr>size</code></td><td align="left" valign="top" width="67%"><code>bigint NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>snaps<wbr>hot_<wbr>date</code></td><td align="left" valign="top" width="67%"><code>datet<wbr>ime NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_<wbr>deleted</code></td><td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) DEFAULT &#x27;0&#x27;</code></td></tr>
 </tbody></table>
 
 </details>
@@ -78,16 +78,16 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Параметры страницы обслуживания.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>is_enabled</code></td><td align="left" valign="top"><code>tinyint(1) DEFAULT &#x27;0&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>title</code></td><td align="left" valign="top"><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT &#x27;Технические работы&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>message</code></td><td align="left" valign="top"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci</code></td></tr>
-<tr><td align="left" valign="top"><code>estimated_time</code></td><td align="left" valign="top"><code>datetime DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>allow_admin</code></td><td align="left" valign="top"><code>tinyint(1) DEFAULT &#x27;1&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>meta_description</code></td><td align="left" valign="top"><code>varchar(500) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_<wbr>enabled</code></td><td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) DEFAULT &#x27;0&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>title</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>gener<wbr>al_<wbr>ci DEFAULT &#x27;Техни<wbr>ческие работы&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>message</code></td><td align="left" valign="top" width="67%"><code>text CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>gener<wbr>al_<wbr>ci</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>estim<wbr>ated_<wbr>time</code></td><td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>allow_<wbr>admin</code></td><td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) DEFAULT &#x27;1&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_<wbr>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>500) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>gener<wbr>al_<wbr>ci DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 </details>
@@ -97,14 +97,14 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Заголовок и метаданные главной страницы.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>page_name</code></td><td align="left" valign="top"><code>varchar(100) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>meta_title</code></td><td align="left" valign="top"><code>varchar(255) DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>meta_description</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>meta_keywords</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>page_<wbr>name</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_<wbr>title</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_<wbr>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_<wbr>keywo<wbr>rds</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 </details>
@@ -114,17 +114,17 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Публикуемые страницы и черновики.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>title</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>slug</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>content</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>meta_title</code></td><td align="left" valign="top"><code>varchar(255) DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>meta_description</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>meta_keywords</code></td><td align="left" valign="top"><code>varchar(255) DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>status</code></td><td align="left" valign="top"><code>enum(&#x27;published&#x27;,&#x27;draft&#x27;) DEFAULT &#x27;draft&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>title</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>slug</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>content</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_<wbr>title</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_<wbr>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>meta_<wbr>keywo<wbr>rds</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%"><code>enum<wbr>(<wbr>&#x27;publi<wbr>shed&#x27;,<wbr>&#x27;draft&#x27;) DEFAULT &#x27;draft&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 </details>
@@ -134,19 +134,19 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Параметры интерфейса расчётов и стоимость отчёта.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>merchant_login</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>password1</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL COMMENT &#x27;Пароль #1 для формирования подписи&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>password2</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL COMMENT &#x27;Пароль #2 для проверки результата оплаты&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>test_mode</code></td><td align="left" valign="top"><code>tinyint(1) DEFAULT &#x27;1&#x27; COMMENT &#x27;Тестовый режим&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>is_active</code></td><td align="left" valign="top"><code>tinyint(1) DEFAULT &#x27;0&#x27; COMMENT &#x27;Включена ли оплата&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>report_price</code></td><td align="left" valign="top"><code>decimal(10, 2) DEFAULT &#x27;500.00&#x27; COMMENT &#x27;Стоимость одного отчета&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>result_url</code></td><td align="left" valign="top"><code>varchar(255) DEFAULT &#x27;&#x27; COMMENT &#x27;Result URL&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>success_url</code></td><td align="left" valign="top"><code>varchar(255) DEFAULT &#x27;&#x27; COMMENT &#x27;Success URL&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>fail_url</code></td><td align="left" valign="top"><code>varchar(255) DEFAULT &#x27;&#x27; COMMENT &#x27;Fail URL&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>merch<wbr>ant_<wbr>login</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>passw<wbr>ord1</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL COMMENT &#x27;Пароль #1 для форми<wbr>рования подписи&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>passw<wbr>ord2</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL COMMENT &#x27;Пароль #2 для про<wbr>верки резу<wbr>льтата оплаты&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>test_<wbr>mode</code></td><td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) DEFAULT &#x27;1&#x27; COMMENT &#x27;Тесто<wbr>вый режим&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_<wbr>active</code></td><td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) DEFAULT &#x27;0&#x27; COMMENT &#x27;Вклю<wbr>чена ли оплата&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>report_<wbr>price</code></td><td align="left" valign="top" width="67%"><code>decimal<wbr>(<wbr>10,<wbr> 2) DEFAULT &#x27;500.00&#x27; COMMENT &#x27;Стои<wbr>мость одного отчета&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>result_<wbr>url</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) DEFAULT &#x27;&#x27; COMMENT &#x27;Result URL&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>succe<wbr>ss_<wbr>url</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) DEFAULT &#x27;&#x27; COMMENT &#x27;Success URL&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>fail_<wbr>url</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) DEFAULT &#x27;&#x27; COMMENT &#x27;Fail URL&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 </details>
@@ -156,22 +156,22 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Демонстрационная история операций оплаты.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>invoice_id</code></td><td align="left" valign="top"><code>varchar(100) NOT NULL COMMENT &#x27;Номер заказа&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>amount</code></td><td align="left" valign="top"><code>decimal(10, 2) NOT NULL COMMENT &#x27;Сумма платежа&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int DEFAULT NULL COMMENT &#x27;ID пользователя&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>email</code></td><td align="left" valign="top"><code>varchar(255) DEFAULT NULL COMMENT &#x27;Email плательщика&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>description</code></td><td align="left" valign="top"><code>text COMMENT &#x27;Описание платежа&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>input_type</code></td><td align="left" valign="top"><code>varchar(50) DEFAULT NULL COMMENT &#x27;website или inn&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>input_value</code></td><td align="left" valign="top"><code>varchar(255) DEFAULT NULL COMMENT &#x27;значение для поиска&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>report_id</code></td><td align="left" valign="top"><code>varchar(100) DEFAULT NULL COMMENT &#x27;ID созданного отчета&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>status</code></td><td align="left" valign="top"><code>varchar(50) DEFAULT &#x27;pending&#x27; COMMENT &#x27;pending, success, failed, cancelled&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>robokassa_invoice_id</code></td><td align="left" valign="top"><code>varchar(100) DEFAULT NULL COMMENT &#x27;InvId от Robokassa&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>payment_method</code></td><td align="left" valign="top"><code>varchar(100) DEFAULT NULL COMMENT &#x27;Способ оплаты&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>paid_at</code></td><td align="left" valign="top"><code>datetime DEFAULT NULL COMMENT &#x27;Дата оплаты&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>invoi<wbr>ce_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) NOT NULL COMMENT &#x27;Номер заказа&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>amount</code></td><td align="left" valign="top" width="67%"><code>decimal<wbr>(<wbr>10,<wbr> 2) NOT NULL COMMENT &#x27;Сумма платежа&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL COMMENT &#x27;ID поль<wbr>зова<wbr>теля&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>email</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) DEFAULT NULL COMMENT &#x27;Email пла<wbr>тель<wbr>щика&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>descr<wbr>iptio<wbr>n</code></td><td align="left" valign="top" width="67%"><code>text COMMENT &#x27;Опи<wbr>сание платежа&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>input_<wbr>type</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>50) DEFAULT NULL COMMENT &#x27;website или inn&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>input_<wbr>value</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) DEFAULT NULL COMMENT &#x27;зна<wbr>чение для поиска&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>report_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) DEFAULT NULL COMMENT &#x27;ID созда<wbr>нного отчета&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>50) DEFAULT &#x27;pending&#x27; COMMENT &#x27;pending,<wbr> success,<wbr> failed,<wbr> cance<wbr>lled&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>robok<wbr>assa_<wbr>invoi<wbr>ce_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) DEFAULT NULL COMMENT &#x27;InvId от Robok<wbr>assa&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>payme<wbr>nt_<wbr>method</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) DEFAULT NULL COMMENT &#x27;Способ оплаты&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>paid_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT NULL COMMENT &#x27;Дата оплаты&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 </details>
@@ -181,17 +181,17 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Наборы из пяти шаблонов анализа.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>name</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>prompt_1</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>prompt_2</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>prompt_3</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>prompt_4</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>prompt_5</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>is_active</code></td><td align="left" valign="top"><code>tinyint(1) DEFAULT &#x27;1&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>name</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_<wbr>1</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_<wbr>2</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_<wbr>3</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_<wbr>4</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_<wbr>5</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_<wbr>active</code></td><td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) DEFAULT &#x27;1&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 </details>
@@ -201,29 +201,29 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Реквизиты, результаты пяти разделов и состояния отчётов.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>report_id</code></td><td align="left" valign="top"><code>varchar(32) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>input_type</code></td><td align="left" valign="top"><code>enum(&#x27;inn&#x27;,&#x27;website&#x27;) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>input_value</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>company_name</code></td><td align="left" valign="top"><code>varchar(500) DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>inn</code></td><td align="left" valign="top"><code>varchar(20) DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>query_type</code></td><td align="left" valign="top"><code>varchar(20) DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>prompt_set_id</code></td><td align="left" valign="top"><code>int DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>result_1</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>result_2</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>result_3</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>result_4</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>result_5</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>final_report</code></td><td align="left" valign="top"><code>longtext</code></td></tr>
-<tr><td align="left" valign="top"><code>status</code></td><td align="left" valign="top"><code>enum(&#x27;pending&#x27;,&#x27;processing&#x27;,&#x27;completed&#x27;,&#x27;failed&#x27;) DEFAULT &#x27;pending&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>is_frozen</code></td><td align="left" valign="top"><code>tinyint(1) DEFAULT &#x27;0&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>error_message</code></td><td align="left" valign="top"><code>text</code></td></tr>
-<tr><td align="left" valign="top"><code>processing_time</code></td><td align="left" valign="top"><code>int DEFAULT &#x27;0&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>scenario_title</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL DEFAULT &#x27;&#x27;</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>report_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>32) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>input_<wbr>type</code></td><td align="left" valign="top" width="67%"><code>enum<wbr>(<wbr>&#x27;inn&#x27;,<wbr>&#x27;website&#x27;) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>input_<wbr>value</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>compa<wbr>ny_<wbr>name</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>500) DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>inn</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>20) DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>query_<wbr>type</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>20) DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prompt_<wbr>set_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>result_<wbr>1</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>result_<wbr>2</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>result_<wbr>3</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>result_<wbr>4</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>result_<wbr>5</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>final_<wbr>report</code></td><td align="left" valign="top" width="67%"><code>longt<wbr>ext</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%"><code>enum<wbr>(<wbr>&#x27;pending&#x27;,<wbr>&#x27;proce<wbr>ssing&#x27;,<wbr>&#x27;compl<wbr>eted&#x27;,<wbr>&#x27;failed&#x27;) DEFAULT &#x27;pending&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_<wbr>frozen</code></td><td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) DEFAULT &#x27;0&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>error_<wbr>message</code></td><td align="left" valign="top" width="67%"><code>text</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>proce<wbr>ssing<wbr>_<wbr>time</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT &#x27;0&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>scena<wbr>rio_<wbr>title</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL DEFAULT &#x27;&#x27;</code></td></tr>
 </tbody></table>
 
 </details>
@@ -233,17 +233,17 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Примеры истории запросов.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>user_email</code></td><td align="left" valign="top"><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>ip_address</code></td><td align="left" valign="top"><code>varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>user_agent</code></td><td align="left" valign="top"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td></tr>
-<tr><td align="left" valign="top"><code>requested_url</code></td><td align="left" valign="top"><code>varchar(500) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>requested_inn</code></td><td align="left" valign="top"><code>varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>request_type</code></td><td align="left" valign="top"><code>varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL COMMENT &#x27;search, report_view, payment, etc&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>request_data</code></td><td align="left" valign="top"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci COMMENT &#x27;Дополнительные данные в JSON&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_<wbr>email</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>ip_<wbr>address</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>45) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_<wbr>agent</code></td><td align="left" valign="top" width="67%"><code>text CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>reque<wbr>sted_<wbr>url</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>500) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>reque<wbr>sted_<wbr>inn</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>50) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>reque<wbr>st_<wbr>type</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>50) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci NOT NULL COMMENT &#x27;search,<wbr> report_<wbr>view,<wbr> payment,<wbr> etc&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>reque<wbr>st_<wbr>data</code></td><td align="left" valign="top" width="67%"><code>text CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci COMMENT &#x27;Допо<wbr>лни<wbr>тельные данные в JSON&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 Физические связи:
@@ -259,16 +259,16 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Поля настройки отправителя и почтового сервера.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>smtp_host</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL DEFAULT &#x27;smtp.gmail.com&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>smtp_port</code></td><td align="left" valign="top"><code>int NOT NULL DEFAULT &#x27;587&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>smtp_username</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>smtp_password</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>smtp_secure</code></td><td align="left" valign="top"><code>varchar(10) NOT NULL DEFAULT &#x27;tls&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>admin_email</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>from_name</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL DEFAULT &#x27;Система проверки&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>smtp_<wbr>host</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL DEFAULT &#x27;smtp.<wbr>gmail.<wbr>com&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>smtp_<wbr>port</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL DEFAULT &#x27;587&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>smtp_<wbr>usern<wbr>ame</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>smtp_<wbr>passw<wbr>ord</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>smtp_<wbr>secure</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>10) NOT NULL DEFAULT &#x27;tls&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>admin_<wbr>email</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>from_<wbr>name</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL DEFAULT &#x27;Система про<wbr>верки&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 </details>
@@ -278,13 +278,13 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Сообщения участников обращения.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>ticket_id</code></td><td align="left" valign="top"><code>int NOT NULL COMMENT &#x27;ID тикета&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int DEFAULT NULL COMMENT &#x27;ID пользователя (NULL если админ)&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>message</code></td><td align="left" valign="top"><code>text NOT NULL COMMENT &#x27;Текст ответа&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>is_admin</code></td><td align="left" valign="top"><code>tinyint(1) DEFAULT &#x27;0&#x27; COMMENT &#x27;Ответ от администратора&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>ticket_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL COMMENT &#x27;ID тикета&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL COMMENT &#x27;ID поль<wbr>зова<wbr>теля <wbr>(<wbr>NULL если админ)&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>message</code></td><td align="left" valign="top" width="67%"><code>text NOT NULL COMMENT &#x27;Текст ответа&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>is_<wbr>admin</code></td><td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) DEFAULT &#x27;0&#x27; COMMENT &#x27;Ответ от адми<wbr>нистра<wbr>тора&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 Физические связи:
@@ -300,20 +300,20 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Обращения клиентов, статусы и приоритеты.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>ticket_number</code></td><td align="left" valign="top"><code>varchar(20) NOT NULL COMMENT &#x27;Номер тикета&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int NOT NULL COMMENT &#x27;ID пользователя&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>subject</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL COMMENT &#x27;Тема обращения&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>message</code></td><td align="left" valign="top"><code>text NOT NULL COMMENT &#x27;Сообщение&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>category</code></td><td align="left" valign="top"><code>varchar(50) DEFAULT &#x27;general&#x27; COMMENT &#x27;Категория: general, technical, payment, bug&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>status</code></td><td align="left" valign="top"><code>varchar(20) DEFAULT &#x27;open&#x27; COMMENT &#x27;Статус: open, answered, closed&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>priority</code></td><td align="left" valign="top"><code>varchar(20) DEFAULT &#x27;normal&#x27; COMMENT &#x27;Приоритет: low, normal, high, urgent&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>last_reply_at</code></td><td align="left" valign="top"><code>datetime DEFAULT NULL COMMENT &#x27;Дата последнего ответа&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>admin_read</code></td><td align="left" valign="top"><code>tinyint(1) DEFAULT &#x27;0&#x27; COMMENT &#x27;Прочитано админом&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>user_read</code></td><td align="left" valign="top"><code>tinyint(1) DEFAULT &#x27;1&#x27; COMMENT &#x27;Прочитано пользователем&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>ticket_<wbr>number</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>20) NOT NULL COMMENT &#x27;Номер тикета&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL COMMENT &#x27;ID поль<wbr>зова<wbr>теля&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>subject</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL COMMENT &#x27;Тема обра<wbr>щения&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>message</code></td><td align="left" valign="top" width="67%"><code>text NOT NULL COMMENT &#x27;Соо<wbr>бщение&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>categ<wbr>ory</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>50) DEFAULT &#x27;general&#x27; COMMENT &#x27;Кате<wbr>гория: general,<wbr> techn<wbr>ical,<wbr> payment,<wbr> bug&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>20) DEFAULT &#x27;open&#x27; COMMENT &#x27;Статус: open,<wbr> answe<wbr>red,<wbr> closed&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>prior<wbr>ity</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>20) DEFAULT &#x27;normal&#x27; COMMENT &#x27;Прио<wbr>ритет: low,<wbr> normal,<wbr> high,<wbr> urgent&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>last_<wbr>reply_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT NULL COMMENT &#x27;Дата после<wbr>днего ответа&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>admin_<wbr>read</code></td><td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) DEFAULT &#x27;0&#x27; COMMENT &#x27;Про<wbr>читано админом&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_<wbr>read</code></td><td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) DEFAULT &#x27;1&#x27; COMMENT &#x27;Про<wbr>читано поль<wbr>зова<wbr>телем&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 Физические связи:
@@ -329,14 +329,14 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Структура учёта активности; в наборе записей нет.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>user_id</code></td><td align="left" valign="top"><code>int DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>session_id</code></td><td align="left" valign="top"><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>ip_address</code></td><td align="left" valign="top"><code>varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>user_agent</code></td><td align="left" valign="top"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td></tr>
-<tr><td align="left" valign="top"><code>last_activity</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>sessi<wbr>on_<wbr>id</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>ip_<wbr>address</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>45) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>user_<wbr>agent</code></td><td align="left" valign="top" width="67%"><code>text CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>last_<wbr>activ<wbr>ity</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
 </tbody></table>
 
 </details>
@@ -346,18 +346,18 @@ MySQL 8.0 · 17 таблиц · 165 столбцов · 4 внешних клю�
 
 Демонстрационные пользователи и роли.
 
-<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Определение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>id</code></td><td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td></tr>
-<tr><td align="left" valign="top"><code>email</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>password</code></td><td align="left" valign="top"><code>varchar(255) NOT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>role</code></td><td align="left" valign="top"><code>enum(&#x27;user&#x27;,&#x27;admin&#x27;) DEFAULT &#x27;user&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>created_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>updated_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td></tr>
-<tr><td align="left" valign="top"><code>deleted_at</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>last_login</code></td><td align="left" valign="top"><code>timestamp NULL DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>status</code></td><td align="left" valign="top"><code>enum(&#x27;active&#x27;,&#x27;blocked&#x27;) DEFAULT &#x27;active&#x27;</code></td></tr>
-<tr><td align="left" valign="top"><code>username</code></td><td align="left" valign="top"><code>varchar(64) DEFAULT NULL</code></td></tr>
-<tr><td align="left" valign="top"><code>display_name</code></td><td align="left" valign="top"><code>varchar(120) DEFAULT NULL</code></td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Столбец</th><th width="670" align="left">Опре<wbr>деление</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>id</code></td><td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>email</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>passw<wbr>ord</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>role</code></td><td align="left" valign="top" width="67%"><code>enum<wbr>(<wbr>&#x27;user&#x27;,<wbr>&#x27;admin&#x27;) DEFAULT &#x27;user&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>delet<wbr>ed_<wbr>at</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>last_<wbr>login</code></td><td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>status</code></td><td align="left" valign="top" width="67%"><code>enum<wbr>(<wbr>&#x27;active&#x27;,<wbr>&#x27;blocked&#x27;) DEFAULT &#x27;active&#x27;</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>usern<wbr>ame</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>64) DEFAULT NULL</code></td></tr>
+<tr><td align="left" valign="top" width="33%"><code>displ<wbr>ay_<wbr>name</code></td><td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>120) DEFAULT NULL</code></td></tr>
 </tbody></table>
 
 </details>

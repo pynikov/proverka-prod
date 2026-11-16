@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Пересчитывает полный состав, каталоги и SHA256 файлов выпуска."""
+from table_layout import responsive_tables
 from pathlib import Path
 import argparse,hashlib,html,json,re,subprocess,sys,urllib.parse
 ROOT=Path(__file__).resolve().parents[1]
@@ -10,7 +11,7 @@ def put(path,text):
  if p.suffix=='.md':
   text=re.sub(r'(?<=[0-9])(?=[А-Яа-яЁё])|(?<=[А-Яа-яЁё])(?=[0-9])',' ',text)
   text=re.sub(r'(?m)^(.*</(?:details|table)>[ \t]*)\n(?=[ \t]*\S)',r'\1\n\n',text)
- p.write_bytes(text.encode('utf8'))
+ p.write_bytes((responsive_tables(text) if p.suffix=='.md' else text).encode('utf8'))
 
 def typography(text):
  text=text.replace('внешнихключа','внешних ключа')
@@ -39,6 +40,7 @@ include_names={'config.php':'Внешняя конфигурация и подк
 tool_names={'catalog.py':'Полный состав, каталоги и контрольные суммы','build-diagrams.py':'Построение пяти SVG-схем','check-docs.py':'Проверка документации и состава','check-environment.php':'Проверка PHP и восстановленной базы','check-configuration.php':'Проверка внешней конфигурации','import-demo.py':'Импорт только в пустую базу','smoke.py':'HTTP-проверки ролей, сессии и прав'}
 legacy={'register.php','search-init.php','process.php','process-payment.php','payment-process.php','payment-result.php','payment-choice.php','payment-guest.php','payment-success.php','payment-fail.php','maintenance-preview.php'}
 def purpose(path):
+ if path=='tools/table_layout.py':return 'Ширина столбцов и перенос идентификаторов в справочных таблицах.'
  if path.startswith('screenshots/local-runtime-20261116/'):
   return {'INDEX.md':'Каталог снимков локального интерфейса','manifest.json':'Страницы, роли, размеры и происхождение снимков','expected-pages.json':'Исходный перечень страниц и общих шаблонов'}.get(Path(path).name,'Снимок локального интерфейса: '+Path(path).stem.replace('-',' '))
 

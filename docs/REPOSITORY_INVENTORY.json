@@ -1,6 +1,6 @@
 {
   "release": "1.0.0",
-  "files_count": 395,
+  "files_count": 396,
   "directories_count_excluding_root": 34,
   "files": [
     {
@@ -1156,6 +1156,10 @@
       "purpose": "HTTP-проверки ролей, сессии и прав"
     },
     {
+      "path": "tools/table_layout.py",
+      "purpose": "Ширина столбцов и перенос идентификаторов в справочных таблицах."
+    },
+    {
       "path": "web/.htaccess",
       "purpose": "Правила Apache для закрытых служебных путей"
     },
@@ -1589,7 +1593,7 @@
       "path": ".",
       "direct_files": 10,
       "direct_directories": 7,
-      "recursive_files": 395,
+      "recursive_files": 396,
       "recursive_directories": 34
     },
     {
@@ -1713,9 +1717,9 @@
     },
     {
       "path": "tools",
-      "direct_files": 9,
+      "direct_files": 10,
       "direct_directories": 0,
-      "recursive_files": 9,
+      "recursive_files": 10,
       "recursive_directories": 0
     },
     {
