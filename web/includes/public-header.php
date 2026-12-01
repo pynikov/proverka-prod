@@ -75,7 +75,7 @@ $presentationKeywords='проверка контрагентов, реквизи
 <meta property="og:description" content="<?=sanitize($presentationDescription)?>">
 <meta property="og:url" content="<?=sanitize(BASE_URL)?>">
 <link rel="stylesheet" href="/css/demo-presentation.css?v=20261108-1">
-<script src="/js/demo-presentation.js?v=20261108-1" defer></script>
+<script src="/js/demo-presentation.js?v=20261201-notice" defer></script>
 <?php endif; ?>
 </head>
 <body>

@@ -1039,4 +1039,5 @@ document.querySelectorAll('.hero-search-example').forEach(example => {
 
 
 
+<script src="/assets/project-notice.js" defer></script>
 <?php include_once __DIR__.'/includes/public-footer.php'; ?>
