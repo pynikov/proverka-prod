@@ -32,7 +32,7 @@
             <hr class="my-4">
             <div class="row">
                 <div class="col-md-6 mb-3 mb-md-0">
-                    <p class="mb-0">&copy; <?php echo date('Y'); ?> Информационный сервис проверки контрагентов. Все права защищены.</p>
+                    
                 </div>
                 <div class="col-md-6 text-md-end">
                     <a href="<?php echo rtrim(BASE_URL,'/'); ?>/page.php?slug=demo-data" class="text-white text-decoration-none me-3">Данные демоверсии</a>
@@ -40,10 +40,11 @@
                 </div>
             </div>
         </div>
-    </footer>
+    <?php require_once __DIR__.'/wdsr-attribution.php'; echo wdsr_attribution_html(); ?>
+</footer>
 
     
     <script src="<?php echo rtrim(BASE_URL,'/'); ?>/js/main.js"></script>
-<?php require_once __DIR__.'/wdsr-attribution.php'; echo wdsr_attribution_html(); ?>
+
 </body>
 </html>
